@@ -1,36 +1,89 @@
 'use strict'
 
-const SAVE_KEY = 'world-football-archive:v1'
+const SAVE_KEY = 'world-football-archive:v2'
+const OLD_KEY = 'world-football-archive:v1'
 const repo = 'https://github.com/Sakawa060209/football-archive-demo'
-let state = game.fresh()
-let loadWarning = ''
-let storedValue = null
-let returnPack = null
-try {
-  const saved = localStorage.getItem(SAVE_KEY)
-  if (saved) state = game.validate(JSON.parse(saved))
-  storedValue = saved
-} catch {
-  loadWarning = '读取存档失败。可在设置中导入已备份的存档。'
+let state = game.fresh(),
+  storedValue = null,
+  loadWarning = '',
+  segments = []
+const segmentSize = 256
+function readSave(raw) {
+  const save = JSON.parse(raw),
+    keys = save.segments || []
+  if (!Array.isArray(keys) || keys.length > 10000 || new Set(keys).size !== keys.length)
+    throw Error('存档分段异常')
+  if (!Array.isArray(save.history)) throw Error('存档历史缺失')
+  const history = []
+  for (const key of keys) {
+    if (typeof key !== 'string' || !key.startsWith(SAVE_KEY + ':history:')) throw Error('记录编号异常')
+    const batch = JSON.parse(localStorage.getItem(key))
+    if (!Array.isArray(batch) || batch.length !== segmentSize) throw Error('缺少历史记录')
+    history.push(...batch)
+  }
+  const result = game.validate({ ...save, history: history.concat(save.history) })
+  segments = keys
+  return result
 }
-function commit(next, restore = false) {
+function commit(next, restore = false, initial = false) {
+  const created = []
   try {
-    if (!restore && localStorage.getItem(SAVE_KEY) !== storedValue) {
+    if ((!restore && loadWarning) || (!restore && localStorage.getItem(SAVE_KEY) !== storedValue)) {
       notice(loadWarning || '其他窗口已更改存档，请刷新页面后再试。')
       return false
     }
-    const serialized = JSON.stringify(next)
-    localStorage.setItem(SAVE_KEY, serialized)
-    storedValue = serialized
-    loadWarning = ''
+    // Sealed pages are immutable. The save header points to them only after all writes succeed.
+    const keys = restore ? [] : [...segments]
+    let index = keys.length * segmentSize
+    while (next.history.length - index >= segmentSize) {
+      const key = SAVE_KEY + ':history:' + crypto.randomUUID()
+      localStorage.setItem(key, JSON.stringify(next.history.slice(index, index + segmentSize)))
+      created.push(key)
+      keys.push(key)
+      index += segmentSize
+    }
+    const raw = JSON.stringify(
+      keys.length ? { ...next, history: next.history.slice(index), segments: keys } : next,
+    )
+    localStorage.setItem(SAVE_KEY, raw)
+    const old = segments
+    segments = keys
+    storedValue = raw
     state = next
+    loadWarning = ''
+    if (restore)
+      for (const key of old) {
+        try {
+          localStorage.removeItem(key)
+        } catch {}
+      }
     return true
   } catch {
+    for (const key of created) {
+      try {
+        localStorage.removeItem(key)
+      } catch {}
+    }
+    if (initial) throw Error('迁移未能写入')
     notice('保存失败。请检查浏览器是否允许本地存储，以及剩余空间。')
     return false
   }
 }
-let noticeTimer
+let upgraded = false
+try {
+  const saved = localStorage.getItem(SAVE_KEY)
+  if (saved !== null) {
+    state = readSave(saved)
+    storedValue = saved
+  } else {
+    const legacy = localStorage.getItem(OLD_KEY)
+    if (legacy !== null) upgraded = commit(game.validate(JSON.parse(legacy)), true, true)
+  }
+} catch {
+  loadWarning = '读取或迁移存档失败，原记录已保留。请在设置中导入有效备份。'
+}
+let returnPack = null,
+  noticeTimer
 function notice(message) {
   const area = $('#notice')
   clearTimeout(noticeTimer)
@@ -50,7 +103,7 @@ function loadProfile(p) {
   if (!profileLoads.has(p.chunk)) {
     const onLoad = new Promise((resolve, reject) => {
       const script = document.createElement('script')
-      script.src = 'data/profiles/' + p.chunk + '.js'
+      script.src = 'data/profiles/' + p.chunk + '.js?v=020'
       script.onload = resolve
       script.onerror = () => {
         script.remove()
@@ -70,7 +123,17 @@ const footer =
   '<footer class="wrap foot"><span>世界足球像素图鉴</span><a href="' +
   repo +
   '" target="_blank" rel="noopener">GitHub ↗</a></footer>'
-const views = { home, draw: () => home(true), archive, stats, awards, settings }
+const views = {
+  home,
+  draw: () => home(true),
+  archive,
+  clubs: archive,
+  national: archive,
+  cards: archive,
+  stats,
+  awards,
+  settings,
+}
 function display(html, edge = false) {
   app.innerHTML = (edge ? html : '<div class="wrap body-page">' + html + '</div>') + footer
 }
@@ -97,7 +160,8 @@ async function render({ scroll = false } = {}) {
     display(views[page]())
     return
   }
-  const p = game.byId.get(id)
+  const selected = game.cardById.get(id)
+  const p = game.byId.get(selected?.playerId || id)
   if (!p) {
     display('<section class="panel empty">档案编号不存在。 <a href="#archive">返回图鉴</a></section>')
     return
@@ -107,7 +171,7 @@ async function render({ scroll = false } = {}) {
     const d = await loadProfile(p)
     if (currentRoute !== route) return
     if (!d) throw Error('档案缺失')
-    display(profile(p, d))
+    display(profile(p, d, selected || playerCard(id)))
   } catch {
     if (currentRoute === route)
       display(
@@ -133,6 +197,7 @@ function closeDialog() {
   pendingSave = undefined
   resultData = undefined
   if (dialog.open) dialog.close()
+  dialog.replaceChildren()
 }
 function topDialog(title, button = btn('dismiss', icon('close'), 'square', '关闭')) {
   return '<div class="dialog-top"><h2>' + title + '</h2>' + button + '</div>'
@@ -208,14 +273,16 @@ function revealDraw(revisit = false) {
     .achievements(state)
     .filter((a) => awards.includes(a.id))
     .map((a) => a.name)
-  const another = mode === 'world' || game.summary(state).count < total
+  const another = mode !== 'explore' || game.summary(state).cardCount < cardTotal
   render()
   dialog.className = 'results-dialog ' + (results.length === 1 ? 'single-result' : '')
   launchDialog(
     topDialog('开包结果') +
       '<div class="result-summary">' +
       modeName[mode] +
-      '<span class="badge new">新增 ' +
+      '<span class="badge new">新球员 ' +
+      results.filter((r) => r.newPlayer).length +
+      '</span><span class="badge new">新卡 ' +
       newCount +
       '</span><span class="badge dupe">重复 ' +
       (results.length - newCount) +
@@ -223,14 +290,14 @@ function revealDraw(revisit = false) {
       '<div class="pull-grid">' +
       results
         .map((result, i) => {
-          const p = game.byId.get(result.id)
+          const p = game.cardById.get(result.id)
           return (
             '<article class="pull" style="--delay:' +
             i +
             '"><span class="badge ' +
             (result.isNew ? 'new' : 'dupe') +
             '">' +
-            (result.isNew ? 'NEW' : 'DUPLICATE') +
+            result.status +
             '</span>' +
             flipCard(p) +
             btn('profile:' + p.id, '查看档案', 'soft') +
@@ -264,9 +331,9 @@ function explainRules() {
       total +
       '（约 ' +
       (100 / total).toFixed(4) +
-      '%），已收录球员仍可出现。</p>' +
-      '<h3>新球员探索</h3><p>未收录球员等概率出现。十连中的球员各不相同，剩余不足 10 人时全部抽取。</p>' +
-      '<p>抽取免费，每张重复卡会累加对应球员的获得次数。</p></div>',
+      '%），再等概率选择该球员的一张球队卡。已有卡片可以重复出现。</p>' +
+      '<h3>新卡探索</h3><p>未收录卡片等概率出现，十连中不会重复。剩余不足 10 张时抽取全部余卡。</p>' +
+      '<h3>更多卡池</h3><p>俱乐部卡、国家队卡和全卡等概率按卡片抽取，允许重复。</p><p>NEW PLAYER 是首次收到这名球员，NEW CARD 是同一球员的新球队卡，DUPLICATE 是重复卡。</p></div>',
     '抽取规则',
   )
 }
@@ -291,6 +358,8 @@ async function importSave(file) {
         '<div class="dialog-body"><p>备份包含 ' +
         preview.count +
         ' 名球员和 ' +
+        preview.cardCount +
+        ' 张独立卡，累计 ' +
         preview.draws +
         ' 次抽取。确认后将替换当前浏览器中的收藏。</p></div>' +
         '<div class="dialog-actions">' +
@@ -318,7 +387,8 @@ document.addEventListener('input', (e) => {
   if (e.target.id === 'search') filter(e)
 })
 document.addEventListener('change', (e) => {
-  if (e.target.id === 'save-file') {
+  if (e.target.id === 'pool') changeSetting('mode', e.target.value)
+  else if (e.target.id === 'save-file') {
     importSave(e.target.files[0])
     e.target.value = ''
   } else if (e.target.id !== 'search') filter(e)
@@ -326,6 +396,10 @@ document.addEventListener('change', (e) => {
 document.addEventListener(
   'error',
   (e) => {
+    if (e.target.hasAttribute?.('data-crest')) {
+      e.target.remove()
+      return
+    }
     if (!e.target.hasAttribute?.('data-player-art')) return
     e.target.removeAttribute('data-player-art')
     e.target.src = 'assets/icons/cards.png'
@@ -370,9 +444,20 @@ document.addEventListener('click', async (e) => {
       sound('flip')
       break
     }
+    case 'choose':
+      history.replaceState(null, '', '#profile/' + value)
+      await render()
+      if (innerWidth <= 700) document.querySelector('.dossier').scrollIntoView()
+      break
     case 'profile':
+      if (page === 'profile') {
+        profileTab = 'team'
+        history.replaceState(null, '', '#profile/' + value)
+        await render({ scroll: true })
+        break
+      }
       returnPack = dialog.open && resultData ? resultData : null
-      profileOrigin = page === 'profile' ? 'archive' : page
+      profileOrigin = location.hash.slice(1) || 'home'
       profileTab = 'bio'
       closeDialog()
       go('profile/' + value)
@@ -434,7 +519,7 @@ dialog.addEventListener('cancel', (e) => {
   else closeDialog()
 })
 window.addEventListener('hashchange', () => {
-  const restore = page === 'profile' && returnPack && path()[0] === profileOrigin
+  const restore = page === 'profile' && returnPack && (location.hash.slice(1) || 'home') === profileOrigin
   closeDialog()
   render({ scroll: true })
   if (restore) {
@@ -446,7 +531,7 @@ window.addEventListener('hashchange', () => {
 window.addEventListener('storage', (e) => {
   if (e.key !== SAVE_KEY || !e.newValue) return
   try {
-    state = game.validate(JSON.parse(e.newValue))
+    state = readSave(e.newValue)
     storedValue = e.newValue
     returnPack = null
     closeDialog()
@@ -457,3 +542,4 @@ window.addEventListener('storage', (e) => {
 })
 render()
 if (loadWarning) notice(loadWarning)
+if (upgraded) notice('已将旧收藏迁移为国家队卡，保留原 V1 存档。')

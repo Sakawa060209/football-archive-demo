@@ -1,0 +1,9788 @@
+[
+  {
+    "id": "club_barcelona",
+    "type": "club",
+    "name": {
+      "zh": "巴塞罗那",
+      "en": "Barcelona"
+    },
+    "abbr": "FCB",
+    "aliases": [
+      "巴萨"
+    ],
+    "kit": {
+      "colors": [
+        "#2354b2",
+        "#ad1748",
+        "#173b91",
+        "#213e94"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+    "official": "https://www.fcbarcelona.com/en/club/identity/the-crest"
+  },
+  {
+    "id": "club_paris_saint_germain",
+    "type": "club",
+    "name": {
+      "zh": "巴黎圣日耳曼",
+      "en": "Paris Saint-Germain"
+    },
+    "abbr": "PSG",
+    "aliases": [
+      "大巴黎"
+    ],
+    "kit": {
+      "colors": [
+        "#182957",
+        "#e83347",
+        "#111f55",
+        "#15204a"
+      ],
+      "pattern": "centre",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+    "official": "https://www.psg.fr/en/the-club/about/identity"
+  },
+  {
+    "id": "club_inter_miami",
+    "type": "club",
+    "name": {
+      "zh": "迈阿密国际",
+      "en": "Inter Miami"
+    },
+    "abbr": "MIA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffa1c5",
+        "#35273b",
+        "#ffa1c5",
+        "#ffa1c5"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Inter_Miami_CF",
+    "official": "https://www.intermiamicf.com/"
+  },
+  {
+    "id": "national_argentina",
+    "type": "national",
+    "name": {
+      "zh": "阿根廷",
+      "en": "Argentina"
+    },
+    "abbr": "AFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#77bff9",
+        "#181629",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "arg3.png",
+        "from": 2022,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Argentine_Football_Association_logo.svg",
+        "license": "Public domain",
+        "author": "Argentine Football Association"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+    "official": "https://www.afa.com.ar/"
+  },
+  {
+    "id": "club_sporting_cp",
+    "type": "club",
+    "name": {
+      "zh": "葡萄牙体育",
+      "en": "Sporting CP"
+    },
+    "abbr": "SCP",
+    "aliases": [
+      "里斯本竞技"
+    ],
+    "kit": {
+      "colors": [
+        "#138657",
+        "#ffffff",
+        "#121e29",
+        "#169966"
+      ],
+      "pattern": "hoops",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sporting_CP",
+    "official": "https://www.sporting.pt/en"
+  },
+  {
+    "id": "club_manchester_united",
+    "type": "club",
+    "name": {
+      "zh": "曼联",
+      "en": "Manchester United"
+    },
+    "abbr": "MUFC",
+    "aliases": [
+      "曼彻斯特联"
+    ],
+    "kit": {
+      "colors": [
+        "#ed152f",
+        "#ffffff",
+        "#f9f9f9",
+        "#1a1927"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "official": "https://www.manutd.com/"
+  },
+  {
+    "id": "club_real_madrid",
+    "type": "club",
+    "name": {
+      "zh": "皇家马德里",
+      "en": "Real Madrid"
+    },
+    "abbr": "RMA",
+    "aliases": [
+      "皇马"
+    ],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e1bc62",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Real_Madrid",
+    "official": "https://www.realmadrid.com/en-US"
+  },
+  {
+    "id": "club_juventus",
+    "type": "club",
+    "name": {
+      "zh": "尤文图斯",
+      "en": "Juventus"
+    },
+    "abbr": "JUV",
+    "aliases": [
+      "尤文"
+    ],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#20202c",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "juve17.png",
+        "from": 2017,
+        "to": 2019,
+        "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2017).svg",
+        "license": "Public domain",
+        "author": "Interbrand"
+      },
+      {
+        "asset": "juve20.png",
+        "from": 2020,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+        "license": "Public domain",
+        "author": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Juventus_FC"
+  },
+  {
+    "id": "club_al_nassr",
+    "type": "club",
+    "name": {
+      "zh": "利雅得胜利",
+      "en": "Al-Nassr"
+    },
+    "abbr": "NAS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffda29",
+        "#2843a6",
+        "#2249bf",
+        "#f8d11f"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+  },
+  {
+    "id": "national_portugal",
+    "type": "national",
+    "name": {
+      "zh": "葡萄牙",
+      "en": "Portugal"
+    },
+    "abbr": "FPF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#de1933",
+        "#176640",
+        "#17774a",
+        "#d82638"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Portugal_national_football_team",
+    "official": "https://www.fpf.pt/"
+  },
+  {
+    "id": "club_santos",
+    "type": "club",
+    "name": {
+      "zh": "桑托斯",
+      "en": "Santos"
+    },
+    "abbr": "SAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#252331",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "solid",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "santos.png",
+        "from": 2003,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Santos_logo.svg",
+        "license": "Public domain",
+        "author": "Santos Futebol Clube"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Santos_FC"
+  },
+  {
+    "id": "club_new_york_cosmos",
+    "type": "club",
+    "name": {
+      "zh": "纽约宇宙",
+      "en": "New York Cosmos"
+    },
+    "abbr": "NYC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#14804b",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/New_York_Cosmos_(1971–1985)"
+  },
+  {
+    "id": "national_brazil",
+    "type": "national",
+    "name": {
+      "zh": "巴西",
+      "en": "Brazil"
+    },
+    "abbr": "CBF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffde1e",
+        "#009954",
+        "#1550be",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "cbf.png",
+        "from": 2002,
+        "to": 2018,
+        "source": "https://commons.wikimedia.org/wiki/File:Brazilian_Football_Confederation_logo.svg",
+        "license": "Public domain",
+        "author": "Confederação Brasileira de Futebol"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+  },
+  {
+    "id": "club_argentinos_juniors",
+    "type": "club",
+    "name": {
+      "zh": "阿根廷青年人",
+      "en": "Argentinos Juniors"
+    },
+    "abbr": "AAJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed323e",
+        "#ffffff",
+        "#ffffff",
+        "#e72038"
+      ],
+      "pattern": "sash",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+  },
+  {
+    "id": "club_boca_juniors",
+    "type": "club",
+    "name": {
+      "zh": "博卡青年",
+      "en": "Boca Juniors"
+    },
+    "abbr": "BOC",
+    "aliases": [
+      "博卡"
+    ],
+    "kit": {
+      "colors": [
+        "#153787",
+        "#ffc622",
+        "#153787",
+        "#153787"
+      ],
+      "pattern": "band",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "boca.png",
+        "from": 1996,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Boca_Juniors.svg",
+        "license": "Public domain",
+        "author": "Lorenzo Shakespear Estudio [1]  (Vector graphics by Trandos)"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boca_Juniors"
+  },
+  {
+    "id": "club_napoli",
+    "type": "club",
+    "name": {
+      "zh": "那不勒斯",
+      "en": "Napoli"
+    },
+    "abbr": "NAP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#39abf2",
+        "#ffffff",
+        "#ffffff",
+        "#37abed"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/SSC_Napoli"
+  },
+  {
+    "id": "club_sevilla",
+    "type": "club",
+    "name": {
+      "zh": "塞维利亚",
+      "en": "Sevilla"
+    },
+    "abbr": "SEV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e42a40",
+        "#ffffff",
+        "#191e25"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sevilla_FC"
+  },
+  {
+    "id": "club_newell_s_old_boys",
+    "type": "club",
+    "name": {
+      "zh": "纽维尔老男孩",
+      "en": "Newell's Old Boys"
+    },
+    "abbr": "NOB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#de1b32",
+        "#1e1828",
+        "#16161e",
+        "#14151e"
+      ],
+      "pattern": "halves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Newell's_Old_Boys"
+  },
+  {
+    "id": "club_cannes",
+    "type": "club",
+    "name": {
+      "zh": "戛纳",
+      "en": "Cannes"
+    },
+    "abbr": "ASC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e23446",
+        "#ffffff",
+        "#ffffff",
+        "#e23446"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AS_Cannes"
+  },
+  {
+    "id": "club_bordeaux",
+    "type": "club",
+    "name": {
+      "zh": "波尔多",
+      "en": "Bordeaux"
+    },
+    "abbr": "GIR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1a2445",
+        "#ffffff",
+        "#182343",
+        "#172546"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Girondins_de_Bordeaux"
+  },
+  {
+    "id": "national_france",
+    "type": "national",
+    "name": {
+      "zh": "法国",
+      "en": "France"
+    },
+    "abbr": "FFF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#153c99",
+        "#ef2c4a",
+        "#ffffff",
+        "#ee3141"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/France_national_football_team"
+  },
+  {
+    "id": "club_cruzeiro",
+    "type": "club",
+    "name": {
+      "zh": "克鲁塞罗",
+      "en": "Cruzeiro"
+    },
+    "abbr": "CRU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1547c7",
+        "#ffffff",
+        "#ffffff",
+        "#143bb2"
+      ],
+      "pattern": "solid",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cruzeiro_Esporte_Clube"
+  },
+  {
+    "id": "club_psv",
+    "type": "club",
+    "name": {
+      "zh": "埃因霍温",
+      "en": "PSV"
+    },
+    "abbr": "PSV",
+    "aliases": [
+      "PSV Eindhoven"
+    ],
+    "kit": {
+      "colors": [
+        "#ef2d3a",
+        "#ffffff",
+        "#171821",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven"
+  },
+  {
+    "id": "club_inter_milan",
+    "type": "club",
+    "name": {
+      "zh": "国际米兰",
+      "en": "Inter Milan"
+    },
+    "abbr": "INT",
+    "aliases": [
+      "国米"
+    ],
+    "kit": {
+      "colors": [
+        "#1456c3",
+        "#151626",
+        "#161822",
+        "#161821"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "inter.png",
+        "from": 1999,
+        "to": 2007,
+        "source": "https://commons.wikimedia.org/wiki/File:Inter_old_logo_(1999-2007).png",
+        "license": "Public domain",
+        "author": "Football Club Internazionale Milano"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Inter_Milan"
+  },
+  {
+    "id": "club_ac_milan",
+    "type": "club",
+    "name": {
+      "zh": "AC米兰",
+      "en": "AC Milan"
+    },
+    "abbr": "ACM",
+    "aliases": [
+      "米兰",
+      "Milan"
+    ],
+    "kit": {
+      "colors": [
+        "#e72138",
+        "#191622",
+        "#ffffff",
+        "#151821"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "acm.png",
+        "from": 1998,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+        "license": "Public domain",
+        "author": "A.C. Milan\n\nUploaded by Vargklo at en.wikipedia"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/AC_Milan"
+  },
+  {
+    "id": "club_corinthians",
+    "type": "club",
+    "name": {
+      "zh": "科林蒂安",
+      "en": "Corinthians"
+    },
+    "abbr": "COR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#111119",
+        "#13171c",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista"
+  },
+  {
+    "id": "club_ajax",
+    "type": "club",
+    "name": {
+      "zh": "阿贾克斯",
+      "en": "Ajax"
+    },
+    "abbr": "AJA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e21a40",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "panel",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "ajax.png",
+        "from": 1928,
+        "to": 1990,
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_AFC_Ajax_(1928-1991,_2025-).svg",
+        "license": "Public domain",
+        "author": "AFC Ajax"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax"
+  },
+  {
+    "id": "club_los_angeles_aztecs",
+    "type": "club",
+    "name": {
+      "zh": "洛杉矶阿兹特克",
+      "en": "Los Angeles Aztecs"
+    },
+    "abbr": "LAA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e87523",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Los_Angeles_Aztecs"
+  },
+  {
+    "id": "club_washington_diplomats",
+    "type": "club",
+    "name": {
+      "zh": "华盛顿外交官",
+      "en": "Washington Diplomats"
+    },
+    "abbr": "WD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e22336",
+        "#ffffff",
+        "#e22336",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Washington_Diplomats"
+  },
+  {
+    "id": "club_levante",
+    "type": "club",
+    "name": {
+      "zh": "莱万特",
+      "en": "Levante"
+    },
+    "abbr": "LEV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1f51a0",
+        "#aa2348",
+        "#173182",
+        "#183ba0"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Levante_UD"
+  },
+  {
+    "id": "club_feyenoord",
+    "type": "club",
+    "name": {
+      "zh": "费耶诺德",
+      "en": "Feyenoord"
+    },
+    "abbr": "FEY",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e11c39",
+        "#ffffff",
+        "#10171c",
+        "#121722"
+      ],
+      "pattern": "halves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Feyenoord"
+  },
+  {
+    "id": "national_netherlands",
+    "type": "national",
+    "name": {
+      "zh": "荷兰",
+      "en": "Netherlands"
+    },
+    "abbr": "KNVB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff7c22",
+        "#111122",
+        "#ffffff",
+        "#ff7821"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+  },
+  {
+    "id": "club_gremio",
+    "type": "club",
+    "name": {
+      "zh": "格雷米奥",
+      "en": "Grêmio"
+    },
+    "abbr": "GRE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#36a2dc",
+        "#161625",
+        "#101927",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Grêmio_FBPA"
+  },
+  {
+    "id": "club_flamengo",
+    "type": "club",
+    "name": {
+      "zh": "弗拉门戈",
+      "en": "Flamengo"
+    },
+    "abbr": "FLA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed1d39",
+        "#1d141f",
+        "#ffffff",
+        "#e32b41"
+      ],
+      "pattern": "hoops",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/CR_Flamengo"
+  },
+  {
+    "id": "club_atletico_mineiro",
+    "type": "club",
+    "name": {
+      "zh": "米内罗竞技",
+      "en": "Atlético Mineiro"
+    },
+    "abbr": "CAM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#141414",
+        "#ffffff",
+        "#141414",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Clube_Atlético_Mineiro"
+  },
+  {
+    "id": "club_queretaro",
+    "type": "club",
+    "name": {
+      "zh": "克雷塔罗",
+      "en": "Querétaro"
+    },
+    "abbr": "QRO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#135bc0",
+        "#171620",
+        "#171620",
+        "#171620"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Querétaro_F.C."
+  },
+  {
+    "id": "club_fluminense",
+    "type": "club",
+    "name": {
+      "zh": "弗鲁米嫩塞",
+      "en": "Fluminense"
+    },
+    "abbr": "FLU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#7e284b",
+        "#117949",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Fluminense_FC"
+  },
+  {
+    "id": "club_preston_north_end",
+    "type": "club",
+    "name": {
+      "zh": "普雷斯顿",
+      "en": "Preston North End"
+    },
+    "abbr": "PNE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#142252",
+        "#142252",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+  },
+  {
+    "id": "club_la_galaxy",
+    "type": "club",
+    "name": {
+      "zh": "洛杉矶银河",
+      "en": "LA Galaxy"
+    },
+    "abbr": "LAG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#182351",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "sash",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/LA_Galaxy"
+  },
+  {
+    "id": "national_england",
+    "type": "national",
+    "name": {
+      "zh": "英格兰",
+      "en": "England"
+    },
+    "abbr": "FA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#1a2950",
+        "#192857",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team"
+  },
+  {
+    "id": "club_monaco",
+    "type": "club",
+    "name": {
+      "zh": "摩纳哥",
+      "en": "Monaco"
+    },
+    "abbr": "ASM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e61e36",
+        "#ffffff",
+        "#ffffff",
+        "#e32233"
+      ],
+      "pattern": "diagonal",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+  },
+  {
+    "id": "club_al_hilal",
+    "type": "club",
+    "name": {
+      "zh": "利雅得新月",
+      "en": "Al-Hilal"
+    },
+    "abbr": "HIL",
+    "aliases": [
+      "Al Hilal"
+    ],
+    "kit": {
+      "colors": [
+        "#1b50cd",
+        "#ffffff",
+        "#1547c8",
+        "#1651ca"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC"
+  },
+  {
+    "id": "club_bryne",
+    "type": "club",
+    "name": {
+      "zh": "布吕讷",
+      "en": "Bryne"
+    },
+    "abbr": "BRY",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d11c32",
+        "#ffffff",
+        "#ffffff",
+        "#d21a35"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bryne_FK"
+  },
+  {
+    "id": "club_molde",
+    "type": "club",
+    "name": {
+      "zh": "莫尔德",
+      "en": "Molde"
+    },
+    "abbr": "MOL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#226bd9",
+        "#ffffff",
+        "#ffffff",
+        "#226bd9"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Molde_FK"
+  },
+  {
+    "id": "club_red_bull_salzburg",
+    "type": "club",
+    "name": {
+      "zh": "萨尔茨堡红牛",
+      "en": "Red Bull Salzburg"
+    },
+    "abbr": "RBS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e5283d",
+        "#e5283d",
+        "#ffffff"
+      ],
+      "pattern": "sleeves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg"
+  },
+  {
+    "id": "club_borussia_dortmund",
+    "type": "club",
+    "name": {
+      "zh": "多特蒙德",
+      "en": "Borussia Dortmund"
+    },
+    "abbr": "BVB",
+    "aliases": [
+      "大黄蜂"
+    ],
+    "kit": {
+      "colors": [
+        "#ffdf18",
+        "#15171e",
+        "#16171b",
+        "#f5d518"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "bvb.png",
+        "from": 1993,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+        "license": "Public domain",
+        "author": "Lispir (Lispir)"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+  },
+  {
+    "id": "club_manchester_city",
+    "type": "club",
+    "name": {
+      "zh": "曼城",
+      "en": "Manchester City"
+    },
+    "abbr": "MCI",
+    "aliases": [
+      "曼彻斯特城"
+    ],
+    "kit": {
+      "colors": [
+        "#75c8fa",
+        "#ffffff",
+        "#ffffff",
+        "#81c5ed"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+  },
+  {
+    "id": "national_norway",
+    "type": "national",
+    "name": {
+      "zh": "挪威",
+      "en": "Norway"
+    },
+    "abbr": "NFF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ec2b3f",
+        "#182658",
+        "#ffffff",
+        "#161e49"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Norway_national_football_team"
+  },
+  {
+    "id": "club_hamburger_sv",
+    "type": "club",
+    "name": {
+      "zh": "汉堡",
+      "en": "Hamburger SV"
+    },
+    "abbr": "HSV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#1251ba",
+        "#e52335",
+        "#284ab7"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "hamburg.png",
+        "from": 1920,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg",
+        "license": "Public domain",
+        "author": "Hamburger SV"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hamburger_SV"
+  },
+  {
+    "id": "club_bayer_leverkusen",
+    "type": "club",
+    "name": {
+      "zh": "勒沃库森",
+      "en": "Bayer Leverkusen"
+    },
+    "abbr": "B04",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e42436",
+        "#16151d",
+        "#16151d",
+        "#ed2437"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen"
+  },
+  {
+    "id": "club_tottenham_hotspur",
+    "type": "club",
+    "name": {
+      "zh": "托特纳姆热刺",
+      "en": "Tottenham Hotspur"
+    },
+    "abbr": "TOT",
+    "aliases": [
+      "热刺"
+    ],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#162551",
+        "#162551",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+  },
+  {
+    "id": "club_los_angeles_fc",
+    "type": "club",
+    "name": {
+      "zh": "洛杉矶FC",
+      "en": "Los Angeles FC"
+    },
+    "abbr": "LAFC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#202125",
+        "#c6a66a",
+        "#212126",
+        "#17171a"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Los_Angeles_FC"
+  },
+  {
+    "id": "national_south_korea",
+    "type": "national",
+    "name": {
+      "zh": "韩国",
+      "en": "South Korea"
+    },
+    "abbr": "KFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed2346",
+        "#1b2441",
+        "#283979",
+        "#e6273c"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/South_Korea_national_football_team"
+  },
+  {
+    "id": "club_dinamo_zagreb",
+    "type": "club",
+    "name": {
+      "zh": "萨格勒布迪纳摩",
+      "en": "Dinamo Zagreb"
+    },
+    "abbr": "DIN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1351bb",
+        "#ffffff",
+        "#1455c8",
+        "#1444bb"
+      ],
+      "pattern": "solid",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb"
+  },
+  {
+    "id": "club_zrinjski_mostar",
+    "type": "club",
+    "name": {
+      "zh": "日林斯基",
+      "en": "Zrinjski Mostar"
+    },
+    "abbr": "ZRI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#eb273a",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "sash",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+  },
+  {
+    "id": "club_inter_zapresic",
+    "type": "club",
+    "name": {
+      "zh": "扎普雷希奇国际",
+      "en": "Inter Zaprešić"
+    },
+    "abbr": "INT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffee18",
+        "#195bb3",
+        "#eed317",
+        "#efd218"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/NK_Inter_Zaprešić"
+  },
+  {
+    "id": "national_croatia",
+    "type": "national",
+    "name": {
+      "zh": "克罗地亚",
+      "en": "Croatia"
+    },
+    "abbr": "HNS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e91f37",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "checks",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Croatia_national_football_team"
+  },
+  {
+    "id": "club_al_mokawloon",
+    "type": "club",
+    "name": {
+      "zh": "阿拉伯承包商",
+      "en": "Al-Mokawloon"
+    },
+    "abbr": "MOK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#efcd17",
+        "#16171b",
+        "#16171b",
+        "#f2c919"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC"
+  },
+  {
+    "id": "club_basel",
+    "type": "club",
+    "name": {
+      "zh": "巴塞尔",
+      "en": "Basel"
+    },
+    "abbr": "FCB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d52644",
+        "#183e88",
+        "#193582",
+        "#183b84"
+      ],
+      "pattern": "halves",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "basel.png",
+        "from": 1993,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Basel_crest.svg",
+        "license": "Public domain",
+        "author": "FC Basel"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/FC_Basel"
+  },
+  {
+    "id": "club_chelsea",
+    "type": "club",
+    "name": {
+      "zh": "切尔西",
+      "en": "Chelsea"
+    },
+    "abbr": "CHE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1b48c8",
+        "#ffffff",
+        "#1442b5",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Chelsea_F.C."
+  },
+  {
+    "id": "club_fiorentina",
+    "type": "club",
+    "name": {
+      "zh": "佛罗伦萨",
+      "en": "Fiorentina"
+    },
+    "abbr": "FIO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#772fc0",
+        "#ffffff",
+        "#672aaa",
+        "#672aaa"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina"
+  },
+  {
+    "id": "club_roma",
+    "type": "club",
+    "name": {
+      "zh": "罗马",
+      "en": "Roma"
+    },
+    "abbr": "ROM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#a71634",
+        "#f6a12d",
+        "#ffffff",
+        "#a51a35"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AS_Roma"
+  },
+  {
+    "id": "club_liverpool",
+    "type": "club",
+    "name": {
+      "zh": "利物浦",
+      "en": "Liverpool"
+    },
+    "abbr": "LIV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d61833",
+        "#ffffff",
+        "#cc102e",
+        "#c21b2c"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+  },
+  {
+    "id": "national_egypt",
+    "type": "national",
+    "name": {
+      "zh": "埃及",
+      "en": "Egypt"
+    },
+    "abbr": "EFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e72335",
+        "#ffffff",
+        "#ffffff",
+        "#1c1920"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Egypt_national_football_team"
+  },
+  {
+    "id": "club_dynamo_moscow",
+    "type": "club",
+    "name": {
+      "zh": "莫斯科迪纳摩",
+      "en": "Dynamo Moscow"
+    },
+    "abbr": "DYN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#144eae",
+        "#ffffff",
+        "#ffffff",
+        "#184fb1"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow"
+  },
+  {
+    "id": "national_soviet_union",
+    "type": "national",
+    "name": {
+      "zh": "苏联",
+      "en": "Soviet Union"
+    },
+    "abbr": "URS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e31b32",
+        "#ffffff",
+        "#ffffff",
+        "#ed222e"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "ussr.png",
+        "from": 1959,
+        "to": 1991,
+        "source": "https://commons.wikimedia.org/wiki/File:Federatsiya_Futbola_SSSR_logo_(variant_3).svg",
+        "license": "Public domain",
+        "author": "Федерация футбола СССР"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Soviet_Union_national_football_team"
+  },
+  {
+    "id": "club_parma",
+    "type": "club",
+    "name": {
+      "zh": "帕尔马",
+      "en": "Parma"
+    },
+    "abbr": "PAR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffdd17",
+        "#174dae",
+        "#174dae",
+        "#ffd827"
+      ],
+      "pattern": "hoops",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+  },
+  {
+    "id": "national_italy",
+    "type": "national",
+    "name": {
+      "zh": "意大利",
+      "en": "Italy"
+    },
+    "abbr": "FIGC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1762d3",
+        "#ffffff",
+        "#ffffff",
+        "#185ac5"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "italy.png",
+        "from": 2023,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_Italy_National_Football_Team_-_2023.svg",
+        "license": "Public domain",
+        "author": "Independent Ideas for Federazione Italiana Giuoco Calcio"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team"
+  },
+  {
+    "id": "club_bayern_munich",
+    "type": "club",
+    "name": {
+      "zh": "拜仁慕尼黑",
+      "en": "Bayern Munich"
+    },
+    "abbr": "BAY",
+    "aliases": [
+      "拜仁"
+    ],
+    "kit": {
+      "colors": [
+        "#e72139",
+        "#ffffff",
+        "#de1934",
+        "#e72139"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "bayern54.png",
+        "from": 1954,
+        "to": 1996,
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_Bayern_Munchen(1954-1996).svg",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author"
+      },
+      {
+        "asset": "bayern02.png",
+        "from": 2002,
+        "to": 2016,
+        "source": "https://commons.wikimedia.org/wiki/File:Logo_FC_Bayern_M%C3%BCnchen_(2002%E2%80%932017).svg",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author. Last version at de.wikipedia was extracted from PDF file and uploaded by Marsupilami."
+      },
+      {
+        "asset": "bayern17.png",
+        "from": 2017,
+        "to": 2023,
+        "source": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2017).svg",
+        "license": "Public domain",
+        "author": "FC Bayern Munich"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+  },
+  {
+    "id": "national_west_germany",
+    "type": "national",
+    "name": {
+      "zh": "西德",
+      "en": "West Germany"
+    },
+    "abbr": "DFB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#151515",
+        "#16161c",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+  },
+  {
+    "id": "club_uniao_sao_joao",
+    "type": "club",
+    "name": {
+      "zh": "圣若昂联盟",
+      "en": "União São João"
+    },
+    "abbr": "USJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#198d4d",
+        "#138c4b",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/União_São_João_Esporte_Clube"
+  },
+  {
+    "id": "club_palmeiras",
+    "type": "club",
+    "name": {
+      "zh": "帕尔梅拉斯",
+      "en": "Palmeiras"
+    },
+    "abbr": "PAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#137749",
+        "#ffffff",
+        "#ffffff",
+        "#187a4b"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "pal.png",
+        "from": 2016,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg",
+        "license": "Public domain",
+        "author": "Sociedade Esportiva Palmeiras"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras"
+  },
+  {
+    "id": "club_fenerbahce",
+    "type": "club",
+    "name": {
+      "zh": "费内巴切",
+      "en": "Fenerbahçe"
+    },
+    "abbr": "FEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f9d720",
+        "#192654",
+        "#ffffff",
+        "#14265e"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Fenerbahçe_S.K._(football_team)"
+  },
+  {
+    "id": "club_anzhi_makhachkala",
+    "type": "club",
+    "name": {
+      "zh": "安郅",
+      "en": "Anzhi Makhachkala"
+    },
+    "abbr": "ANZ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffdc2e",
+        "#177d48",
+        "#ffc928",
+        "#ffcc21"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Anzhi_Makhachkala"
+  },
+  {
+    "id": "club_delhi_dynamos",
+    "type": "club",
+    "name": {
+      "zh": "德里迪纳摩",
+      "en": "Delhi Dynamos"
+    },
+    "abbr": "DEL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#ee8035",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Odisha_FC"
+  },
+  {
+    "id": "club_vissel_kobe",
+    "type": "club",
+    "name": {
+      "zh": "神户胜利船",
+      "en": "Vissel Kobe"
+    },
+    "abbr": "KOB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#a6153d",
+        "#ffffff",
+        "#a6153d",
+        "#a6153d"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Vissel_Kobe"
+  },
+  {
+    "id": "club_emirates",
+    "type": "club",
+    "name": {
+      "zh": "酋长俱乐部",
+      "en": "Emirates"
+    },
+    "abbr": "EMI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#198750",
+        "#ffffff",
+        "#ffffff",
+        "#13754c"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Emirates_Club"
+  },
+  {
+    "id": "national_spain",
+    "type": "national",
+    "name": {
+      "zh": "西班牙",
+      "en": "Spain"
+    },
+    "abbr": "RFEF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed1931",
+        "#fcd42a",
+        "#152a6a",
+        "#162347"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Spain_men's_national_football_team"
+  },
+  {
+    "id": "club_arsenal",
+    "type": "club",
+    "name": {
+      "zh": "阿森纳",
+      "en": "Arsenal"
+    },
+    "abbr": "ARS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e51b34",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "sleeves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C."
+  },
+  {
+    "id": "club_new_york_red_bulls",
+    "type": "club",
+    "name": {
+      "zh": "纽约红牛",
+      "en": "New York Red Bulls"
+    },
+    "abbr": "NYR",
+    "aliases": [
+      "MetroStars"
+    ],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e52338",
+        "#e52338",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/New_York_Red_Bulls"
+  },
+  {
+    "id": "club_malmo_ff",
+    "type": "club",
+    "name": {
+      "zh": "马尔默",
+      "en": "Malmö FF"
+    },
+    "abbr": "MFF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#6ac6ff",
+        "#ffffff",
+        "#ffffff",
+        "#7cc8ed"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Malmö_FF"
+  },
+  {
+    "id": "national_sweden",
+    "type": "national",
+    "name": {
+      "zh": "瑞典",
+      "en": "Sweden"
+    },
+    "abbr": "SWE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffdc36",
+        "#1c53a7",
+        "#2454a5",
+        "#ffd621"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sweden_men's_national_football_team"
+  },
+  {
+    "id": "club_young_survivors",
+    "type": "club",
+    "name": {
+      "zh": "青年幸存者",
+      "en": "Young Survivors"
+    },
+    "abbr": "YS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_bong_range_united",
+    "type": "club",
+    "name": {
+      "zh": "邦山联",
+      "en": "Bong Range United"
+    },
+    "abbr": "BRU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_mighty_barrolle",
+    "type": "club",
+    "name": {
+      "zh": "迈蒂巴罗尔",
+      "en": "Mighty Barrolle"
+    },
+    "abbr": "MB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0000",
+        "#ffffff",
+        "#ff0000",
+        "#ff0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Mighty_Barrolle"
+  },
+  {
+    "id": "club_invincible_eleven",
+    "type": "club",
+    "name": {
+      "zh": "无敌十一人",
+      "en": "Invincible Eleven"
+    },
+    "abbr": "IE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffff00",
+        "#ffffff",
+        "#ffff00",
+        "#ffff00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Invincible_Eleven"
+  },
+  {
+    "id": "club_africa_sports",
+    "type": "club",
+    "name": {
+      "zh": "非洲体育",
+      "en": "Africa Sports"
+    },
+    "abbr": "AS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#008633",
+        "#ffffff",
+        "#ff0000",
+        "#008633"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Africa_Sports_d'Abidjan"
+  },
+  {
+    "id": "club_tonnerre_yaounde",
+    "type": "club",
+    "name": {
+      "zh": "雅温得雷霆",
+      "en": "Tonnerre Yaoundé"
+    },
+    "abbr": "TY",
+    "aliases": [
+      "Tonnerre"
+    ],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Tonnerre_Yaoundé"
+  },
+  {
+    "id": "club_marseille",
+    "type": "club",
+    "name": {
+      "zh": "马赛",
+      "en": "Marseille"
+    },
+    "abbr": "OM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#41bbfb",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+  },
+  {
+    "id": "club_al_jazira",
+    "type": "club",
+    "name": {
+      "zh": "阿布扎比半岛",
+      "en": "Al Jazira"
+    },
+    "abbr": "AJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club"
+  },
+  {
+    "id": "national_liberia",
+    "type": "national",
+    "name": {
+      "zh": "利比里亚",
+      "en": "Liberia"
+    },
+    "abbr": "LFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e32438",
+        "#12357d",
+        "#ffffff",
+        "#e42438"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Liberia_national_football_team"
+  },
+  {
+    "id": "club_al_sadd",
+    "type": "club",
+    "name": {
+      "zh": "萨德",
+      "en": "Al Sadd"
+    },
+    "abbr": "AS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC"
+  },
+  {
+    "id": "club_porto",
+    "type": "club",
+    "name": {
+      "zh": "波尔图",
+      "en": "Porto"
+    },
+    "abbr": "POR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1853c7",
+        "#ffffff",
+        "#184eb1",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Porto"
+  },
+  {
+    "id": "club_monterrey",
+    "type": "club",
+    "name": {
+      "zh": "蒙特雷",
+      "en": "Monterrey"
+    },
+    "abbr": "MON",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000040",
+        "#ffffff",
+        "#000040",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/C.F._Monterrey"
+  },
+  {
+    "id": "club_atletico_madrid",
+    "type": "club",
+    "name": {
+      "zh": "马德里竞技",
+      "en": "Atlético Madrid"
+    },
+    "abbr": "ATM",
+    "aliases": [
+      "马竞"
+    ],
+    "kit": {
+      "colors": [
+        "#e42139",
+        "#ffffff",
+        "#164ab4",
+        "#e3233a"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Atlético_Madrid"
+  },
+  {
+    "id": "club_sagan_tosu",
+    "type": "club",
+    "name": {
+      "zh": "鸟栖砂岩",
+      "en": "Sagan Tosu"
+    },
+    "abbr": "ST",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1CA2D0",
+        "#ffffff",
+        "#1CA2D0",
+        "#1CA2D0"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sagan_Tosu"
+  },
+  {
+    "id": "club_brescia",
+    "type": "club",
+    "name": {
+      "zh": "布雷西亚",
+      "en": "Brescia"
+    },
+    "abbr": "BRE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0033FF",
+        "#ffffff",
+        "#0033FF",
+        "#0033FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Brescia_Calcio"
+  },
+  {
+    "id": "club_reggina",
+    "type": "club",
+    "name": {
+      "zh": "雷吉纳",
+      "en": "Reggina"
+    },
+    "abbr": "REG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#8D0000",
+        "#ffffff",
+        "#8D0000",
+        "#600000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Reggina_Calcio"
+  },
+  {
+    "id": "club_new_york_city_fc",
+    "type": "club",
+    "name": {
+      "zh": "纽约城",
+      "en": "New York City FC"
+    },
+    "abbr": "NYC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#62b7f5",
+        "#1d3a88",
+        "#ffffff",
+        "#62b7f5"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/New_York_City_FC"
+  },
+  {
+    "id": "club_padova",
+    "type": "club",
+    "name": {
+      "zh": "帕多瓦",
+      "en": "Padova"
+    },
+    "abbr": "PAD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Calcio_Padova"
+  },
+  {
+    "id": "club_sydney_fc",
+    "type": "club",
+    "name": {
+      "zh": "悉尼FC",
+      "en": "Sydney FC"
+    },
+    "abbr": "SF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#87CEEB",
+        "#ffffff",
+        "#1C2A47",
+        "#87CEEB"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sydney_FC"
+  },
+  {
+    "id": "club_schalke_04",
+    "type": "club",
+    "name": {
+      "zh": "沙尔克04",
+      "en": "Schalke 04"
+    },
+    "abbr": "S0",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1e55b4",
+        "#ffffff",
+        "#ffffff",
+        "#1e55b4"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Schalke_04"
+  },
+  {
+    "id": "national_germany",
+    "type": "national",
+    "name": {
+      "zh": "德国",
+      "en": "Germany"
+    },
+    "abbr": "DFB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#111621",
+        "#141821",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "dfb.png",
+        "from": 2008,
+        "to": 2016,
+        "source": "https://commons.wikimedia.org/wiki/File:Deutscher_Fu%C3%9Fball-Bund_logo.svg",
+        "license": "Public domain",
+        "author": "Deutscher Fußball-BundHermann-Neuberger-HausOtto-Fleck-Schneise 6D-60528 Frankfurt(SVG created by de:Benutzer:Marsupilami)"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+  },
+  {
+    "id": "club_vfb_stuttgart",
+    "type": "club",
+    "name": {
+      "zh": "斯图加特",
+      "en": "VfB Stuttgart"
+    },
+    "abbr": "VS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart"
+  },
+  {
+    "id": "club_fc_08_homburg",
+    "type": "club",
+    "name": {
+      "zh": "洪堡08",
+      "en": "FC 08 Homburg"
+    },
+    "abbr": "F0H",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00703C",
+        "#ffffff",
+        "#ffffff",
+        "#00703C"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_08_Homburg"
+  },
+  {
+    "id": "club_1_fc_kaiserslautern",
+    "type": "club",
+    "name": {
+      "zh": "凯泽斯劳滕",
+      "en": "1. FC Kaiserslautern"
+    },
+    "abbr": "1FK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0019",
+        "#ffffff",
+        "#ff0019",
+        "#ff0019"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern"
+  },
+  {
+    "id": "club_werder_bremen",
+    "type": "club",
+    "name": {
+      "zh": "云达不莱梅",
+      "en": "Werder Bremen"
+    },
+    "abbr": "SVW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#139758",
+        "#ffffff",
+        "#ffffff",
+        "#187e51"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [
+      {
+        "asset": "bremen.png",
+        "from": 1929,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg",
+        "license": "Public domain",
+        "author": "Unknown authorUnknown author"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen"
+  },
+  {
+    "id": "club_lazio",
+    "type": "club",
+    "name": {
+      "zh": "拉齐奥",
+      "en": "Lazio"
+    },
+    "abbr": "LAZ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#96d7ff",
+        "#ffffff",
+        "#ffffff",
+        "#92d1fe"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/S.S._Lazio"
+  },
+  {
+    "id": "club_1861_nordlingen",
+    "type": "club",
+    "name": {
+      "zh": "诺德林根1861",
+      "en": "1861 Nördlingen"
+    },
+    "abbr": "1N",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/TSV_1861_Nördlingen"
+  },
+  {
+    "id": "club_fort_lauderdale_strikers",
+    "type": "club",
+    "name": {
+      "zh": "劳德代尔堡前锋",
+      "en": "Fort Lauderdale Strikers"
+    },
+    "abbr": "FLS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFCC00",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(1977–1983)"
+  },
+  {
+    "id": "club_everton",
+    "type": "club",
+    "name": {
+      "zh": "埃弗顿",
+      "en": "Everton"
+    },
+    "abbr": "EVE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1c49bd",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Everton_F.C."
+  },
+  {
+    "id": "club_d_c_united",
+    "type": "club",
+    "name": {
+      "zh": "华盛顿联",
+      "en": "D.C. United"
+    },
+    "abbr": "DCU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/D.C._United"
+  },
+  {
+    "id": "club_derby_county",
+    "type": "club",
+    "name": {
+      "zh": "德比郡",
+      "en": "Derby County"
+    },
+    "abbr": "DC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Derby_County_F.C."
+  },
+  {
+    "id": "club_waterford",
+    "type": "club",
+    "name": {
+      "zh": "沃特福德联",
+      "en": "Waterford"
+    },
+    "abbr": "WAT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0044FF",
+        "#ffffff",
+        "#0044FF",
+        "#0044FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Waterford_F.C."
+  },
+  {
+    "id": "club_newcastle_kb_united",
+    "type": "club",
+    "name": {
+      "zh": "纽卡斯尔KB联",
+      "en": "Newcastle KB United"
+    },
+    "abbr": "NKU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#9e3106",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Newcastle_KB_United"
+  },
+  {
+    "id": "club_perth_azzurri",
+    "type": "club",
+    "name": {
+      "zh": "珀斯蓝衣军团",
+      "en": "Perth Azzurri"
+    },
+    "abbr": "PA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#BBF3FF",
+        "#ffffff",
+        "#FFFFFF",
+        "#BBF3FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Perth_SC"
+  },
+  {
+    "id": "club_blacktown_city",
+    "type": "club",
+    "name": {
+      "zh": "布莱克敦城",
+      "en": "Blacktown City"
+    },
+    "abbr": "BC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Blacktown_City_FC"
+  },
+  {
+    "id": "club_leyton_orient",
+    "type": "club",
+    "name": {
+      "zh": "莱顿东方",
+      "en": "Leyton Orient"
+    },
+    "abbr": "LO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+  },
+  {
+    "id": "club_millwall",
+    "type": "club",
+    "name": {
+      "zh": "米尔沃尔",
+      "en": "Millwall"
+    },
+    "abbr": "MIL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000f36",
+        "#ffffff",
+        "#000f36",
+        "#000f36"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Millwall_F.C."
+  },
+  {
+    "id": "club_norwich_city",
+    "type": "club",
+    "name": {
+      "zh": "诺维奇",
+      "en": "Norwich City"
+    },
+    "abbr": "NC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFf00",
+        "#ffffff",
+        "#009A40",
+        "#FFFf00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+  },
+  {
+    "id": "club_leicester_city",
+    "type": "club",
+    "name": {
+      "zh": "莱斯特城",
+      "en": "Leicester City"
+    },
+    "abbr": "LEI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1d52be",
+        "#ffffff",
+        "#1555be",
+        "#184eb6"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+  },
+  {
+    "id": "club_genk",
+    "type": "club",
+    "name": {
+      "zh": "亨克",
+      "en": "Genk"
+    },
+    "abbr": "GEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#007aff",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/KRC_Genk"
+  },
+  {
+    "id": "club_vfl_wolfsburg",
+    "type": "club",
+    "name": {
+      "zh": "沃尔夫斯堡",
+      "en": "VfL Wolfsburg"
+    },
+    "abbr": "VW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1A3A2F",
+        "#ffffff",
+        "#1A3A2F",
+        "#1A3A2F"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/VfL_Wolfsburg"
+  },
+  {
+    "id": "national_belgium",
+    "type": "national",
+    "name": {
+      "zh": "比利时",
+      "en": "Belgium"
+    },
+    "abbr": "BEL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#eb2533",
+        "#ffca32",
+        "#1e1d21",
+        "#e72132"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Belgium_national_football_team"
+  },
+  {
+    "id": "club_lille",
+    "type": "club",
+    "name": {
+      "zh": "里尔",
+      "en": "Lille"
+    },
+    "abbr": "LIL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FE0000",
+        "#ffffff",
+        "#221F64",
+        "#221F64"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Lille_OSC"
+  },
+  {
+    "id": "club_groningen",
+    "type": "club",
+    "name": {
+      "zh": "格罗宁根",
+      "en": "Groningen"
+    },
+    "abbr": "GRO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Groningen"
+  },
+  {
+    "id": "club_celtic",
+    "type": "club",
+    "name": {
+      "zh": "凯尔特人",
+      "en": "Celtic"
+    },
+    "abbr": "CEL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#148552",
+        "#ffffff",
+        "#ffffff",
+        "#178543"
+      ],
+      "pattern": "hoops",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Celtic_F.C."
+  },
+  {
+    "id": "club_southampton",
+    "type": "club",
+    "name": {
+      "zh": "南安普顿",
+      "en": "Southampton"
+    },
+    "abbr": "SOU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e4273a",
+        "#ffffff",
+        "#111527",
+        "#e42c36"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Southampton_F.C."
+  },
+  {
+    "id": "club_delta_warsaw",
+    "type": "club",
+    "name": {
+      "zh": "华沙德尔塔",
+      "en": "Delta Warsaw"
+    },
+    "abbr": "DW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_znicz_pruszkow",
+    "type": "club",
+    "name": {
+      "zh": "普鲁什库夫火炬",
+      "en": "Znicz Pruszków"
+    },
+    "abbr": "ZP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFff88",
+        "#ffffff",
+        "#FF0000",
+        "#FFFF00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Znicz_Pruszków"
+  },
+  {
+    "id": "club_lech_poznan",
+    "type": "club",
+    "name": {
+      "zh": "波兹南莱赫",
+      "en": "Lech Poznań"
+    },
+    "abbr": "LP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Lech_Poznań"
+  },
+  {
+    "id": "national_poland",
+    "type": "national",
+    "name": {
+      "zh": "波兰",
+      "en": "Poland"
+    },
+    "abbr": "POL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e61936",
+        "#e61936",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Poland_national_football_team"
+  },
+  {
+    "id": "national_wales",
+    "type": "national",
+    "name": {
+      "zh": "威尔士",
+      "en": "Wales"
+    },
+    "abbr": "WAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#EF0000",
+        "#ffffff",
+        "#EF0000",
+        "#EF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Wales_national_football_team"
+  },
+  {
+    "id": "club_gladsaxe_hero",
+    "type": "club",
+    "name": {
+      "zh": "格拉萨克瑟英雄",
+      "en": "Gladsaxe-Hero"
+    },
+    "abbr": "GLA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Gladsaxe-Hero_Boldklub"
+  },
+  {
+    "id": "club_hvidovre",
+    "type": "club",
+    "name": {
+      "zh": "哈维德夫",
+      "en": "Hvidovre"
+    },
+    "abbr": "HVI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hvidovre_IF"
+  },
+  {
+    "id": "club_br_ndby",
+    "type": "club",
+    "name": {
+      "zh": "布隆德比",
+      "en": "Brøndby"
+    },
+    "abbr": "BR_",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#003DA5",
+        "#ffffff",
+        "#003DA5",
+        "#003DA5"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Brøndby_IF"
+  },
+  {
+    "id": "club_aston_villa",
+    "type": "club",
+    "name": {
+      "zh": "阿斯顿维拉",
+      "en": "Aston Villa"
+    },
+    "abbr": "AV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#69091C",
+        "#ffffff",
+        "#BBD5F2",
+        "#BBD5F2"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+  },
+  {
+    "id": "national_denmark",
+    "type": "national",
+    "name": {
+      "zh": "丹麦",
+      "en": "Denmark"
+    },
+    "abbr": "DEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e6212b",
+        "#ffffff",
+        "#ffffff",
+        "#e6212b"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Denmark_national_football_team"
+  },
+  {
+    "id": "club_dynamo_kyiv",
+    "type": "club",
+    "name": {
+      "zh": "基辅迪纳摩",
+      "en": "Dynamo Kyiv"
+    },
+    "abbr": "DK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#176FC1",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv"
+  },
+  {
+    "id": "national_ukraine",
+    "type": "national",
+    "name": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "abbr": "UKR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#F9E733",
+        "#ffffff",
+        "#F9E733",
+        "#F9E733"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Ukraine_national_football_team"
+  },
+  {
+    "id": "club_nancy",
+    "type": "club",
+    "name": {
+      "zh": "南锡",
+      "en": "Nancy"
+    },
+    "abbr": "NAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AS_Nancy"
+  },
+  {
+    "id": "club_saint_etienne",
+    "type": "club",
+    "name": {
+      "zh": "圣埃蒂安",
+      "en": "Saint-Étienne"
+    },
+    "abbr": "SAI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#19995c",
+        "#ffffff",
+        "#19995c",
+        "#19995c"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+  },
+  {
+    "id": "national_kuwait",
+    "type": "national",
+    "name": {
+      "zh": "科威特",
+      "en": "Kuwait"
+    },
+    "abbr": "KUW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1049dc",
+        "#ffffff",
+        "#175afd",
+        "#195bd3"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kuwait_national_football_team"
+  },
+  {
+    "id": "club_sao_paulo",
+    "type": "club",
+    "name": {
+      "zh": "圣保罗",
+      "en": "São Paulo"
+    },
+    "abbr": "SPF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#ed2436",
+        "#20222b",
+        "#ffffff"
+      ],
+      "pattern": "band",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/São_Paulo_FC"
+  },
+  {
+    "id": "club_orlando_city",
+    "type": "club",
+    "name": {
+      "zh": "奥兰多城",
+      "en": "Orlando City"
+    },
+    "abbr": "OC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#7460ee",
+        "#ffffff",
+        "#41297a",
+        "#7460ee"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Orlando_City_SC"
+  },
+  {
+    "id": "club_zaragoza",
+    "type": "club",
+    "name": {
+      "zh": "萨拉戈萨",
+      "en": "Zaragoza"
+    },
+    "abbr": "ZAR",
+    "aliases": [
+      "Real Zaragoza"
+    ],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#0000BB",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Real_Zaragoza"
+  },
+  {
+    "id": "club_juventude",
+    "type": "club",
+    "name": {
+      "zh": "尤文图德",
+      "en": "Juventude"
+    },
+    "abbr": "JUV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Esporte_Clube_Juventude"
+  },
+  {
+    "id": "club_vasco_da_gama",
+    "type": "club",
+    "name": {
+      "zh": "瓦斯科达伽马",
+      "en": "Vasco da Gama"
+    },
+    "abbr": "VDG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#141625",
+        "#ffffff",
+        "#ffffff",
+        "#10121c"
+      ],
+      "pattern": "sash",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama"
+  },
+  {
+    "id": "club_valencia",
+    "type": "club",
+    "name": {
+      "zh": "瓦伦西亚",
+      "en": "Valencia"
+    },
+    "abbr": "VAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#202632",
+        "#181821",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Valencia_CF"
+  },
+  {
+    "id": "club_miami_fc",
+    "type": "club",
+    "name": {
+      "zh": "迈阿密FC",
+      "en": "Miami FC"
+    },
+    "abbr": "MF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(2006–2016)"
+  },
+  {
+    "id": "club_adelaide_united",
+    "type": "club",
+    "name": {
+      "zh": "阿德莱德联",
+      "en": "Adelaide United"
+    },
+    "abbr": "AU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#dd001f",
+        "#ffffff",
+        "#121c33",
+        "#dd001f"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Adelaide_United_FC"
+  },
+  {
+    "id": "club_america_rj",
+    "type": "club",
+    "name": {
+      "zh": "里约美洲",
+      "en": "America-RJ"
+    },
+    "abbr": "AME",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#E00000",
+        "#ffffff",
+        "#FFFFFF",
+        "#E00000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+  },
+  {
+    "id": "club_santa_cruz",
+    "type": "club",
+    "name": {
+      "zh": "圣克鲁斯",
+      "en": "Santa Cruz"
+    },
+    "abbr": "SC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube"
+  },
+  {
+    "id": "club_mogi_mirim",
+    "type": "club",
+    "name": {
+      "zh": "莫日米林",
+      "en": "Mogi Mirim"
+    },
+    "abbr": "MM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Mogi_Mirim_Esporte_Clube"
+  },
+  {
+    "id": "club_deportivo_la_coruna",
+    "type": "club",
+    "name": {
+      "zh": "拉科鲁尼亚",
+      "en": "Deportivo La Coruña"
+    },
+    "abbr": "DLC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Deportivo_de_La_Coruña"
+  },
+  {
+    "id": "club_olympiacos",
+    "type": "club",
+    "name": {
+      "zh": "奥林匹亚科斯",
+      "en": "Olympiacos"
+    },
+    "abbr": "OLY",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#FF0000",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C."
+  },
+  {
+    "id": "club_aek_athens",
+    "type": "club",
+    "name": {
+      "zh": "雅典AEK",
+      "en": "AEK Athens"
+    },
+    "abbr": "AA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFE200",
+        "#000000",
+        "#FFE200",
+        "#FFE200"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+  },
+  {
+    "id": "club_bunyodkor",
+    "type": "club",
+    "name": {
+      "zh": "本尤德科",
+      "en": "Bunyodkor"
+    },
+    "abbr": "BUN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#202747",
+        "#ffffff",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Bunyodkor"
+  },
+  {
+    "id": "club_kabuscorp",
+    "type": "club",
+    "name": {
+      "zh": "卡布斯科普",
+      "en": "Kabuscorp"
+    },
+    "abbr": "KAB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0000",
+        "#ffffff",
+        "#ff0000",
+        "#ff0000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kabuscorp_S.C.P."
+  },
+  {
+    "id": "club_sao_caetano",
+    "type": "club",
+    "name": {
+      "zh": "圣卡埃塔诺",
+      "en": "São Caetano"
+    },
+    "abbr": "SC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0511D4",
+        "#000088",
+        "#000088",
+        "#000088"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Associação_Desportiva_São_Caetano"
+  },
+  {
+    "id": "club_serrano",
+    "type": "club",
+    "name": {
+      "zh": "塞拉诺",
+      "en": "Serrano"
+    },
+    "abbr": "SER",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Serrano_Football_Club"
+  },
+  {
+    "id": "club_botafogo",
+    "type": "club",
+    "name": {
+      "zh": "博塔弗戈",
+      "en": "Botafogo"
+    },
+    "abbr": "BOT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#121219",
+        "#181821",
+        "#13171f"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Botafogo_FR"
+  },
+  {
+    "id": "club_atletico_junior",
+    "type": "club",
+    "name": {
+      "zh": "巴兰基亚青年",
+      "en": "Atlético Junior"
+    },
+    "abbr": "AJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000066",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Atlético_Junior"
+  },
+  {
+    "id": "club_sacrofano",
+    "type": "club",
+    "name": {
+      "zh": "萨克罗法诺",
+      "en": "Sacrofano"
+    },
+    "abbr": "SAC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_olaria",
+    "type": "club",
+    "name": {
+      "zh": "奥拉里亚",
+      "en": "Olaria"
+    },
+    "abbr": "OLA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#2E3192",
+        "#ffffff",
+        "#2E3192",
+        "#2E3192"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Olaria_Atlético_Clube"
+  },
+  {
+    "id": "club_internacional",
+    "type": "club",
+    "name": {
+      "zh": "巴西国际",
+      "en": "Internacional"
+    },
+    "abbr": "INT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#EF0000",
+        "#ffffff",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sport_Club_Internacional"
+  },
+  {
+    "id": "club_rosario_central",
+    "type": "club",
+    "name": {
+      "zh": "罗萨里奥中央",
+      "en": "Rosario Central"
+    },
+    "abbr": "RC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Rosario_Central"
+  },
+  {
+    "id": "club_benfica",
+    "type": "club",
+    "name": {
+      "zh": "本菲卡",
+      "en": "Benfica"
+    },
+    "abbr": "BEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed253b",
+        "#ffffff",
+        "#ffffff",
+        "#ed253b"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/S.L._Benfica"
+  },
+  {
+    "id": "club_river_plate",
+    "type": "club",
+    "name": {
+      "zh": "河床",
+      "en": "River Plate"
+    },
+    "abbr": "RIV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#e62936",
+        "#101820",
+        "#ffffff"
+      ],
+      "pattern": "sash",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_River_Plate"
+  },
+  {
+    "id": "club_al_arabi",
+    "type": "club",
+    "name": {
+      "zh": "阿拉比",
+      "en": "Al-Arabi"
+    },
+    "abbr": "AL_",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#EF0000",
+        "#ffffff",
+        "#EF0000",
+        "#EF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)"
+  },
+  {
+    "id": "club_talleres",
+    "type": "club",
+    "name": {
+      "zh": "塔列雷斯",
+      "en": "Talleres"
+    },
+    "abbr": "TAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Talleres_de_Remedios_de_Escalada"
+  },
+  {
+    "id": "club_banfield",
+    "type": "club",
+    "name": {
+      "zh": "班菲尔德",
+      "en": "Banfield"
+    },
+    "abbr": "BAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Banfield"
+  },
+  {
+    "id": "club_villarreal",
+    "type": "club",
+    "name": {
+      "zh": "比利亚雷亚尔",
+      "en": "Villarreal"
+    },
+    "abbr": "VIL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffe225",
+        "#173873",
+        "#ffdf29",
+        "#ffdf29"
+      ],
+      "pattern": "solid",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Villarreal_CF"
+  },
+  {
+    "id": "club_nacional",
+    "type": "club",
+    "name": {
+      "zh": "乌拉圭民族",
+      "en": "Nacional"
+    },
+    "abbr": "NAC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Nacional_de_Football"
+  },
+  {
+    "id": "national_uruguay",
+    "type": "national",
+    "name": {
+      "zh": "乌拉圭",
+      "en": "Uruguay"
+    },
+    "abbr": "URU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#7ac7ff",
+        "#141825",
+        "#121621",
+        "#151819"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Uruguay_national_football_team"
+  },
+  {
+    "id": "club_independiente",
+    "type": "club",
+    "name": {
+      "zh": "独立竞技",
+      "en": "Independiente"
+    },
+    "abbr": "IND",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#FFFFFF",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Independiente"
+  },
+  {
+    "id": "club_cerezo_osaka",
+    "type": "club",
+    "name": {
+      "zh": "大阪樱花",
+      "en": "Cerezo Osaka"
+    },
+    "abbr": "CO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FA1A82",
+        "#ffffff",
+        "#000040",
+        "#001e43"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cerezo_Osaka"
+  },
+  {
+    "id": "club_penarol",
+    "type": "club",
+    "name": {
+      "zh": "佩纳罗尔",
+      "en": "Peñarol"
+    },
+    "abbr": "PEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#FFE517",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Peñarol"
+  },
+  {
+    "id": "club_mumbai_city",
+    "type": "club",
+    "name": {
+      "zh": "孟买城",
+      "en": "Mumbai City"
+    },
+    "abbr": "MC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#6CACE4",
+        "#ffffff",
+        "#6CACE4",
+        "#6CACE4"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Mumbai_City_FC"
+  },
+  {
+    "id": "club_kitchee",
+    "type": "club",
+    "name": {
+      "zh": "杰志",
+      "en": "Kitchee"
+    },
+    "abbr": "KIT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#052d54",
+        "#ffffff",
+        "#052d54",
+        "#052d54"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kitchee_SC"
+  },
+  {
+    "id": "club_danubio",
+    "type": "club",
+    "name": {
+      "zh": "达努比奥",
+      "en": "Danubio"
+    },
+    "abbr": "DAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Danubio_F.C."
+  },
+  {
+    "id": "club_palermo",
+    "type": "club",
+    "name": {
+      "zh": "巴勒莫",
+      "en": "Palermo"
+    },
+    "abbr": "PAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFB8CA",
+        "#ffffff",
+        "#FFB8CA",
+        "#FFB8CA"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Palermo_F.C."
+  },
+  {
+    "id": "club_union_magdalena",
+    "type": "club",
+    "name": {
+      "zh": "马格达莱纳联",
+      "en": "Unión Magdalena"
+    },
+    "abbr": "UM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#E10000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Unión_Magdalena"
+  },
+  {
+    "id": "club_millonarios",
+    "type": "club",
+    "name": {
+      "zh": "百万富翁",
+      "en": "Millonarios"
+    },
+    "abbr": "MIL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0415BA",
+        "#ffffff",
+        "#0415BA",
+        "#0415BA"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Millonarios_F.C."
+  },
+  {
+    "id": "club_deportivo_cali",
+    "type": "club",
+    "name": {
+      "zh": "卡利体育",
+      "en": "Deportivo Cali"
+    },
+    "abbr": "DC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#009A6A",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Deportivo_Cali"
+  },
+  {
+    "id": "club_montpellier",
+    "type": "club",
+    "name": {
+      "zh": "蒙彼利埃",
+      "en": "Montpellier"
+    },
+    "abbr": "MON",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000055",
+        "#ffffff",
+        "#FF6600",
+        "#000055"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Montpellier_HSC"
+  },
+  {
+    "id": "club_real_valladolid",
+    "type": "club",
+    "name": {
+      "zh": "巴拉多利德",
+      "en": "Real Valladolid"
+    },
+    "abbr": "RV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Real_Valladolid"
+  },
+  {
+    "id": "club_independiente_medellin",
+    "type": "club",
+    "name": {
+      "zh": "麦德林独立",
+      "en": "Independiente Medellín"
+    },
+    "abbr": "IM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000049",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Independiente_Medellín"
+  },
+  {
+    "id": "club_tampa_bay_mutiny",
+    "type": "club",
+    "name": {
+      "zh": "坦帕湾反叛",
+      "en": "Tampa Bay Mutiny"
+    },
+    "abbr": "TBM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00FFFF",
+        "#000037",
+        "#000037",
+        "#000037"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Tampa_Bay_Mutiny"
+  },
+  {
+    "id": "club_miami_fusion",
+    "type": "club",
+    "name": {
+      "zh": "迈阿密融合",
+      "en": "Miami Fusion"
+    },
+    "abbr": "MF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1C39BB",
+        "#ffffff",
+        "#1C39BB",
+        "#1C39BB"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Miami_Fusion"
+  },
+  {
+    "id": "club_colorado_rapids",
+    "type": "club",
+    "name": {
+      "zh": "科罗拉多急流",
+      "en": "Colorado Rapids"
+    },
+    "abbr": "CR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Colorado_Rapids"
+  },
+  {
+    "id": "national_colombia",
+    "type": "national",
+    "name": {
+      "zh": "哥伦比亚",
+      "en": "Colombia"
+    },
+    "abbr": "COL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffcc13",
+        "#20519f",
+        "#133670",
+        "#d91e2e"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Colombia_national_football_team"
+  },
+  {
+    "id": "club_envigado",
+    "type": "club",
+    "name": {
+      "zh": "恩维加多",
+      "en": "Envigado"
+    },
+    "abbr": "ENV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#DE4514",
+        "#ffffff",
+        "#DE4514",
+        "#DE4514"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Envigado_F.C."
+  },
+  {
+    "id": "club_al_rayyan",
+    "type": "club",
+    "name": {
+      "zh": "赖扬",
+      "en": "Al-Rayyan"
+    },
+    "abbr": "AL_",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#FF0000",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC"
+  },
+  {
+    "id": "club_rayo_vallecano",
+    "type": "club",
+    "name": {
+      "zh": "巴列卡诺",
+      "en": "Rayo Vallecano"
+    },
+    "abbr": "RV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+  },
+  {
+    "id": "club_leon",
+    "type": "club",
+    "name": {
+      "zh": "莱昂",
+      "en": "León"
+    },
+    "abbr": "LEO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#1c302e",
+        "#14513D"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_León"
+  },
+  {
+    "id": "club_cobresal",
+    "type": "club",
+    "name": {
+      "zh": "科布雷萨尔",
+      "en": "Cobresal"
+    },
+    "abbr": "COB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cobresal"
+  },
+  {
+    "id": "club_cobreandino",
+    "type": "club",
+    "name": {
+      "zh": "科布雷安迪诺",
+      "en": "Cobreandino"
+    },
+    "abbr": "COB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#008B00",
+        "#ffffff",
+        "#008B00",
+        "#008B00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Trasandino_de_Los_Andes"
+  },
+  {
+    "id": "club_st_gallen",
+    "type": "club",
+    "name": {
+      "zh": "圣加仑",
+      "en": "St. Gallen"
+    },
+    "abbr": "SG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#087b57",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_St._Gallen"
+  },
+  {
+    "id": "club_america",
+    "type": "club",
+    "name": {
+      "zh": "墨西哥美洲",
+      "en": "América"
+    },
+    "abbr": "AME",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#FFFFFF",
+        "#FFFF00",
+        "#FFFF00"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_América"
+  },
+  {
+    "id": "club_colo_colo",
+    "type": "club",
+    "name": {
+      "zh": "科洛科洛",
+      "en": "Colo-Colo"
+    },
+    "abbr": "COL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Colo-Colo"
+  },
+  {
+    "id": "national_chile",
+    "type": "national",
+    "name": {
+      "zh": "智利",
+      "en": "Chile"
+    },
+    "abbr": "CHI",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#eb2339",
+        "#2140ad",
+        "#1935a2",
+        "#ffffff"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Chile_national_football_team"
+  },
+  {
+    "id": "club_sportivo_luqueno",
+    "type": "club",
+    "name": {
+      "zh": "卢克尼奥竞技",
+      "en": "Sportivo Luqueño"
+    },
+    "abbr": "SL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFCD00",
+        "#00008A",
+        "#00008A",
+        "#00008A"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sportivo_Luqueño"
+  },
+  {
+    "id": "club_guarani",
+    "type": "club",
+    "name": {
+      "zh": "瓜拉尼",
+      "en": "Guaraní"
+    },
+    "abbr": "GUA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFDF00",
+        "#ffdd00",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Guaraní"
+  },
+  {
+    "id": "club_san_lorenzo",
+    "type": "club",
+    "name": {
+      "zh": "圣洛伦索",
+      "en": "San Lorenzo"
+    },
+    "abbr": "SL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#0000ff",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro"
+  },
+  {
+    "id": "club_velez_sarsfield",
+    "type": "club",
+    "name": {
+      "zh": "萨斯菲尔德",
+      "en": "Vélez Sarsfield"
+    },
+    "abbr": "VS",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#ffffff",
+        "#1b3b8f",
+        "#ffffff",
+        "#ffffff"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+  },
+  {
+    "id": "club_strasbourg",
+    "type": "club",
+    "name": {
+      "zh": "斯特拉斯堡",
+      "en": "Strasbourg"
+    },
+    "abbr": "STR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000DD",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000DD"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace"
+  },
+  {
+    "id": "national_paraguay",
+    "type": "national",
+    "name": {
+      "zh": "巴拉圭",
+      "en": "Paraguay"
+    },
+    "abbr": "PAR",
+    "aliases": [],
+    "kit": {
+      "pattern": "stripes",
+      "kind": "representative",
+      "colors": [
+        "#ffffff",
+        "#d51837",
+        "#1b40a4",
+        "#1645b6"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Paraguay_national_football_team"
+  },
+  {
+    "id": "club_kyoto_purple_sanga",
+    "type": "club",
+    "name": {
+      "zh": "京都紫光",
+      "en": "Kyoto Purple Sanga"
+    },
+    "abbr": "KPS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#33254C",
+        "#4A3667",
+        "#211613",
+        "#433467"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC"
+  },
+  {
+    "id": "club_queens_park_rangers",
+    "type": "club",
+    "name": {
+      "zh": "女王公园巡游者",
+      "en": "Queens Park Rangers"
+    },
+    "abbr": "QPR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#2359c4",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "hoops",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+  },
+  {
+    "id": "club_korea_trust_bank",
+    "type": "club",
+    "name": {
+      "zh": "韩国信托银行",
+      "en": "Korea Trust Bank"
+    },
+    "abbr": "KTB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_rok_air_force_draft",
+    "type": "club",
+    "name": {
+      "zh": "韩国空军",
+      "en": "ROK Air Force (draft)"
+    },
+    "abbr": "RAFD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Gimcheon_Sangmu_FC#History"
+  },
+  {
+    "id": "club_darmstadt_98",
+    "type": "club",
+    "name": {
+      "zh": "达姆施塔特98",
+      "en": "Darmstadt 98"
+    },
+    "abbr": "D9",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1a67c6",
+        "#ffffff",
+        "#ffffff",
+        "#1762cd"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/SV_Darmstadt_98"
+  },
+  {
+    "id": "club_eintracht_frankfurt",
+    "type": "club",
+    "name": {
+      "zh": "法兰克福",
+      "en": "Eintracht Frankfurt"
+    },
+    "abbr": "EF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+  },
+  {
+    "id": "club_gyeongju_khnp",
+    "type": "club",
+    "name": {
+      "zh": "庆州水利核电",
+      "en": "Gyeongju KHNP"
+    },
+    "abbr": "GK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#006400",
+        "#ffffff",
+        "#1A8031",
+        "#1A8031"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Gyeongju_Korea_Hydro_&_Nuclear_Power_FC"
+  },
+  {
+    "id": "club_jeonbuk_hyundai_motors",
+    "type": "club",
+    "name": {
+      "zh": "全北现代",
+      "en": "Jeonbuk Hyundai Motors"
+    },
+    "abbr": "JHM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#7FC652",
+        "#ffffff",
+        "#0A0C0B",
+        "#7FC652"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors"
+  },
+  {
+    "id": "club_beijing_guoan",
+    "type": "club",
+    "name": {
+      "zh": "北京国安",
+      "en": "Beijing Guoan"
+    },
+    "abbr": "BJA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#168555",
+        "#fddb3b",
+        "#158856",
+        "#158856"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C."
+  },
+  {
+    "id": "club_bellmare_hiratsuka",
+    "type": "club",
+    "name": {
+      "zh": "平塚贝尔马雷",
+      "en": "Bellmare Hiratsuka"
+    },
+    "abbr": "BH",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#6fb92e",
+        "#ffffff",
+        "#38e64e",
+        "#08E524"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shonan_Bellmare"
+  },
+  {
+    "id": "club_perugia",
+    "type": "club",
+    "name": {
+      "zh": "佩鲁贾",
+      "en": "Perugia"
+    },
+    "abbr": "PER",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AC_Perugia_Calcio"
+  },
+  {
+    "id": "club_bologna",
+    "type": "club",
+    "name": {
+      "zh": "博洛尼亚",
+      "en": "Bologna"
+    },
+    "abbr": "BOL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00003C",
+        "#ffffff",
+        "#FFFFFF",
+        "#00003C"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bologna_FC_1909"
+  },
+  {
+    "id": "club_bolton_wanderers",
+    "type": "club",
+    "name": {
+      "zh": "博尔顿",
+      "en": "Bolton Wanderers"
+    },
+    "abbr": "BW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+  },
+  {
+    "id": "national_japan",
+    "type": "national",
+    "name": {
+      "zh": "日本",
+      "en": "Japan"
+    },
+    "abbr": "JFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#184dd2",
+        "#ffffff",
+        "#ffffff",
+        "#1741be"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Japan_national_football_team"
+  },
+  {
+    "id": "club_nagoya_grampus_eight",
+    "type": "club",
+    "name": {
+      "zh": "名古屋鲸八",
+      "en": "Nagoya Grampus Eight"
+    },
+    "abbr": "NGE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d70c18",
+        "#ffffff",
+        "#d70c18",
+        "#d70c18"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Nagoya_Grampus"
+  },
+  {
+    "id": "club_vvv_venlo",
+    "type": "club",
+    "name": {
+      "zh": "芬洛",
+      "en": "VVV-Venlo"
+    },
+    "abbr": "VVV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#ffffff",
+        "#000000",
+        "#FFFF00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/VVV-Venlo"
+  },
+  {
+    "id": "club_cska_moscow",
+    "type": "club",
+    "name": {
+      "zh": "莫斯科中央陆军",
+      "en": "CSKA Moscow"
+    },
+    "abbr": "CM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#eb2f2d",
+        "#031b6e",
+        "#0148cc",
+        "#0148cc"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/PFC_CSKA_Moscow"
+  },
+  {
+    "id": "club_pachuca",
+    "type": "club",
+    "name": {
+      "zh": "帕丘卡",
+      "en": "Pachuca"
+    },
+    "abbr": "PAC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/C.F._Pachuca"
+  },
+  {
+    "id": "club_melbourne_victory",
+    "type": "club",
+    "name": {
+      "zh": "墨尔本胜利",
+      "en": "Melbourne Victory"
+    },
+    "abbr": "MV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000947",
+        "#ffffff",
+        "#000947",
+        "#000947"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Melbourne_Victory_FC"
+  },
+  {
+    "id": "club_vitesse",
+    "type": "club",
+    "name": {
+      "zh": "维特斯",
+      "en": "Vitesse"
+    },
+    "abbr": "VIT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFDD00",
+        "#000000",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/SBV_Vitesse"
+  },
+  {
+    "id": "club_neftci_baku",
+    "type": "club",
+    "name": {
+      "zh": "巴库石油工人",
+      "en": "Neftçi Baku"
+    },
+    "abbr": "NB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Neftçi_PFK"
+  },
+  {
+    "id": "club_suduva",
+    "type": "club",
+    "name": {
+      "zh": "苏杜瓦",
+      "en": "Sūduva"
+    },
+    "abbr": "SUD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FK_Sūduva"
+  },
+  {
+    "id": "club_paro",
+    "type": "club",
+    "name": {
+      "zh": "帕罗",
+      "en": "Paro"
+    },
+    "abbr": "PAR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Paro_FC"
+  },
+  {
+    "id": "club_besiktas",
+    "type": "club",
+    "name": {
+      "zh": "贝西克塔斯",
+      "en": "Beşiktaş"
+    },
+    "abbr": "BES",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#ffffff",
+        "#000000",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Beşiktaş_J.K."
+  },
+  {
+    "id": "club_paok",
+    "type": "club",
+    "name": {
+      "zh": "塞萨洛尼基",
+      "en": "PAOK"
+    },
+    "abbr": "PAO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/PAOK_FC"
+  },
+  {
+    "id": "club_sint_truiden",
+    "type": "club",
+    "name": {
+      "zh": "圣图尔登",
+      "en": "Sint-Truiden"
+    },
+    "abbr": "SIN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#ffffff",
+        "#0000FF",
+        "#FFFF00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sint-Truidense_V.V."
+  },
+  {
+    "id": "club_kawasaki_frontale",
+    "type": "club",
+    "name": {
+      "zh": "川崎前锋",
+      "en": "Kawasaki Frontale"
+    },
+    "abbr": "KF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kawasaki_Frontale"
+  },
+  {
+    "id": "club_brighton_hove_albion",
+    "type": "club",
+    "name": {
+      "zh": "布莱顿",
+      "en": "Brighton & Hove Albion"
+    },
+    "abbr": "BHA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1665ce",
+        "#ffffff",
+        "#1454cb",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C."
+  },
+  {
+    "id": "club_union_sg",
+    "type": "club",
+    "name": {
+      "zh": "圣吉罗斯联合",
+      "en": "Union SG"
+    },
+    "abbr": "US",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffe000",
+        "#ffffff",
+        "#000055",
+        "#000055"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise"
+  },
+  {
+    "id": "club_fc_tokyo",
+    "type": "club",
+    "name": {
+      "zh": "东京FC",
+      "en": "FC Tokyo"
+    },
+    "abbr": "FT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#0000B8",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Tokyo"
+  },
+  {
+    "id": "club_yokohama_f_marinos",
+    "type": "club",
+    "name": {
+      "zh": "横滨水手",
+      "en": "Yokohama F. Marinos"
+    },
+    "abbr": "YFM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1354bb",
+        "#ec2333",
+        "#ffffff",
+        "#ed1923"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Yokohama_F._Marinos"
+  },
+  {
+    "id": "club_mallorca",
+    "type": "club",
+    "name": {
+      "zh": "马略卡",
+      "en": "Mallorca"
+    },
+    "abbr": "MAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/RCD_Mallorca"
+  },
+  {
+    "id": "club_getafe",
+    "type": "club",
+    "name": {
+      "zh": "赫塔费",
+      "en": "Getafe"
+    },
+    "abbr": "GET",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#0000ff",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Getafe_CF"
+  },
+  {
+    "id": "club_real_sociedad",
+    "type": "club",
+    "name": {
+      "zh": "皇家社会",
+      "en": "Real Sociedad"
+    },
+    "abbr": "RSO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1767d8",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Real_Sociedad"
+  },
+  {
+    "id": "club_cesena",
+    "type": "club",
+    "name": {
+      "zh": "切塞纳",
+      "en": "Cesena"
+    },
+    "abbr": "CES",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#12132a",
+        "#131421",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AC_Cesena"
+  },
+  {
+    "id": "club_galatasaray",
+    "type": "club",
+    "name": {
+      "zh": "加拉塔萨雷",
+      "en": "Galatasaray"
+    },
+    "abbr": "GAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f01b21",
+        "#ffc217",
+        "#f82e23",
+        "#f12423"
+      ],
+      "pattern": "halves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football_team)"
+  },
+  {
+    "id": "club_dalian_shide",
+    "type": "club",
+    "name": {
+      "zh": "大连实德",
+      "en": "Dalian Shide"
+    },
+    "abbr": "DS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#175aca",
+        "#ffffff",
+        "#1756be",
+        "#175ada"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Dalian_Shide_F.C."
+  },
+  {
+    "id": "club_crystal_palace",
+    "type": "club",
+    "name": {
+      "zh": "水晶宫",
+      "en": "Crystal Palace"
+    },
+    "abbr": "CP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1a55ab",
+        "#e72530",
+        "#183e94",
+        "#1c45aa"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+  },
+  {
+    "id": "club_sheffield_united",
+    "type": "club",
+    "name": {
+      "zh": "谢菲尔德联",
+      "en": "Sheffield United"
+    },
+    "abbr": "SU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed2639",
+        "#ffffff",
+        "#141720",
+        "#15161c"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+  },
+  {
+    "id": "club_chengdu_blades",
+    "type": "club",
+    "name": {
+      "zh": "成都谢菲联",
+      "en": "Chengdu Blades"
+    },
+    "abbr": "CB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ea2139",
+        "#ffffcc",
+        "#141720",
+        "#ee2538"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Chengdu_Tiancheng_F.C."
+  },
+  {
+    "id": "club_beijing_renhe",
+    "type": "club",
+    "name": {
+      "zh": "北京人和",
+      "en": "Beijing Renhe"
+    },
+    "abbr": "BR",
+    "aliases": [
+      "Guizhou Renhe",
+      "Shanghai COSCO Huili",
+      "贵州人和",
+      "上海中远"
+    ],
+    "kit": {
+      "colors": [
+        "#FF7300",
+        "#FF6100",
+        "#FFFFFF",
+        "#FF6100"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Beijing_Renhe_F.C."
+  },
+  {
+    "id": "club_chongqing_lifan",
+    "type": "club",
+    "name": {
+      "zh": "重庆力帆",
+      "en": "Chongqing Lifan"
+    },
+    "abbr": "CL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#090060",
+        "#090060"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Chongqing_Lifan"
+  },
+  {
+    "id": "national_china",
+    "type": "national",
+    "name": {
+      "zh": "中国",
+      "en": "China"
+    },
+    "abbr": "CFA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ee2531",
+        "#ffdb42",
+        "#e42932",
+        "#e22d36"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/China_national_football_team"
+  },
+  {
+    "id": "club_shanghai_port",
+    "type": "club",
+    "name": {
+      "zh": "上海海港",
+      "en": "Shanghai Port"
+    },
+    "abbr": "SIPG",
+    "aliases": [
+      "上海上港",
+      "Shanghai SIPG"
+    ],
+    "kit": {
+      "colors": [
+        "#ed2735",
+        "#191927",
+        "#e82739",
+        "#e82739"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shanghai_Port_F.C."
+  },
+  {
+    "id": "club_espanyol",
+    "type": "club",
+    "name": {
+      "zh": "西班牙人",
+      "en": "Espanyol"
+    },
+    "abbr": "ESP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#2165cf",
+        "#ffffff",
+        "#224bbb",
+        "#ffffff"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/RCD_Espanyol"
+  },
+  {
+    "id": "club_shanghai_shenhua",
+    "type": "club",
+    "name": {
+      "zh": "上海申花",
+      "en": "Shanghai Shenhua"
+    },
+    "abbr": "SH",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1b53cb",
+        "#ef223c",
+        "#ffffff",
+        "#1b52c1"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shanghai_Greenland_Shenhua_F.C."
+  },
+  {
+    "id": "club_dundee",
+    "type": "club",
+    "name": {
+      "zh": "邓迪",
+      "en": "Dundee"
+    },
+    "abbr": "DUN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#172643",
+        "#ffffff",
+        "#FFFFFF",
+        "#172643"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Dundee_F.C."
+  },
+  {
+    "id": "club_cardiff_city",
+    "type": "club",
+    "name": {
+      "zh": "卡迪夫城",
+      "en": "Cardiff City"
+    },
+    "abbr": "CC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+  },
+  {
+    "id": "club_rangers_hkg",
+    "type": "club",
+    "name": {
+      "zh": "香港流浪",
+      "en": "Rangers (HKG)"
+    },
+    "abbr": "RH",
+    "aliases": [
+      "Buler Rangers"
+    ],
+    "kit": {
+      "colors": [
+        "#0d3ec9",
+        "#ffffff",
+        "#0d3ec9",
+        "#0d3ec9"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong_Rangers_FC"
+  },
+  {
+    "id": "club_shanghai_zobon",
+    "type": "club",
+    "name": {
+      "zh": "上海中邦",
+      "en": "Shanghai Zobon"
+    },
+    "abbr": "SZ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF3300",
+        "#ffffff",
+        "#FF3300",
+        "#FF3300"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shanghai_United_F.C."
+  },
+  {
+    "id": "club_liaoning_fc",
+    "type": "club",
+    "name": {
+      "zh": "辽宁队",
+      "en": "Liaoning FC"
+    },
+    "abbr": "LF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#C80815",
+        "#ffffff",
+        "#C80815",
+        "#C80815"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Liaoning_F.C."
+  },
+  {
+    "id": "club_shenzhen_jianlibao",
+    "type": "club",
+    "name": {
+      "zh": "深圳健力宝",
+      "en": "Shenzhen Jianlibao"
+    },
+    "abbr": "SJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF6600",
+        "#ffffff",
+        "#BBBBBB",
+        "#FF6600"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shenzhen_F.C."
+  },
+  {
+    "id": "club_shandong_luneng_taishan",
+    "type": "club",
+    "name": {
+      "zh": "山东泰山",
+      "en": "Shandong Luneng Taishan"
+    },
+    "abbr": "SD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f07620",
+        "#1452ac",
+        "#f07726",
+        "#ef7524"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shandong_Taishan_F.C."
+  },
+  {
+    "id": "club_charlton_athletic",
+    "type": "club",
+    "name": {
+      "zh": "查尔顿竞技",
+      "en": "Charlton Athletic"
+    },
+    "abbr": "CA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0000",
+        "#ffffff",
+        "#ff0000",
+        "#ff0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+  },
+  {
+    "id": "club_guangzhou_fc",
+    "type": "club",
+    "name": {
+      "zh": "广州队",
+      "en": "Guangzhou FC"
+    },
+    "abbr": "GZ",
+    "aliases": [
+      "广州恒大"
+    ],
+    "kit": {
+      "colors": [
+        "#e32338",
+        "#f3c332",
+        "#e32536",
+        "#e32338"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Guangzhou_F.C."
+  },
+  {
+    "id": "club_esteghlal_ardabil",
+    "type": "club",
+    "name": {
+      "zh": "阿尔达比勒独立",
+      "en": "Esteghlal Ardabil"
+    },
+    "abbr": "EA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_taxirani",
+    "type": "club",
+    "name": {
+      "zh": "塔克西拉尼",
+      "en": "Taxirani"
+    },
+    "abbr": "TAX",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_bank_tejarat",
+    "type": "club",
+    "name": {
+      "zh": "德黑兰商业银行",
+      "en": "Bank Tejarat"
+    },
+    "abbr": "BT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bank_Tejarat_F.C."
+  },
+  {
+    "id": "club_persepolis",
+    "type": "club",
+    "name": {
+      "zh": "波斯波利斯",
+      "en": "Persepolis"
+    },
+    "abbr": "PER",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#E50000",
+        "#ffffff",
+        "#E50000",
+        "#E50000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Persepolis_F.C."
+  },
+  {
+    "id": "club_arminia_bielefeld",
+    "type": "club",
+    "name": {
+      "zh": "比勒费尔德",
+      "en": "Arminia Bielefeld"
+    },
+    "abbr": "AB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0030FF",
+        "#ffffff",
+        "#000000",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Arminia_Bielefeld"
+  },
+  {
+    "id": "club_hertha_bsc",
+    "type": "club",
+    "name": {
+      "zh": "柏林赫塔",
+      "en": "Hertha BSC"
+    },
+    "abbr": "HB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#040404",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hertha_BSC"
+  },
+  {
+    "id": "club_al_shabab",
+    "type": "club",
+    "name": {
+      "zh": "利雅得青年",
+      "en": "Al Shabab"
+    },
+    "abbr": "AS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#007819",
+        "#FFFFFF",
+        "#007819",
+        "#007819"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Shabab_Al_Arabi_Club_Dubai"
+  },
+  {
+    "id": "club_saba_battery",
+    "type": "club",
+    "name": {
+      "zh": "萨巴电池",
+      "en": "Saba Battery"
+    },
+    "abbr": "SB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Saba_Qom_F.C."
+  },
+  {
+    "id": "club_saipa",
+    "type": "club",
+    "name": {
+      "zh": "塞帕",
+      "en": "Saipa"
+    },
+    "abbr": "SAI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#F28500",
+        "#ffffff",
+        "#F28500",
+        "#F28500"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Saipa_F.C."
+  },
+  {
+    "id": "national_iran",
+    "type": "national",
+    "name": {
+      "zh": "伊朗",
+      "en": "Iran"
+    },
+    "abbr": "IRN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#EC0000",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Iran_national_football_team"
+  },
+  {
+    "id": "club_shahin_bushehr",
+    "type": "club",
+    "name": {
+      "zh": "布什尔沙欣",
+      "en": "Shahin Bushehr"
+    },
+    "abbr": "SB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shahin_Bushehr_F.C."
+  },
+  {
+    "id": "club_iranjavan",
+    "type": "club",
+    "name": {
+      "zh": "伊朗青年",
+      "en": "Iranjavan"
+    },
+    "abbr": "IRA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/F.C._Iranjavan_Bushehr"
+  },
+  {
+    "id": "club_al_gharafa",
+    "type": "club",
+    "name": {
+      "zh": "加拉法",
+      "en": "Al-Gharafa"
+    },
+    "abbr": "AL_",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFEE00",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al-Gharafa_Sports_Club"
+  },
+  {
+    "id": "club_rio_ave",
+    "type": "club",
+    "name": {
+      "zh": "里奥阿维",
+      "en": "Rio Ave"
+    },
+    "abbr": "RA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#007711",
+        "#007711"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+  },
+  {
+    "id": "club_wolverhampton_wanderers",
+    "type": "club",
+    "name": {
+      "zh": "狼队",
+      "en": "Wolverhampton Wanderers"
+    },
+    "abbr": "WW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#F4B125",
+        "#ffffff",
+        "#000000",
+        "#F4B125"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+  },
+  {
+    "id": "national_saudi_arabia",
+    "type": "national",
+    "name": {
+      "zh": "沙特阿拉伯",
+      "en": "Saudi Arabia"
+    },
+    "abbr": "KSA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#43b88b",
+        "#ffffff",
+        "#43b88b",
+        "#004B49"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team"
+  },
+  {
+    "id": "club_mohun_bagan",
+    "type": "club",
+    "name": {
+      "zh": "莫亨巴根",
+      "en": "Mohun Bagan"
+    },
+    "abbr": "MB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#742439",
+        "#258459",
+        "#ffffff",
+        "#742439"
+      ],
+      "pattern": "halves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant"
+  },
+  {
+    "id": "club_jct",
+    "type": "club",
+    "name": {
+      "zh": "贾加特吉特棉纺",
+      "en": "JCT"
+    },
+    "abbr": "JCT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#cc3333",
+        "#ffffff",
+        "#cc3333",
+        "#cc3333"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/JCT_FC"
+  },
+  {
+    "id": "club_east_bengal",
+    "type": "club",
+    "name": {
+      "zh": "东孟加拉",
+      "en": "East Bengal"
+    },
+    "abbr": "EB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FC2B48",
+        "#ffffff",
+        "#000000",
+        "#FC2B48"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/East_Bengal_FC"
+  },
+  {
+    "id": "club_dempo",
+    "type": "club",
+    "name": {
+      "zh": "丹波",
+      "en": "Dempo"
+    },
+    "abbr": "DEM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Dempo_SC"
+  },
+  {
+    "id": "club_kansas_city_wizards",
+    "type": "club",
+    "name": {
+      "zh": "堪萨斯城巫师",
+      "en": "Kansas City Wizards"
+    },
+    "abbr": "KCW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#a0d0ff",
+        "#ffffff",
+        "#a0d0ff",
+        "#a0d0ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sporting_Kansas_City"
+  },
+  {
+    "id": "club_chirag_united",
+    "type": "club",
+    "name": {
+      "zh": "奇拉格联",
+      "en": "Chirag United"
+    },
+    "abbr": "CU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#24066A",
+        "#ffffff",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/United_SC"
+  },
+  {
+    "id": "club_churchill_brothers",
+    "type": "club",
+    "name": {
+      "zh": "丘吉尔兄弟",
+      "en": "Churchill Brothers"
+    },
+    "abbr": "CB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Churchill_Brothers_FC_Goa"
+  },
+  {
+    "id": "club_bengaluru",
+    "type": "club",
+    "name": {
+      "zh": "班加罗尔",
+      "en": "Bengaluru"
+    },
+    "abbr": "BEN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#273496",
+        "#ffffff",
+        "#273496",
+        "#273496"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bengaluru_FC"
+  },
+  {
+    "id": "national_india",
+    "type": "national",
+    "name": {
+      "zh": "印度",
+      "en": "India"
+    },
+    "abbr": "IND",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00A9FF",
+        "#ffffff",
+        "#00A9FF",
+        "#00A9FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/India_national_football_team"
+  },
+  {
+    "id": "club_bec_tero_sasana",
+    "type": "club",
+    "name": {
+      "zh": "泰路萨萨纳",
+      "en": "BEC Tero Sasana"
+    },
+    "abbr": "BTS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/BEC_Tero_Sasana_F.C."
+  },
+  {
+    "id": "club_muangthong_united",
+    "type": "club",
+    "name": {
+      "zh": "蒙通联",
+      "en": "Muangthong United"
+    },
+    "abbr": "MU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#D20C0C",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Muangthong_United_F.C."
+  },
+  {
+    "id": "club_hokkaido_consadole_sapporo",
+    "type": "club",
+    "name": {
+      "zh": "北海道札幌冈萨多",
+      "en": "Hokkaido Consadole Sapporo"
+    },
+    "abbr": "HCS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo"
+  },
+  {
+    "id": "club_bg_pathum_united",
+    "type": "club",
+    "name": {
+      "zh": "巴吞联",
+      "en": "BG Pathum United"
+    },
+    "abbr": "BPU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+  },
+  {
+    "id": "national_thailand",
+    "type": "national",
+    "name": {
+      "zh": "泰国",
+      "en": "Thailand"
+    },
+    "abbr": "THA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0043B0",
+        "#ffffff",
+        "#0043B0",
+        "#0043B0"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Thailand_national_football_team"
+  },
+  {
+    "id": "club_le_mans",
+    "type": "club",
+    "name": {
+      "zh": "勒芒",
+      "en": "Le Mans"
+    },
+    "abbr": "LM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#FFFF00",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Le_Mans_UC72"
+  },
+  {
+    "id": "club_guingamp",
+    "type": "club",
+    "name": {
+      "zh": "甘冈",
+      "en": "Guingamp"
+    },
+    "abbr": "GUI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/En_Avant_Guingamp"
+  },
+  {
+    "id": "club_montreal_impact",
+    "type": "club",
+    "name": {
+      "zh": "蒙特利尔冲击",
+      "en": "Montreal Impact"
+    },
+    "abbr": "MI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#000000",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/CF_Montréal"
+  },
+  {
+    "id": "club_phoenix_rising",
+    "type": "club",
+    "name": {
+      "zh": "凤凰城崛起",
+      "en": "Phoenix Rising"
+    },
+    "abbr": "PR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#EF0000",
+        "#ffffff",
+        "#EF0000",
+        "#EF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+  },
+  {
+    "id": "national_ivory_coast",
+    "type": "national",
+    "name": {
+      "zh": "科特迪瓦",
+      "en": "Ivory Coast"
+    },
+    "abbr": "CIV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#fa851a",
+        "#088956",
+        "#ffffff",
+        "#138853"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team"
+  },
+  {
+    "id": "club_beveren",
+    "type": "club",
+    "name": {
+      "zh": "贝弗伦",
+      "en": "Beveren"
+    },
+    "abbr": "BEV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#fcdd09",
+        "#ffffff",
+        "#0f47af",
+        "#0f47af"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/K.S.K._Beveren"
+  },
+  {
+    "id": "club_metalurh_donetsk",
+    "type": "club",
+    "name": {
+      "zh": "顿涅茨克冶金",
+      "en": "Metalurh Donetsk"
+    },
+    "abbr": "MD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00003C",
+        "#ffffff",
+        "#00003C",
+        "#00003C"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+  },
+  {
+    "id": "club_qingdao_huanghai",
+    "type": "club",
+    "name": {
+      "zh": "青岛黄海",
+      "en": "Qingdao Huanghai"
+    },
+    "abbr": "QH",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#0000A0",
+        "#0000A0",
+        "#0000A0"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Qingdao_Huanghai_F.C."
+  },
+  {
+    "id": "club_leganes",
+    "type": "club",
+    "name": {
+      "zh": "莱加内斯",
+      "en": "Leganés"
+    },
+    "abbr": "LEG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/CD_Leganés"
+  },
+  {
+    "id": "club_sampdoria",
+    "type": "club",
+    "name": {
+      "zh": "桑普多利亚",
+      "en": "Sampdoria"
+    },
+    "abbr": "SAM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1469ce",
+        "#ffffff",
+        "#ffffff",
+        "#215bfc"
+      ],
+      "pattern": "band",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+  },
+  {
+    "id": "club_antalyaspor",
+    "type": "club",
+    "name": {
+      "zh": "安塔利亚体育",
+      "en": "Antalyaspor"
+    },
+    "abbr": "ANT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Antalyaspor"
+  },
+  {
+    "id": "club_konyaspor",
+    "type": "club",
+    "name": {
+      "zh": "科尼亚体育",
+      "en": "Konyaspor"
+    },
+    "abbr": "KON",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#008250",
+        "#ffffff",
+        "#008250",
+        "#008250"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Konyaspor"
+  },
+  {
+    "id": "club_qatar_sc",
+    "type": "club",
+    "name": {
+      "zh": "卡塔尔体育",
+      "en": "Qatar SC"
+    },
+    "abbr": "QS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#ffffff",
+        "#FFFF00",
+        "#FFFF00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Qatar_Sports_Club"
+  },
+  {
+    "id": "national_cameroon",
+    "type": "national",
+    "name": {
+      "zh": "喀麦隆",
+      "en": "Cameroon"
+    },
+    "abbr": "CMR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0a8c55",
+        "#fde21c",
+        "#eb203a",
+        "#ffec2c"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cameroon_national_football_team"
+  },
+  {
+    "id": "club_eclair_de_douala",
+    "type": "club",
+    "name": {
+      "zh": "杜阿拉闪电",
+      "en": "Éclair de Douala"
+    },
+    "abbr": "EDD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "club_leopard_douala",
+    "type": "club",
+    "name": {
+      "zh": "杜阿拉猎豹",
+      "en": "Léopard Douala"
+    },
+    "abbr": "LD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Léopard_Douala"
+  },
+  {
+    "id": "club_valenciennes",
+    "type": "club",
+    "name": {
+      "zh": "瓦朗谢讷",
+      "en": "Valenciennes"
+    },
+    "abbr": "VAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f03248",
+        "#ffffff",
+        "#ffffff",
+        "#ee1325"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Valenciennes_FC"
+  },
+  {
+    "id": "club_bastia",
+    "type": "club",
+    "name": {
+      "zh": "巴斯蒂亚",
+      "en": "Bastia"
+    },
+    "abbr": "BAS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000ff",
+        "#ffffff",
+        "#0000ff",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/SC_Bastia"
+  },
+  {
+    "id": "club_saint_pierroise",
+    "type": "club",
+    "name": {
+      "zh": "圣皮埃尔",
+      "en": "Saint-Pierroise"
+    },
+    "abbr": "SAI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#ffffff",
+        "#000000",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/JS_Saint-Pierroise"
+  },
+  {
+    "id": "club_pelita_jaya",
+    "type": "club",
+    "name": {
+      "zh": "佩利塔查亚",
+      "en": "Pelita Jaya"
+    },
+    "abbr": "PJ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#DE002D",
+        "#ffffff",
+        "#000000",
+        "#DE002D"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Pelita_Jaya"
+  },
+  {
+    "id": "club_putra_samarinda",
+    "type": "club",
+    "name": {
+      "zh": "萨马林达之子",
+      "en": "Putra Samarinda"
+    },
+    "abbr": "PS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bali_United_F.C."
+  },
+  {
+    "id": "club_metz",
+    "type": "club",
+    "name": {
+      "zh": "梅斯",
+      "en": "Metz"
+    },
+    "abbr": "MET",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#801d46",
+        "#ffffff",
+        "#ffffff",
+        "#801d46"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Metz"
+  },
+  {
+    "id": "national_senegal",
+    "type": "national",
+    "name": {
+      "zh": "塞内加尔",
+      "en": "Senegal"
+    },
+    "abbr": "SEN",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#ffffff",
+        "#1ba859",
+        "#ffffff",
+        "#ffffff"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Senegal_national_football_team"
+  },
+  {
+    "id": "club_borussia_neunkirchen",
+    "type": "club",
+    "name": {
+      "zh": "诺因基兴",
+      "en": "Borussia Neunkirchen"
+    },
+    "abbr": "BN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Borussia_Neunkirchen"
+  },
+  {
+    "id": "club_hull_city",
+    "type": "club",
+    "name": {
+      "zh": "赫尔城",
+      "en": "Hull City"
+    },
+    "abbr": "HC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+  },
+  {
+    "id": "club_durgapur_vox_champions",
+    "type": "club",
+    "name": {
+      "zh": "杜尔加布尔冠军",
+      "en": "Durgapur Vox Champions"
+    },
+    "abbr": "DVC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": null
+  },
+  {
+    "id": "national_nigeria",
+    "type": "national",
+    "name": {
+      "zh": "尼日利亚",
+      "en": "Nigeria"
+    },
+    "abbr": "NGA",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#139346",
+        "#ffffff",
+        "#109248",
+        "#149754"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Nigeria_national_football_team"
+  },
+  {
+    "id": "club_iwuanyanwu_nationale",
+    "type": "club",
+    "name": {
+      "zh": "伊武安亚努国民",
+      "en": "Iwuanyanwu Nationale"
+    },
+    "abbr": "IN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Heartland_F.C."
+  },
+  {
+    "id": "club_west_bromwich_albion",
+    "type": "club",
+    "name": {
+      "zh": "西布朗",
+      "en": "West Bromwich Albion"
+    },
+    "abbr": "WBA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#091453",
+        "#ffffff",
+        "#FFFFFF",
+        "#091453"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+  },
+  {
+    "id": "club_portsmouth",
+    "type": "club",
+    "name": {
+      "zh": "朴茨茅斯",
+      "en": "Portsmouth"
+    },
+    "abbr": "POR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+  },
+  {
+    "id": "club_lyon",
+    "type": "club",
+    "name": {
+      "zh": "里昂",
+      "en": "Lyon"
+    },
+    "abbr": "LYO",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#ffffff",
+        "#1858c7",
+        "#ffffff",
+        "#ffffff"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
+  },
+  {
+    "id": "club_panathinaikos",
+    "type": "club",
+    "name": {
+      "zh": "帕纳辛奈科斯",
+      "en": "Panathinaikos"
+    },
+    "abbr": "PAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1b6a64",
+        "#ffffff",
+        "#1b6a64",
+        "#1b6a64"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+  },
+  {
+    "id": "club_persib_bandung",
+    "type": "club",
+    "name": {
+      "zh": "万隆",
+      "en": "Persib Bandung"
+    },
+    "abbr": "PB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0d2d8b",
+        "#ffffff",
+        "#0d2d8b",
+        "#0d2d8b"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Persib_Bandung"
+  },
+  {
+    "id": "club_sabail",
+    "type": "club",
+    "name": {
+      "zh": "萨拜尔",
+      "en": "Sabail"
+    },
+    "abbr": "SAB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sabail_FK"
+  },
+  {
+    "id": "national_ghana",
+    "type": "national",
+    "name": {
+      "zh": "加纳",
+      "en": "Ghana"
+    },
+    "abbr": "GHA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#262a2f",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team"
+  },
+  {
+    "id": "club_liberty_professionals",
+    "type": "club",
+    "name": {
+      "zh": "自由职业者",
+      "en": "Liberty Professionals"
+    },
+    "abbr": "LP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#FFFFFF",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Liberty_Professionals_F.C."
+  },
+  {
+    "id": "club_udinese",
+    "type": "club",
+    "name": {
+      "zh": "乌迪内斯",
+      "en": "Udinese"
+    },
+    "abbr": "UDI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Udinese_Calcio"
+  },
+  {
+    "id": "club_modena",
+    "type": "club",
+    "name": {
+      "zh": "摩德纳",
+      "en": "Modena"
+    },
+    "abbr": "MOD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffec00",
+        "#ffffff",
+        "#000040",
+        "#000040"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Modena_F.C."
+  },
+  {
+    "id": "club_rennes",
+    "type": "club",
+    "name": {
+      "zh": "雷恩",
+      "en": "Rennes"
+    },
+    "abbr": "REN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+  },
+  {
+    "id": "club_sunderland",
+    "type": "club",
+    "name": {
+      "zh": "桑德兰",
+      "en": "Sunderland"
+    },
+    "abbr": "SUN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#de2133",
+        "#ffffff",
+        "#15151f",
+        "#e2233a"
+      ],
+      "pattern": "stripes",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+  },
+  {
+    "id": "club_al_ain",
+    "type": "club",
+    "name": {
+      "zh": "艾因",
+      "en": "Al Ain"
+    },
+    "abbr": "AA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#8754b0",
+        "#ffffff",
+        "#8754b0",
+        "#8754b0"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Ain_FC"
+  },
+  {
+    "id": "club_shabab_al_ahli",
+    "type": "club",
+    "name": {
+      "zh": "迪拜青年国民",
+      "en": "Shabab Al Ahli"
+    },
+    "abbr": "SAA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FE3502",
+        "#ffffff",
+        "#FE3502",
+        "#FE3502"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Shabab_Al_Ahli_Club"
+  },
+  {
+    "id": "club_kayserispor",
+    "type": "club",
+    "name": {
+      "zh": "开塞利体育",
+      "en": "Kayserispor"
+    },
+    "abbr": "KAY",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#AE1022",
+        "#FF0000",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Kayserispor"
+  },
+  {
+    "id": "club_northeast_united",
+    "type": "club",
+    "name": {
+      "zh": "东北联",
+      "en": "NorthEast United"
+    },
+    "abbr": "NU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/NorthEast_United"
+  },
+  {
+    "id": "club_legon_cities",
+    "type": "club",
+    "name": {
+      "zh": "莱贡城市",
+      "en": "Legon Cities"
+    },
+    "abbr": "LC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Legon_Cities_FC"
+  },
+  {
+    "id": "national_morocco",
+    "type": "national",
+    "name": {
+      "zh": "摩洛哥",
+      "en": "Morocco"
+    },
+    "abbr": "MAR",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#ed1b3a",
+        "#008552",
+        "#12865e",
+        "#de172e"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Morocco_national_football_team"
+  },
+  {
+    "id": "club_quimper",
+    "type": "club",
+    "name": {
+      "zh": "坎佩尔",
+      "en": "Quimper"
+    },
+    "abbr": "QUI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Quimper_Kerfeunteun_F.C."
+  },
+  {
+    "id": "club_le_havre",
+    "type": "club",
+    "name": {
+      "zh": "勒阿弗尔",
+      "en": "Le Havre"
+    },
+    "abbr": "LH",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#8ed6f9",
+        "#0d2142",
+        "#0d2142",
+        "#0d2142"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Le_Havre_AC"
+  },
+  {
+    "id": "club_al_ahli",
+    "type": "club",
+    "name": {
+      "zh": "吉达国民",
+      "en": "Al-Ahli"
+    },
+    "abbr": "AL_",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#008456"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC"
+  },
+  {
+    "id": "national_algeria",
+    "type": "national",
+    "name": {
+      "zh": "阿尔及利亚",
+      "en": "Algeria"
+    },
+    "abbr": "ALG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#128f49",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Algeria_national_football_team"
+  },
+  {
+    "id": "club_highlanders",
+    "type": "club",
+    "name": {
+      "zh": "高地人",
+      "en": "Highlanders"
+    },
+    "abbr": "HIG",
+    "aliases": [],
+    "kit": {
+      "pattern": "stripes",
+      "kind": "representative",
+      "colors": [
+        "#151515",
+        "#ffffff",
+        "#151515",
+        "#151515"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Highlanders_F.C."
+  },
+  {
+    "id": "club_chibuku_shumba",
+    "type": "club",
+    "name": {
+      "zh": "奇布库雄狮",
+      "en": "Chibuku Shumba"
+    },
+    "abbr": "CS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Black_Aces_FC"
+  },
+  {
+    "id": "club_highlands_park",
+    "type": "club",
+    "name": {
+      "zh": "高地公园",
+      "en": "Highlands Park"
+    },
+    "abbr": "HP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Highlands_Park_F.C._(1959)"
+  },
+  {
+    "id": "club_durban_city",
+    "type": "club",
+    "name": {
+      "zh": "德班城",
+      "en": "Durban City"
+    },
+    "abbr": "DC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FECD27",
+        "#ffffff",
+        "#271914",
+        "#271914"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Durban_City_F.C._(1959)"
+  },
+  {
+    "id": "club_vancouver_whitecaps",
+    "type": "club",
+    "name": {
+      "zh": "温哥华白浪（北美联赛）",
+      "en": "Vancouver Whitecaps"
+    },
+    "abbr": "VW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#002D72",
+        "#ffffff",
+        "#002D72",
+        "#002D72"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_(NASL)"
+  },
+  {
+    "id": "club_crewe_alexandra",
+    "type": "club",
+    "name": {
+      "zh": "克鲁",
+      "en": "Crewe Alexandra"
+    },
+    "abbr": "CA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ff0000",
+        "#ffffff",
+        "#FFFFFF",
+        "#ff0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+  },
+  {
+    "id": "club_stoke_city",
+    "type": "club",
+    "name": {
+      "zh": "斯托克城",
+      "en": "Stoke City"
+    },
+    "abbr": "SC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+  },
+  {
+    "id": "club_plymouth_argyle",
+    "type": "club",
+    "name": {
+      "zh": "普利茅斯",
+      "en": "Plymouth Argyle"
+    },
+    "abbr": "PA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#003C2B",
+        "#ffffff",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
+  },
+  {
+    "id": "club_oxford_united",
+    "type": "club",
+    "name": {
+      "zh": "牛津联",
+      "en": "Oxford United"
+    },
+    "abbr": "OU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#F9E758",
+        "#000040",
+        "#000040",
+        "#F9E758"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Oxford_United_F.C."
+  },
+  {
+    "id": "club_sheffield_wednesday",
+    "type": "club",
+    "name": {
+      "zh": "谢周三",
+      "en": "Sheffield Wednesday"
+    },
+    "abbr": "SW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0257BD",
+        "#ffffff",
+        "#000000",
+        "#0257BD"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+  },
+  {
+    "id": "club_oldham_athletic",
+    "type": "club",
+    "name": {
+      "zh": "奥尔德姆",
+      "en": "Oldham Athletic"
+    },
+    "abbr": "OA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0044FF",
+        "#ffffff",
+        "#0044FF",
+        "#0044FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
+  },
+  {
+    "id": "club_chesham_united",
+    "type": "club",
+    "name": {
+      "zh": "切舍姆联",
+      "en": "Chesham United"
+    },
+    "abbr": "CU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#970045",
+        "#ffffff",
+        "#970045",
+        "#970045"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Chesham_United_F.C."
+  },
+  {
+    "id": "club_bury",
+    "type": "club",
+    "name": {
+      "zh": "伯里",
+      "en": "Bury"
+    },
+    "abbr": "BUR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#093bde",
+        "#093bde"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bury_F.C."
+  },
+  {
+    "id": "club_lincoln_city",
+    "type": "club",
+    "name": {
+      "zh": "林肯城",
+      "en": "Lincoln City"
+    },
+    "abbr": "LC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ce131a",
+        "#ffffff",
+        "#1c1819",
+        "#ec1c40"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+  },
+  {
+    "id": "club_northwich_victoria",
+    "type": "club",
+    "name": {
+      "zh": "诺斯维奇维多利亚",
+      "en": "Northwich Victoria"
+    },
+    "abbr": "NV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#004000",
+        "#ffffff",
+        "#FFFFFF",
+        "#004000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+  },
+  {
+    "id": "club_hellenic",
+    "type": "club",
+    "name": {
+      "zh": "希腊人",
+      "en": "Hellenic"
+    },
+    "abbr": "HEL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#CF1020",
+        "#000080",
+        "#CF1020",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Thanda_Royal_Zulu_F.C."
+  },
+  {
+    "id": "club_glasshoughton_welfare",
+    "type": "club",
+    "name": {
+      "zh": "格拉斯霍顿福利",
+      "en": "Glasshoughton Welfare"
+    },
+    "abbr": "GW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Glasshoughton_Welfare_A.F.C."
+  },
+  {
+    "id": "national_zimbabwe",
+    "type": "national",
+    "name": {
+      "zh": "津巴布韦",
+      "en": "Zimbabwe"
+    },
+    "abbr": "ZIM",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#ffdf17",
+        "#138659",
+        "#1e963c",
+        "#ffdf17"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_national_football_team"
+  },
+  {
+    "id": "club_san_jose_earthquakes",
+    "type": "club",
+    "name": {
+      "zh": "圣何塞地震",
+      "en": "San Jose Earthquakes"
+    },
+    "abbr": "SJE",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0079fb",
+        "#000000",
+        "#000000",
+        "#0079fb"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+  },
+  {
+    "id": "national_united_states",
+    "type": "national",
+    "name": {
+      "zh": "美国",
+      "en": "United States"
+    },
+    "abbr": "USA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#192853",
+        "#172760",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/United_States_men's_national_soccer_team"
+  },
+  {
+    "id": "club_new_england_revolution",
+    "type": "club",
+    "name": {
+      "zh": "新英格兰革命",
+      "en": "New England Revolution"
+    },
+    "abbr": "NER",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#122946",
+        "#ffffff",
+        "#122946",
+        "#122946"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/New_England_Revolution"
+  },
+  {
+    "id": "club_fulham",
+    "type": "club",
+    "name": {
+      "zh": "富勒姆",
+      "en": "Fulham"
+    },
+    "abbr": "FUL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#212327",
+        "#212327",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Fulham_F.C."
+  },
+  {
+    "id": "club_seattle_sounders_fc",
+    "type": "club",
+    "name": {
+      "zh": "西雅图海湾人",
+      "en": "Seattle Sounders FC"
+    },
+    "abbr": "SSF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00bd62",
+        "#ffffff",
+        "#97EAE0",
+        "#97EAE0"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC"
+  },
+  {
+    "id": "club_north_jersey_imperials",
+    "type": "club",
+    "name": {
+      "zh": "北泽西帝国",
+      "en": "North Jersey Imperials"
+    },
+    "abbr": "NJI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/North_Jersey_Imperials"
+  },
+  {
+    "id": "club_memphis_901",
+    "type": "club",
+    "name": {
+      "zh": "孟菲斯901",
+      "en": "Memphis 901"
+    },
+    "abbr": "M9",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Memphis_901_FC"
+  },
+  {
+    "id": "club_vancouver_whitecaps_fc",
+    "type": "club",
+    "name": {
+      "zh": "温哥华白浪",
+      "en": "Vancouver Whitecaps FC"
+    },
+    "abbr": "VWF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#001f5e",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC"
+  },
+  {
+    "id": "national_canada",
+    "type": "national",
+    "name": {
+      "zh": "加拿大",
+      "en": "Canada"
+    },
+    "abbr": "CAN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f31a22",
+        "#ffffff",
+        "#f31a22",
+        "#f31a22"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Canada_men's_national_soccer_team"
+  },
+  {
+    "id": "club_kaa_gent",
+    "type": "club",
+    "name": {
+      "zh": "根特",
+      "en": "KAA Gent"
+    },
+    "abbr": "KG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0023DD",
+        "#ffffff",
+        "#0023DD",
+        "#0023DD"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/KAA_Gent"
+  },
+  {
+    "id": "club_pumas_unam",
+    "type": "club",
+    "name": {
+      "zh": "美洲狮",
+      "en": "Pumas UNAM"
+    },
+    "abbr": "PU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#131739",
+        "#FFFFFF",
+        "#131739",
+        "#131739"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Pumas_UNAM"
+  },
+  {
+    "id": "club_san_diego_sockers",
+    "type": "club",
+    "name": {
+      "zh": "圣迭戈袜子",
+      "en": "San Diego Sockers"
+    },
+    "abbr": "SDS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FEFEFE",
+        "#ffffff",
+        "#1954CD",
+        "#FECD27"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/San_Diego_Sockers_(1978–1996)"
+  },
+  {
+    "id": "club_atlante",
+    "type": "club",
+    "name": {
+      "zh": "亚特兰特",
+      "en": "Atlante"
+    },
+    "abbr": "ATL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1c1c57",
+        "#ffffff",
+        "#1c1c57",
+        "#1c1c57"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Atlante_F.C."
+  },
+  {
+    "id": "club_stahl_linz",
+    "type": "club",
+    "name": {
+      "zh": "林茨钢铁",
+      "en": "Stahl Linz"
+    },
+    "abbr": "SL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Linz"
+  },
+  {
+    "id": "club_dallas_burn",
+    "type": "club",
+    "name": {
+      "zh": "达拉斯燃烧",
+      "en": "Dallas Burn"
+    },
+    "abbr": "DB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed2031",
+        "#10121e",
+        "#11121c",
+        "#e02a44"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Dallas"
+  },
+  {
+    "id": "club_atletico_celaya",
+    "type": "club",
+    "name": {
+      "zh": "塞拉亚竞技",
+      "en": "Atlético Celaya"
+    },
+    "abbr": "AC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Atlético_Celaya"
+  },
+  {
+    "id": "national_mexico",
+    "type": "national",
+    "name": {
+      "zh": "墨西哥",
+      "en": "Mexico"
+    },
+    "abbr": "MEX",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#168650",
+        "#e42936",
+        "#ffffff",
+        "#e3243b"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Mexico_national_football_team"
+  },
+  {
+    "id": "club_atlas",
+    "type": "club",
+    "name": {
+      "zh": "阿特拉斯",
+      "en": "Atlas"
+    },
+    "abbr": "ATL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#D4AF37",
+        "#000000",
+        "#000000",
+        "#1B1B1B"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Atlas_F.C."
+  },
+  {
+    "id": "club_hellas_verona",
+    "type": "club",
+    "name": {
+      "zh": "维罗纳",
+      "en": "Hellas Verona"
+    },
+    "abbr": "HV",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#203664",
+        "#ffffff",
+        "#203664",
+        "#203664"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hellas_Verona_F.C."
+  },
+  {
+    "id": "club_san_luis",
+    "type": "club",
+    "name": {
+      "zh": "圣路易斯",
+      "en": "San Luis"
+    },
+    "abbr": "SL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/San_Luis_F.C."
+  },
+  {
+    "id": "club_ajaccio",
+    "type": "club",
+    "name": {
+      "zh": "阿雅克肖",
+      "en": "Ajaccio"
+    },
+    "abbr": "AJA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AC_Ajaccio"
+  },
+  {
+    "id": "club_malaga",
+    "type": "club",
+    "name": {
+      "zh": "马拉加",
+      "en": "Málaga"
+    },
+    "abbr": "MAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#103E9E",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Málaga_CF"
+  },
+  {
+    "id": "club_granada",
+    "type": "club",
+    "name": {
+      "zh": "格拉纳达",
+      "en": "Granada"
+    },
+    "abbr": "GRA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#E00000",
+        "#ffffff",
+        "#0000DD",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Granada_CF"
+  },
+  {
+    "id": "club_standard_liege",
+    "type": "club",
+    "name": {
+      "zh": "标准列日",
+      "en": "Standard Liège"
+    },
+    "abbr": "SL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#DD0000",
+        "#ffffff",
+        "#DD0000",
+        "#DD0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Standard_Liège"
+  },
+  {
+    "id": "club_salernitana",
+    "type": "club",
+    "name": {
+      "zh": "萨勒尼塔纳",
+      "en": "Salernitana"
+    },
+    "abbr": "SAL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#671912",
+        "#ffffff",
+        "#671912",
+        "#671912"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/US_Salernitana_1919"
+  },
+  {
+    "id": "club_avs",
+    "type": "club",
+    "name": {
+      "zh": "阿维什",
+      "en": "AVS"
+    },
+    "abbr": "AVS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d0d6dc",
+        "#455478",
+        "#363b57",
+        "#e1e9fa"
+      ],
+      "pattern": "trim",
+      "kind": "neutral"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
+  },
+  {
+    "id": "club_ael_limassol",
+    "type": "club",
+    "name": {
+      "zh": "利马索尔AEL",
+      "en": "AEL Limassol"
+    },
+    "abbr": "AL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FBD016",
+        "#284bd6",
+        "#284bd6",
+        "#FBD016"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/AEL_Limassol"
+  },
+  {
+    "id": "club_guadalajara",
+    "type": "club",
+    "name": {
+      "zh": "瓜达拉哈拉",
+      "en": "Guadalajara"
+    },
+    "abbr": "GUA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000040",
+        "#000040"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/C.D._Guadalajara"
+  },
+  {
+    "id": "club_west_ham_united",
+    "type": "club",
+    "name": {
+      "zh": "西汉姆联",
+      "en": "West Ham United"
+    },
+    "abbr": "WHU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#852842",
+        "#7dcfff",
+        "#ffffff",
+        "#6fc8fe"
+      ],
+      "pattern": "sleeves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+  },
+  {
+    "id": "club_saprissa",
+    "type": "club",
+    "name": {
+      "zh": "萨普里萨",
+      "en": "Saprissa"
+    },
+    "abbr": "SAP",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#830042"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Deportivo_Saprissa"
+  },
+  {
+    "id": "club_albacete",
+    "type": "club",
+    "name": {
+      "zh": "阿尔瓦塞特",
+      "en": "Albacete"
+    },
+    "abbr": "ALB",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Albacete_Balompié"
+  },
+  {
+    "id": "club_nottingham_forest",
+    "type": "club",
+    "name": {
+      "zh": "诺丁汉森林",
+      "en": "Nottingham Forest"
+    },
+    "abbr": "NF",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#d70926",
+        "#ffffff",
+        "#FFFFFF",
+        "#d70926"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+  },
+  {
+    "id": "national_costa_rica",
+    "type": "national",
+    "name": {
+      "zh": "哥斯达黎加",
+      "en": "Costa Rica"
+    },
+    "abbr": "CRC",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#df1935",
+        "#ffffff",
+        "#15285b",
+        "#e31c34"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica_national_football_team"
+  },
+  {
+    "id": "club_blackburn_rovers",
+    "type": "club",
+    "name": {
+      "zh": "布莱克本",
+      "en": "Blackburn Rovers"
+    },
+    "abbr": "BR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#1f97e6",
+        "#1f97e6",
+        "#1f97e6"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+  },
+  {
+    "id": "club_birmingham_city",
+    "type": "club",
+    "name": {
+      "zh": "伯明翰城",
+      "en": "Birmingham City"
+    },
+    "abbr": "BC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+  },
+  {
+    "id": "national_trinidad_and_tobago",
+    "type": "national",
+    "name": {
+      "zh": "特立尼达和多巴哥",
+      "en": "Trinidad and Tobago"
+    },
+    "abbr": "TRI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0013",
+        "#000000",
+        "#000000",
+        "#FF0000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_national_football_team"
+  },
+  {
+    "id": "club_sydney_united",
+    "type": "club",
+    "name": {
+      "zh": "悉尼联",
+      "en": "Sydney United"
+    },
+    "abbr": "SU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#DC143C",
+        "#ffffff",
+        "#FFFFFF",
+        "#0000ff"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Sydney_United_58_FC"
+  },
+  {
+    "id": "club_hangzhou_greentown",
+    "type": "club",
+    "name": {
+      "zh": "杭州绿城",
+      "en": "Hangzhou Greentown"
+    },
+    "abbr": "HG",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#006030",
+        "#ffffff",
+        "#006030",
+        "#006030"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hangzhou_Greentown_F.C."
+  },
+  {
+    "id": "club_melbourne_city",
+    "type": "club",
+    "name": {
+      "zh": "墨尔本城",
+      "en": "Melbourne City"
+    },
+    "abbr": "MC",
+    "aliases": [
+      "Melbourne Heart"
+    ],
+    "kit": {
+      "colors": [
+        "#81C1FF",
+        "#ffffff",
+        "#FFFFFF",
+        "#81C1FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Melbourne_City_FC"
+  },
+  {
+    "id": "club_jamshedpur",
+    "type": "club",
+    "name": {
+      "zh": "詹谢普尔",
+      "en": "Jamshedpur"
+    },
+    "abbr": "JAM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ED2939",
+        "#000080",
+        "#ED2939",
+        "#ED2939"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+  },
+  {
+    "id": "national_australia",
+    "type": "national",
+    "name": {
+      "zh": "澳大利亚",
+      "en": "Australia"
+    },
+    "abbr": "AUS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffd329",
+        "#157645",
+        "#147543",
+        "#ffd329"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Australia_men's_national_soccer_team"
+  },
+  {
+    "id": "club_marconi_stallions",
+    "type": "club",
+    "name": {
+      "zh": "马可尼种马",
+      "en": "Marconi Stallions"
+    },
+    "abbr": "MS",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#00481D",
+        "#ffffff",
+        "#FFFFFF",
+        "#E70C08"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Marconi_Stallions"
+  },
+  {
+    "id": "club_dynamo_dresden",
+    "type": "club",
+    "name": {
+      "zh": "德累斯顿迪纳摩",
+      "en": "Dynamo Dresden"
+    },
+    "abbr": "DD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffca17",
+        "#171821",
+        "#171821",
+        "#ffca17"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+  },
+  {
+    "id": "club_bradford_city",
+    "type": "club",
+    "name": {
+      "zh": "布拉德福德城",
+      "en": "Bradford City"
+    },
+    "abbr": "BC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFD700",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bradford_City_A.F.C."
+  },
+  {
+    "id": "club_middlesbrough",
+    "type": "club",
+    "name": {
+      "zh": "米德尔斯堡",
+      "en": "Middlesbrough"
+    },
+    "abbr": "MID",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+  },
+  {
+    "id": "club_leeds_united",
+    "type": "club",
+    "name": {
+      "zh": "利兹联",
+      "en": "Leeds United"
+    },
+    "abbr": "LU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#1442b3",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+  },
+  {
+    "id": "club_melbourne_knights",
+    "type": "club",
+    "name": {
+      "zh": "墨尔本骑士",
+      "en": "Melbourne Knights"
+    },
+    "abbr": "MK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#D71439",
+        "#ffffff",
+        "#FFFFFF",
+        "#002394"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Melbourne_Knights"
+  },
+  {
+    "id": "club_newcastle_united",
+    "type": "club",
+    "name": {
+      "zh": "纽卡斯尔联",
+      "en": "Newcastle United"
+    },
+    "abbr": "NU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+  },
+  {
+    "id": "club_al_wasl",
+    "type": "club",
+    "name": {
+      "zh": "迪拜祈祷",
+      "en": "Al Wasl"
+    },
+    "abbr": "AW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#ffffff",
+        "#FFFF00",
+        "#FFFF00"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Al_Wasl_FC"
+  },
+  {
+    "id": "club_omiya_ardija",
+    "type": "club",
+    "name": {
+      "zh": "大宫松鼠",
+      "en": "Omiya Ardija"
+    },
+    "abbr": "OA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#f57419",
+        "#193d6f",
+        "#163156",
+        "#e96621"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Omiya_Ardija"
+  },
+  {
+    "id": "club_watford",
+    "type": "club",
+    "name": {
+      "zh": "沃特福德",
+      "en": "Watford"
+    },
+    "abbr": "WAT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#fdf200",
+        "#ffffff",
+        "#FF0000",
+        "#ff0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Watford_F.C."
+  },
+  {
+    "id": "club_doncaster_rovers",
+    "type": "club",
+    "name": {
+      "zh": "唐卡斯特",
+      "en": "Doncaster Rovers"
+    },
+    "abbr": "DR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#000000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+  },
+  {
+    "id": "club_cambridge",
+    "type": "club",
+    "name": {
+      "zh": "剑桥",
+      "en": "Cambridge"
+    },
+    "abbr": "CAM",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Cambridge_FC"
+  },
+  {
+    "id": "club_hamilton_wanderers",
+    "type": "club",
+    "name": {
+      "zh": "汉密尔顿流浪者",
+      "en": "Hamilton Wanderers"
+    },
+    "abbr": "HW",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000BB",
+        "#ffffff",
+        "#0000bb",
+        "#0000bb"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hamilton_Wanderers_AFC"
+  },
+  {
+    "id": "club_waikato",
+    "type": "club",
+    "name": {
+      "zh": "怀卡托",
+      "en": "Waikato"
+    },
+    "abbr": "WAI",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0066ff",
+        "#ff0000",
+        "#0066ff",
+        "#0066ff"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/WaiBOP_United"
+  },
+  {
+    "id": "club_barnsley",
+    "type": "club",
+    "name": {
+      "zh": "巴恩斯利",
+      "en": "Barnsley"
+    },
+    "abbr": "BAR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF0000",
+        "#ffffff",
+        "#FF0000",
+        "#FF0000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Barnsley_F.C."
+  },
+  {
+    "id": "club_bristol_city",
+    "type": "club",
+    "name": {
+      "zh": "布里斯托尔城",
+      "en": "Bristol City"
+    },
+    "abbr": "BC",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ed1327",
+        "#ffffff",
+        "#ffffff",
+        "#e92751"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+  },
+  {
+    "id": "club_ipswich_town",
+    "type": "club",
+    "name": {
+      "zh": "伊普斯维奇",
+      "en": "Ipswich Town"
+    },
+    "abbr": "IT",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0333a0",
+        "#ffffff",
+        "#0333a0",
+        "#0333a0"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+  },
+  {
+    "id": "club_burnley",
+    "type": "club",
+    "name": {
+      "zh": "伯恩利",
+      "en": "Burnley"
+    },
+    "abbr": "BUR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#7d243c",
+        "#7fc5ef",
+        "#ffffff",
+        "#7c243c"
+      ],
+      "pattern": "sleeves",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Burnley_F.C."
+  },
+  {
+    "id": "national_new_zealand",
+    "type": "national",
+    "name": {
+      "zh": "新西兰",
+      "en": "New Zealand"
+    },
+    "abbr": "NZL",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#ffffff",
+        "#1b1b20",
+        "#ffffff",
+        "#ffffff"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team"
+  },
+  {
+    "id": "club_christchurch_united",
+    "type": "club",
+    "name": {
+      "zh": "基督城联",
+      "en": "Christchurch United"
+    },
+    "abbr": "CU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#0000FF",
+        "#ffffff",
+        "#0000FF",
+        "#0000FF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Christchurch_United"
+  },
+  {
+    "id": "club_stop_out",
+    "type": "club",
+    "name": {
+      "zh": "斯托普奥特",
+      "en": "Stop Out"
+    },
+    "abbr": "SO",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#de001c",
+        "#d60d0d",
+        "#de001c",
+        "#fac24b"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Stop_Out_Sports_Club"
+  },
+  {
+    "id": "club_wellington_diamond",
+    "type": "club",
+    "name": {
+      "zh": "惠灵顿钻石",
+      "en": "Wellington Diamond"
+    },
+    "abbr": "WD",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FF6600",
+        "#ffffff",
+        "#0000FF",
+        "#FF6600"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Wellington_United"
+  },
+  {
+    "id": "club_miramar_rangers",
+    "type": "club",
+    "name": {
+      "zh": "米拉马尔流浪者",
+      "en": "Miramar Rangers"
+    },
+    "abbr": "MR",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#1c69e6",
+        "#ffffff",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Miramar_Rangers_AFC"
+  },
+  {
+    "id": "club_fc_zurich",
+    "type": "club",
+    "name": {
+      "zh": "苏黎世",
+      "en": "FC Zürich"
+    },
+    "abbr": "FZ",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Zürich"
+  },
+  {
+    "id": "club_fc_aarau",
+    "type": "club",
+    "name": {
+      "zh": "阿劳",
+      "en": "FC Aarau"
+    },
+    "abbr": "FA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/FC_Aarau"
+  },
+  {
+    "id": "club_grasshoppers",
+    "type": "club",
+    "name": {
+      "zh": "草蜢",
+      "en": "Grasshoppers"
+    },
+    "abbr": "GRA",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#FFFFFF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Grasshopper_Club_Zürich"
+  },
+  {
+    "id": "club_jef_united",
+    "type": "club",
+    "name": {
+      "zh": "千叶市原",
+      "en": "JEF United"
+    },
+    "abbr": "JU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFFFF",
+        "#162141",
+        "#C8FE2E",
+        "#009939"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/JEF_United_Chiba"
+  },
+  {
+    "id": "club_central_united",
+    "type": "club",
+    "name": {
+      "zh": "中央联",
+      "en": "Central United"
+    },
+    "abbr": "CU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#FFFF00",
+        "#ffffff",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Central_United_F.C."
+  },
+  {
+    "id": "club_north_shore_united",
+    "type": "club",
+    "name": {
+      "zh": "北岸联",
+      "en": "North Shore United"
+    },
+    "abbr": "NSU",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#900010",
+        "#ffffff",
+        "#900010",
+        "#900010"
+      ],
+      "pattern": "trim",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/North_Shore_United"
+  },
+  {
+    "id": "club_auckland_kingz",
+    "type": "club",
+    "name": {
+      "zh": "奥克兰国王",
+      "en": "Auckland Kingz"
+    },
+    "abbr": "AK",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#000000",
+        "#000000"
+      ],
+      "pattern": "sleeves",
+      "kind": "colors"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Football_Kingz_FC"
+  },
+  {
+    "id": "club_budapest_honved",
+    "type": "club",
+    "name": {
+      "zh": "布达佩斯捍卫者",
+      "en": "Budapest Honvéd"
+    },
+    "abbr": "BH",
+    "aliases": [],
+    "kit": {
+      "pattern": "trim",
+      "kind": "representative",
+      "colors": [
+        "#e62237",
+        "#ffffff",
+        "#ffffff",
+        "#e62237"
+      ]
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Budapest_Honvéd_FC"
+  },
+  {
+    "id": "national_hungary",
+    "type": "national",
+    "name": {
+      "zh": "匈牙利",
+      "en": "Hungary"
+    },
+    "abbr": "HUN",
+    "aliases": [],
+    "kit": {
+      "colors": [
+        "#e62936",
+        "#ffffff",
+        "#ffffff",
+        "#178644"
+      ],
+      "pattern": "trim",
+      "kind": "representative"
+    },
+    "crests": [],
+    "source": "https://en.wikipedia.org/wiki/Hungary_national_football_team"
+  }
+]
