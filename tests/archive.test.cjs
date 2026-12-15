@@ -17,6 +17,74 @@ const original = require('../data/players.json'),
   records = require('../data/cards.json')
 const album = (i) => game.albums.get(players[i - 1].id)
 
+test('Remaster is limited to 12 paired identities and six complete body poses', () => {
+  const { identities, poses } = require('../data/portraits.json')
+  assert.deepEqual(
+    identities.map((p) => Number(p.playerId.slice(-6))),
+    [1, 2, 3, 4, 5, 8, 11, 13, 15, 12, 17, 32],
+  )
+  const samples = identities.flatMap((p) => p.versions.map((v) => v.cardId))
+  assert.deepEqual(catalog.remaster, samples)
+  assert.equal(new Set(samples).size, 24)
+  assert.deepEqual(new Set(cards.filter((c) => c.pose).map((c) => c.id)), new Set(samples))
+  assert.deepEqual(
+    new Set(cards.filter((c) => c.pose).map((c) => c.pose)),
+    new Set(['stand', 'dribble', 'sprint', 'strike', 'keeper', 'stride']),
+  )
+  for (const person of identities) {
+    assert.equal(person.versions.length, 2)
+    assert.ok(person.height >= 42 && person.height <= 46 && person.width >= 44 && person.width <= 48)
+    for (const v of person.versions) {
+      const c = game.cardById.get(v.cardId)
+      assert.equal(c.playerId, person.playerId)
+      assert.equal(c.pose, v.bodyTemplate)
+      assert.equal(c.position === 'GK', !!v.keeperKit)
+      assert.ok(poses[c.pose].headAnchor.y >= person.height)
+      for (const asset of ['templates/' + c.pose + '.png', c.portrait.asset]) {
+        const bytes = fs.readFileSync(path.join(root, 'assets/players', asset))
+        assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20), bytes[25]], [96, 128, 6])
+      }
+    }
+  }
+})
+test('Identifiers never replace dated crest metadata and every new record has evidence', () => {
+  const marked = (c) => c.crest || game.teamById.get(c.teamId).identifier
+  for (const t of teams) {
+    if (t.identifier) {
+      assert.equal(t.identifier.asset, t.id + '.png')
+      assert.ok(fs.existsSync(path.join(root, 'assets/crests', t.identifier.asset)))
+      assert.ok(t.identifier.source.startsWith('https://') && t.identifier.author && t.identifier.license)
+    }
+    if (
+      t.type === 'national' ||
+      ['club_barcelona', 'club_real_madrid', 'club_manchester_united'].includes(t.id)
+    )
+      assert.ok(game.squads.get(t.id).every(marked), t.id)
+  }
+  assert.ok(records.filter(marked).length >= 717)
+  assert.ok(records.filter((c) => c.numberSource).length >= 713)
+  for (const c of records.filter((c) => c.numberSource))
+    assert.ok(c.number >= 1 && c.number <= 99 && new URL(c.numberSource).protocol === 'https:', c.id)
+  for (const [suffix, num] of [
+    ['000007_club_levante', 9],
+    ['000007_club_feyenoord', 10],
+    ['000024_club_chelsea', 31],
+    ['000119_national_new_zealand', 7],
+    ['000049_national_kuwait', 10],
+  ]) {
+    assert.equal(game.cardById.get('card_' + suffix).shirt, num)
+  }
+  const stats = records.filter((c) => c.periods.some((r) => r.source))
+  assert.ok(stats.length >= 7)
+  for (const c of stats)
+    assert.ok(
+      c.periods.every(
+        (r) => r.cutoff && r.source.startsWith('https://') && r.appearances > 0 && Number.isInteger(r.goals),
+      ),
+    )
+  assert.ok(records.filter((c) => c.appearances === null).length <= 6)
+})
+
 test('Every catalog ID, pair, asset, source and shard resolves', () => {
   for (const n of new Set(players.map((p) => p.chunk))) read('data/profiles/' + n + '.js')
   assert.equal(game.byId.size, players.length)

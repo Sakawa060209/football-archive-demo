@@ -29,6 +29,38 @@ async function check() {
     const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('world-football-archive:v2')))
     await page.goto(base)
     await page.locator('.hero').waitFor()
+    const before = await saved()
+    await click('go:studio')
+    await page.waitForSelector('.studio')
+    assert.equal(await page.locator('.studio .tile').count(), 24)
+    assert.equal(await page.locator('.studio .locked').count(), 0)
+    const images = await page.evaluate(async () => {
+      const imgs = [...document.querySelectorAll('.studio .figure img, .studio [data-crest]')]
+      await Promise.all(
+        imgs.map((img) => {
+          img.loading = 'eager'
+          return img.decode()
+        }),
+      )
+      return imgs.length
+    })
+    assert.equal(images, 48)
+    await click('profile:card_000003_club_santos')
+    await click('tab:team')
+    assert.match(await page.locator('#profile-content').innerText(), /未按年代匹配/)
+    await click('profile-back')
+    await page.waitForSelector('.studio')
+    assert.deepEqual(await saved(), before)
+    await page.evaluate(() => (location.hash = 'profile/card_000024_club_chelsea'))
+    await page.waitForSelector('.figure canvas[data-shirt="31"]')
+    await click('tab:team')
+    assert.match(await page.locator('#profile-content').innerText(), /#31/)
+    await page.evaluate(() => (location.hash = 'profile/card_000014_club_ac_milan'))
+    await page.waitForSelector('.dossier img[src*=ac_milan]')
+    await click('tab:team')
+    assert.match(await page.locator('#profile-content').innerText(), /2025–26/)
+    assert.equal(await page.locator('#profile-content a[href*="statmuse"]').count(), 1)
+    await nav('home')
     await page.locator('.c1').click()
     await page.locator('.dossier').waitFor()
     assert.match(await page.locator('.identity').innerText(), /Lionel Messi/)
@@ -112,6 +144,7 @@ async function check() {
         'home',
         'draw',
         'archive',
+        'studio',
         'cards',
         'national',
         'clubs',
@@ -124,6 +157,25 @@ async function check() {
         await page.evaluate((route) => (location.hash = route), key)
         await page.waitForFunction((pageId) => page === pageId, key.split('/')[0])
         if (key.startsWith('profile')) await page.waitForSelector('.dossier')
+        if (key === 'studio') {
+          const faults = await page.evaluate(() =>
+            [...document.querySelectorAll('.studio .card')]
+              .filter((el) => {
+                const box = (sel) => el.querySelector(sel).getBoundingClientRect()
+                const f = box('.figure'),
+                  n = box('.cardName'),
+                  h = el.getBoundingClientRect().height
+                return (
+                  f.bottom > n.top + 1 ||
+                  f.height / h < 0.59 ||
+                  f.height / h > 0.65 ||
+                  el.querySelector('.cardNo').scrollWidth > el.querySelector('.cardNo').clientWidth + 1
+                )
+              })
+              .map((el) => el.textContent),
+          )
+          assert.deepEqual(faults, [], 'sample layout at ' + width + ' ' + faults.join(', '))
+        }
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
         assert.ok(overflow <= 1, key + ' overflow ' + overflow + ' pixels at ' + width)
       }

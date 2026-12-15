@@ -6,6 +6,19 @@ const players = require('../data/players.json'),
   cards = require('../data/cards.json'),
   countries = require('../data/countries.json'),
   manifests = require('../data/manifests.json')
+const portraits = require('../data/portraits.json')
+const remaster = portraits.identities.flatMap((p) => p.versions.map((v) => v.cardId))
+assert.equal(new Set(remaster).size, 24)
+for (const t of teams) {
+  if (!t.identifier) continue
+  const { asset, source, license } = t.identifier
+  assert(
+    fs.existsSync('assets/crests/' + asset) &&
+      source.startsWith('https://') &&
+      license.startsWith('https://'),
+    t.id,
+  )
+}
 const catalogVersion = '0.2.0'
 function keyed(rows) {
   const map = new Map(rows.map((x) => [x.id, x]))
@@ -85,7 +98,15 @@ for (const {
   )
   assert(fs.existsSync('assets/players/teams/' + c.asset), c.id)
   if (c.crest) assert(fs.existsSync('assets/crests/' + c.crest))
-  miniCards.push({ ...c, shirt: number, years: periods.map((r) => [r.start, r.end]) })
+  if (numberSource) assert(number && /^https:\/\//.test(numberSource), c.id)
+  assert.equal(remaster.includes(c.id), art.edition === '0.2.1', c.id)
+  miniCards.push({
+    ...c,
+    pose: art.edition ? art.pose : undefined,
+    printedNumber: !art.edition && number !== art.printedNumber ? art.printedNumber : undefined,
+    shirt: number,
+    years: periods.map((r) => [r.start, r.end]),
+  })
   shards[Math.floor((p.number - 1) / 12)][p.id].details[c.id] = {
     numberSource,
     periods,
@@ -97,7 +118,8 @@ for (const {
     reference: art.reference,
   }
 }
-const data = { catalogVersion, countries, players: index, teams, cards: miniCards, manifests }
+assert(remaster.every((id) => all.has(id)))
+const data = { remaster, catalogVersion, countries, players: index, teams, cards: miniCards, manifests }
 fs.mkdirSync('data/profiles', { recursive: true })
 fs.writeFileSync('data/index.js', 'window.WFA=' + JSON.stringify(data) + ';\n')
 for (const [chunk, profiles] of Object.entries(shards)) {

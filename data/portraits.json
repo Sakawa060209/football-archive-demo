@@ -1,0 +1,636 @@
+{
+  "poses": {
+    "stand": {
+      "headAnchor": {
+        "x": 43,
+        "y": 45
+      },
+      "number": [
+        47,
+        55
+      ],
+      "badge": [
+        51,
+        51
+      ],
+      "sleeve": [
+        30,
+        52
+      ],
+      "collar": [
+        43,
+        47
+      ],
+      "lean": 0,
+      "dy": 0,
+      "ball": [
+        65,
+        114
+      ]
+    },
+    "dribble": {
+      "headAnchor": {
+        "x": 58,
+        "y": 44
+      },
+      "number": [
+        53,
+        56
+      ],
+      "badge": [
+        59,
+        52
+      ],
+      "sleeve": [
+        37,
+        45
+      ],
+      "collar": [
+        56,
+        49
+      ],
+      "lean": -0.46,
+      "dy": 0,
+      "ball": [
+        59,
+        111
+      ]
+    },
+    "sprint": {
+      "headAnchor": {
+        "x": 63,
+        "y": 44
+      },
+      "number": [
+        56,
+        56
+      ],
+      "badge": [
+        60,
+        52
+      ],
+      "sleeve": [
+        44,
+        46
+      ],
+      "collar": [
+        61,
+        50
+      ],
+      "lean": -0.55,
+      "dy": 0,
+      "ball": [
+        84,
+        110
+      ]
+    },
+    "strike": {
+      "headAnchor": {
+        "x": 28,
+        "y": 42
+      },
+      "number": [
+        32,
+        51
+      ],
+      "badge": [
+        37,
+        47
+      ],
+      "sleeve": [
+        44,
+        42
+      ],
+      "collar": [
+        30,
+        44
+      ],
+      "lean": 0.48,
+      "dy": 4,
+      "ball": [
+        85,
+        62
+      ]
+    },
+    "keeper": {
+      "headAnchor": {
+        "x": 54,
+        "y": 45
+      },
+      "number": [
+        37,
+        76
+      ],
+      "badge": [
+        41,
+        52
+      ],
+      "sleeve": [
+        37,
+        50
+      ],
+      "collar": [
+        52,
+        48
+      ],
+      "lean": -0.2,
+      "dy": 0,
+      "ball": [
+        70,
+        52
+      ]
+    },
+    "stride": {
+      "headAnchor": {
+        "x": 50,
+        "y": 42
+      },
+      "number": [
+        47,
+        48
+      ],
+      "badge": [
+        51,
+        45
+      ],
+      "sleeve": [
+        34,
+        44
+      ],
+      "collar": [
+        48,
+        42
+      ],
+      "lean": -0.27,
+      "dy": 3,
+      "ball": [
+        77,
+        117
+      ]
+    }
+  },
+  "identities": [
+    {
+      "playerId": "player_000001",
+      "face": 4,
+      "width": 46,
+      "height": 42,
+      "skin": {
+        "deep": "#994c37",
+        "shadow": "#dc8654",
+        "base": "#f8b988",
+        "highlight": "#ffdfb4"
+      },
+      "hair": {
+        "shadow": "#1b101b",
+        "base": "#462522",
+        "highlight": "#93543a"
+      },
+      "versions": [
+        {
+          "cardId": "card_000001_club_barcelona",
+          "bodyTemplate": "dribble",
+          "head": 2,
+          "overlay": "player_000001_2"
+        },
+        {
+          "cardId": "card_000001_national_argentina",
+          "bodyTemplate": "stand",
+          "head": 4,
+          "overlay": "player_000001_4"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000002",
+      "face": 7,
+      "width": 44,
+      "height": 42,
+      "skin": {
+        "deep": "#884533",
+        "shadow": "#c87b50",
+        "base": "#f4ad79",
+        "highlight": "#ffd7a1"
+      },
+      "hair": {
+        "shadow": "#16111d",
+        "base": "#31222b",
+        "highlight": "#745255"
+      },
+      "versions": [
+        {
+          "cardId": "card_000002_club_manchester_united",
+          "bodyTemplate": "sprint",
+          "head": 6,
+          "overlay": "player_000002_6"
+        },
+        {
+          "cardId": "card_000002_club_real_madrid",
+          "bodyTemplate": "strike",
+          "head": 7,
+          "overlay": "player_000002_7"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000003",
+      "face": 9,
+      "width": 44,
+      "height": 42,
+      "skin": {
+        "deep": "#48202a",
+        "shadow": "#793923",
+        "base": "#ad603b",
+        "highlight": "#e89762"
+      },
+      "hair": {
+        "shadow": "#17101c",
+        "base": "#2c2029",
+        "highlight": "#56414a"
+      },
+      "versions": [
+        {
+          "cardId": "card_000003_club_santos",
+          "bodyTemplate": "stand",
+          "head": 9,
+          "overlay": "player_000003_9"
+        },
+        {
+          "cardId": "card_000003_national_brazil",
+          "bodyTemplate": "strike",
+          "head": 10,
+          "overlay": "player_000003_10"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000004",
+      "face": 12,
+      "width": 48,
+      "height": 42,
+      "skin": {
+        "deep": "#803c34",
+        "shadow": "#c4774d",
+        "base": "#f0a675",
+        "highlight": "#ffd3a0"
+      },
+      "hair": {
+        "shadow": "#120f19",
+        "base": "#2c1e2a",
+        "highlight": "#624751"
+      },
+      "versions": [
+        {
+          "cardId": "card_000004_club_napoli",
+          "bodyTemplate": "dribble",
+          "head": 12,
+          "overlay": "player_000004_12"
+        },
+        {
+          "cardId": "card_000004_national_argentina",
+          "bodyTemplate": "sprint",
+          "head": 11,
+          "overlay": "player_000004_11"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000005",
+      "face": 14,
+      "width": 44,
+      "height": 42,
+      "skin": {
+        "deep": "#8b4c3b",
+        "shadow": "#d58b62",
+        "base": "#f4b283",
+        "highlight": "#ffdbad"
+      },
+      "hair": {
+        "shadow": "#201721",
+        "base": "#503534",
+        "highlight": "#b07855"
+      },
+      "versions": [
+        {
+          "cardId": "card_000005_club_real_madrid",
+          "bodyTemplate": "stand",
+          "head": 14
+        },
+        {
+          "cardId": "card_000005_national_france",
+          "bodyTemplate": "dribble",
+          "head": 14
+        }
+      ]
+    },
+    {
+      "playerId": "player_000008",
+      "face": 20,
+      "width": 48,
+      "height": 42,
+      "skin": {
+        "deep": "#572929",
+        "shadow": "#914826",
+        "base": "#cd7341",
+        "highlight": "#f6a96b"
+      },
+      "hair": {
+        "shadow": "#110f1a",
+        "base": "#2e222f",
+        "highlight": "#66485a"
+      },
+      "versions": [
+        {
+          "cardId": "card_000008_club_barcelona",
+          "bodyTemplate": "sprint",
+          "head": 20
+        },
+        {
+          "cardId": "card_000008_national_brazil",
+          "bodyTemplate": "dribble",
+          "head": 20
+        }
+      ]
+    },
+    {
+      "playerId": "player_000011",
+      "face": 28,
+      "width": 44,
+      "height": 42,
+      "skin": {
+        "deep": "#733826",
+        "shadow": "#ab5731",
+        "base": "#e59560",
+        "highlight": "#ffc38a"
+      },
+      "hair": {
+        "shadow": "#1c131c",
+        "base": "#583527",
+        "highlight": "#aa6634"
+      },
+      "versions": [
+        {
+          "cardId": "card_000011_club_paris_saint_germain",
+          "bodyTemplate": "dribble",
+          "head": 28,
+          "dye": [
+            "#965125",
+            "#d68f54",
+            "#ffce87",
+            "#fff2ce"
+          ],
+          "overlay": "player_000011_28"
+        },
+        {
+          "cardId": "card_000011_national_brazil",
+          "bodyTemplate": "strike",
+          "head": 151,
+          "overlay": "player_000011_151"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000013",
+      "face": 32,
+      "width": 45,
+      "height": 42,
+      "skin": {
+        "deep": "#965039",
+        "shadow": "#d98a5e",
+        "base": "#fab486",
+        "highlight": "#ffdeb1"
+      },
+      "hair": {
+        "shadow": "#15101f",
+        "base": "#2e2434",
+        "highlight": "#635467"
+      },
+      "versions": [
+        {
+          "cardId": "card_000013_club_tottenham_hotspur",
+          "bodyTemplate": "sprint",
+          "head": 32,
+          "overlay": "player_000013_32"
+        },
+        {
+          "cardId": "card_000013_national_south_korea",
+          "bodyTemplate": "stand",
+          "head": 31,
+          "overlay": "player_000013_31"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000015",
+      "face": 36,
+      "width": 48,
+      "height": 42,
+      "skin": {
+        "deep": "#703024",
+        "shadow": "#ad5b34",
+        "base": "#e9995e",
+        "highlight": "#ffc686"
+      },
+      "hair": {
+        "shadow": "#140e18",
+        "base": "#31212b",
+        "highlight": "#60414a"
+      },
+      "versions": [
+        {
+          "cardId": "card_000015_club_liverpool",
+          "bodyTemplate": "sprint",
+          "head": 36
+        },
+        {
+          "cardId": "card_000015_national_egypt",
+          "bodyTemplate": "dribble",
+          "head": 36
+        }
+      ]
+    },
+    {
+      "playerId": "player_000012",
+      "face": 30,
+      "width": 45,
+      "height": 42,
+      "skin": {
+        "deep": "#964636",
+        "shadow": "#dd8e68",
+        "base": "#ffb889",
+        "highlight": "#ffdfb4"
+      },
+      "hair": {
+        "shadow": "#794734",
+        "base": "#e5a95c",
+        "highlight": "#fff1bf"
+      },
+      "versions": [
+        {
+          "cardId": "card_000012_club_manchester_city",
+          "bodyTemplate": "stride",
+          "head": 30,
+          "overlay": "player_000012_30"
+        },
+        {
+          "cardId": "card_000012_national_norway",
+          "bodyTemplate": "stride",
+          "head": 29,
+          "overlay": "player_000012_29"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000017",
+      "face": 40,
+      "width": 45,
+      "height": 42,
+      "skin": {
+        "deep": "#783d32",
+        "shadow": "#c77048",
+        "base": "#efaa74",
+        "highlight": "#ffd3a0"
+      },
+      "hair": {
+        "shadow": "#18111b",
+        "base": "#30212c",
+        "highlight": "#624852"
+      },
+      "versions": [
+        {
+          "cardId": "card_000017_club_juventus",
+          "bodyTemplate": "keeper",
+          "head": 39,
+          "keeperKit": [
+            "#ffd327",
+            "#191624",
+            "#242434",
+            "#f4b924"
+          ],
+          "overlay": "player_000017_39"
+        },
+        {
+          "cardId": "card_000017_national_italy",
+          "bodyTemplate": "keeper",
+          "head": 40,
+          "keeperKit": [
+            "#8190a9",
+            "#1b376a",
+            "#192440",
+            "#8190a9"
+          ],
+          "overlay": "player_000017_40"
+        }
+      ]
+    },
+    {
+      "playerId": "player_000032",
+      "face": 62,
+      "width": 44,
+      "height": 42,
+      "skin": {
+        "deep": "#994c31",
+        "shadow": "#d48355",
+        "base": "#fcb784",
+        "highlight": "#ffdeb0"
+      },
+      "hair": {
+        "shadow": "#65301e",
+        "base": "#b97038",
+        "highlight": "#ffcc6f"
+      },
+      "versions": [
+        {
+          "cardId": "card_000032_club_bayern_munich",
+          "bodyTemplate": "keeper",
+          "head": 62,
+          "keeperKit": [
+            "#4ad18a",
+            "#182933",
+            "#18382b",
+            "#32a771"
+          ]
+        },
+        {
+          "cardId": "card_000032_national_germany",
+          "bodyTemplate": "keeper",
+          "head": 62,
+          "keeperKit": [
+            "#fe7240",
+            "#111526",
+            "#262737",
+            "#ff824d"
+          ]
+        }
+      ]
+    }
+  ],
+  "swatches": {
+    "skin": [
+      [
+        132,
+        64,
+        49
+      ],
+      [
+        203,
+        115,
+        69
+      ],
+      [
+        246,
+        173,
+        117
+      ],
+      [
+        255,
+        222,
+        176
+      ]
+    ],
+    "hair": [
+      [
+        21,
+        17,
+        33
+      ],
+      [
+        46,
+        32,
+        42
+      ],
+      [
+        102,
+        65,
+        57
+      ],
+      [
+        172,
+        113,
+        85
+      ]
+    ],
+    "dye": [
+      [
+        172,
+        107,
+        50
+      ],
+      [
+        229,
+        156,
+        85
+      ],
+      [
+        255,
+        206,
+        135
+      ],
+      [
+        255,
+        242,
+        206
+      ]
+    ]
+  }
+}

@@ -50,7 +50,7 @@ const pct = (n, d) => Number(((n / d) * 100).toFixed(1)) + '%'
 const flag = (code) =>
   `<img class="flag" src="assets/flags/${countries[code].flag}.svg" alt="${countries[code].name}">`
 const sprite = (p, lazy = true) =>
-  `<img class="sprite" ${lazy ? 'loading="lazy"' : ''} src="assets/players/${p.portrait.asset}" alt="" data-player-art>`
+  `<img class="sprite" ${lazy ? 'loading="lazy"' : ''} src="assets/players/${p.portrait.asset}?v=021" alt="" data-player-art ${p.printedNumber !== undefined ? 'data-shirt-card="' + p.id + '"' : ''}>`
 const datetime = (t) =>
   new Date(t).toLocaleString('zh-CN', {
     year: 'numeric',
@@ -71,24 +71,30 @@ function navbar() {
   <nav>${Object.entries(tabs)
     .map(
       ([id, title]) =>
-        `<a href="#${id}" ${page === id || (['profile', 'clubs', 'national', 'cards'].includes(page) && id === 'archive') ? 'aria-current="page"' : ''}>${icon(id)}${title}</a>`,
+        `<a href="#${id}" ${page === id || (['profile', 'clubs', 'national', 'cards', 'studio'].includes(page) && id === 'archive') ? 'aria-current="page"' : ''}>${icon(id)}${title}</a>`,
     )
     .join('')}</nav>
   <div class="tools">${btn('sound', icon(state.settings.sound ? 'sound' : 'mute'), 'square', state.settings.sound ? '关闭音效' : '打开音效')}
   <a class="square ${page === 'settings' ? 'selected' : ''}" aria-label="设置" title="设置" href="#settings">${icon('settings')}</a></div></div>`
 }
 const typeLabel = { club: '俱乐部', national: '国家队' }
-const yearText = ([a, b]) => (a === b ? String(a) : a + '–' + (b ?? '2025*'))
+const yearText = ([a, b]) =>
+  a === b ? String(a) : b == null ? (a === 2025 ? '2025*' : a + '–2025*') : a + '–' + b
 const stint = (c) => c.years.map(yearText).join(' / ')
 const teamName = (t) => t.name.zh + (t.type === 'national' ? '国家队' : '')
 function crest(t, asset) {
-  return `<span class="crest" title="${esc(t.name.zh)}${asset ? ' 队徽' : ' · 文字标识'}"><span>${esc(t.abbr)}</span>${asset ? '<img data-crest src="assets/crests/' + asset + '" alt="' + esc(t.name.zh) + '队徽">' : ''}</span>`
+  const description = asset ? '队徽' : t.identifier ? '球队标识 · 未按年代匹配' : '文字标识'
+  asset ??= t.identifier?.asset
+  return `<span class="crest" title="${esc(t.name.zh)} · ${description}"><span>${esc(t.abbr)}</span>${asset ? '<img data-crest src="assets/crests/' + asset + '" alt="' + esc(t.name.zh) + '队徽">' : ''}</span>`
 }
 const cardLabel = (c) => c.name.short + ' · ' + teamName(c.team)
 function card(c, locked = false, eager = false) {
   const t = c.team,
     label = t.name.zh.length > 10 ? t.abbr : t.name.zh
-  const ranges = c.years.length === 1 ? yearText(c.years[0]) : c.years.length + ' 段'
+  const ranges =
+    c.years.length === 1
+      ? yearText(c.years[0])
+      : yearText([c.years[0][0], c.years.at(-1)[1]]) + ' · ' + c.years.length + '段'
   const flagCode =
     c.type === 'club'
       ? c.country
@@ -98,14 +104,14 @@ function card(c, locked = false, eager = false) {
           ? null
           : c.country
   const colors = t.kit.colors
-  return `<span class="card r${c.rarity} ${c.type} ${locked ? 'locked' : ''}" style="--shirt:${colors[0]};--trim:${colors[1]}">
+  return `<span class="card r${c.rarity} ${c.type} ${c.pose || ''} ${locked ? 'locked' : ''}" style="--shirt:${colors[0]};--trim:${colors[1]}">
  <span class="frame"></span><span class="kit-glow"></span>
  <span class="grade">${c.rarity}</span><span class="position">${c.roles?.[0] || c.position}</span>
- <span class="nation">${flagCode ? flag(flagCode) : ''}</span><span class="stamp" title="${stint(c)}">${c.type === 'national' ? '国家队' : '俱乐部'}<small>${ranges}</small></span>
+ <span class="nation">${flagCode ? flag(flagCode) : ''}</span>
  ${crest(t, c.crest)}
  <span class="figure">${sprite(c, !eager)}</span>
- <span class="cardName" style="font-size:${Math.min(10.1, 60 / c.name.short.length)}cqw">${esc(c.name.short)}</span>
- <span class="cardNo" style="font-size:${Math.min(5.7, 59 / label.length)}cqw">${esc(label)}</span>
+ <span class="cardName" style="font-size:${Math.min(9.2, 60 / c.name.short.length)}cqw">${esc(c.name.short)}</span>
+ <span class="cardNo" title="${esc(teamName(t))} · ${stint(c)}" style="font-size:${Math.min(5.8, 57 / (label.length + 0.52 * ranges.length + 0.6))}cqw">${esc(label)} <small>${ranges}</small></span>
  ${locked ? '<span class="unknown">?</span>' : ''}</span>`
 }
 function flipCard(c) {
@@ -166,13 +172,26 @@ function dashboard() {
 const pickFeatured = (n, j) => game.albums.get(players.find((p) => p.number === n).id).at(j)
 const featured = [pickFeatured(2, 1), pickFeatured(1, 0), pickFeatured(11, -1)]
 const highlights = [
-  [10, 1],
+  [12, 4],
   [3, -1],
-  [9, 2],
+  [17, -1],
   [5, 3],
   [13, 2],
   [8, 2],
 ].map(([n, j]) => pickFeatured(n, j))
+function studio() {
+  const samples = window.WFA.remaster.map((id) => game.cardById.get(id))
+  return (
+    title(
+      'PLAYER ART · V0.2.1',
+      '球员重制样卡',
+      '<p>12 位球员，每人两支球队。点击卡片查看档案，预览不计入收藏。</p>',
+    ) +
+    '<div class="grid studio">' +
+    samples.map((c) => tile(c, true)).join('') +
+    '</div>'
+  )
+}
 function home(drawPage = false) {
   const recent = game.recent(state),
     last = recent[0]
@@ -192,5 +211,5 @@ function home(drawPage = false) {
  <div class="display">${showcase.map((p, i) => `<button class="cover c${i}" data-act="profile:${p.id}" aria-label="查看${esc(cardLabel(p))}档案">${card(p, false, true)}</button>`).join('')}
  <i class="glint g1"></i><i class="glint g2"></i><i class="glint g3"></i><i class="glint g4"></i>
  ${last ? `<div class="latest">最近获得 · ${esc(cardLabel(last))}</div>` : ''}</div></section>
- ${drawPage ? drawHistory() : dashboard() + heading(last ? 'draw' : 'star', last ? '最近收藏' : '精选球星', btn('go:archive', '查看图鉴 ' + icon('next'), 'link')) + `<div class="grid">${(last ? recent : highlights).map((p) => tile(p, true)).join('')}</div>`}`
+ ${drawPage ? drawHistory() : dashboard() + heading(last ? 'draw' : 'star', last ? '最近收藏' : '精选球星', btn('go:studio', '24 张重制样卡 ' + icon('next'), 'link')) + `<div class="grid">${(last ? recent : highlights).map((p) => tile(p, true)).join('')}</div>`}`
 }

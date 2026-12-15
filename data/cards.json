@@ -20,12 +20,13 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 2,
       "pose": "dribble",
       "captain": false,
-      "reference": 2011
+      "reference": 2011,
+      "edition": "0.2.1"
     },
     "asset": "card_000001_club_barcelona.png",
     "numberSource": "https://www.transfermarkt.co.uk/lionel-messi/rueckennummern/spieler/28003"
@@ -142,7 +143,7 @@
     "crest": "arg3.png",
     "art": {
       "head": 4,
-      "pose": "sprint",
+      "pose": "stand",
       "captain": true,
       "reference": 2022,
       "colors": [
@@ -150,7 +151,8 @@
         "#62b7fc",
         "#12182a",
         "#fefefe"
-      ]
+      ],
+      "edition": "0.2.1"
     },
     "asset": "card_000001_national_argentina.png",
     "numberSource": "https://www.transfermarkt.co.uk/lionel-messi/rueckennummern/spieler/28003"
@@ -215,12 +217,13 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 6,
-      "pose": "control",
+      "pose": "sprint",
       "captain": false,
-      "reference": 2008
+      "reference": 2008,
+      "edition": "0.2.1"
     },
     "asset": "card_000002_club_manchester_united.png",
     "numberSource": "https://www.transfermarkt.co.uk/cristiano-ronaldo/rueckennummern/spieler/8198"
@@ -246,12 +249,13 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 7,
-      "pose": "sprint",
+      "pose": "strike",
       "captain": false,
-      "reference": 2017
+      "reference": 2017,
+      "edition": "0.2.1"
     },
     "asset": "card_000002_club_real_madrid.png",
     "numberSource": "https://www.transfermarkt.co.uk/cristiano-ronaldo/rueckennummern/spieler/8198"
@@ -392,11 +396,13 @@
     "crest": null,
     "art": {
       "head": 9,
-      "pose": "control",
+      "pose": "stand",
       "captain": false,
-      "reference": 1966
+      "reference": 1966,
+      "edition": "0.2.1"
     },
-    "asset": "card_000003_club_santos.png"
+    "asset": "card_000003_club_santos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/pele/rueckennummern/spieler/17121"
   },
   {
     "id": "card_000003_club_new_york_cosmos",
@@ -426,7 +432,8 @@
       "captain": false,
       "reference": 1976
     },
-    "asset": "card_000003_club_new_york_cosmos.png"
+    "asset": "card_000003_club_new_york_cosmos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/pele/rueckennummern/spieler/17121"
   },
   {
     "id": "card_000003_national_brazil",
@@ -469,11 +476,13 @@
     "crest": null,
     "art": {
       "head": 10,
-      "pose": "dribble",
+      "pose": "strike",
       "captain": false,
-      "reference": 1970
+      "reference": 1970,
+      "edition": "0.2.1"
     },
-    "asset": "card_000003_national_brazil.png"
+    "asset": "card_000003_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/pele/rueckennummern/spieler/17121"
   },
   {
     "id": "card_000004_club_argentinos_juniors",
@@ -503,7 +512,8 @@
       "captain": false,
       "reference": 1979
     },
-    "asset": "card_000004_club_argentinos_juniors.png"
+    "asset": "card_000004_club_argentinos_juniors.png",
+    "numberSource": "https://www.elgrafico.com.ar/articulo/maradona-y-el-grafico/719/el-suenio-de-la-primera-vez"
   },
   {
     "id": "card_000004_club_boca_juniors",
@@ -541,7 +551,8 @@
       "captain": false,
       "reference": 1981
     },
-    "asset": "card_000004_club_boca_juniors.png"
+    "asset": "card_000004_club_boca_juniors.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-maradona/rueckennummern/spieler/8024"
   },
   {
     "id": "card_000004_club_barcelona",
@@ -571,7 +582,8 @@
       "captain": false,
       "reference": 1983
     },
-    "asset": "card_000004_club_barcelona.png"
+    "asset": "card_000004_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-maradona/rueckennummern/spieler/8024"
   },
   {
     "id": "card_000004_club_napoli",
@@ -597,11 +609,13 @@
     "crest": null,
     "art": {
       "head": 12,
-      "pose": "control",
+      "pose": "dribble",
       "captain": false,
-      "reference": 1988
+      "reference": 1988,
+      "edition": "0.2.1"
     },
-    "asset": "card_000004_club_napoli.png"
+    "asset": "card_000004_club_napoli.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-maradona/rueckennummern/spieler/8024"
   },
   {
     "id": "card_000004_club_sevilla",
@@ -631,7 +645,8 @@
       "captain": false,
       "reference": 1992
     },
-    "asset": "card_000004_club_sevilla.png"
+    "asset": "card_000004_club_sevilla.png",
+    "numberSource": "https://www.canalsur.es/noticias/andalucia/sevilla/dia-sevilla-ficho-mito-maradona_1_1119288.html"
   },
   {
     "id": "card_000004_club_newell_s_old_boys",
@@ -661,7 +676,8 @@
       "captain": false,
       "reference": 1993
     },
-    "asset": "card_000004_club_newell_s_old_boys.png"
+    "asset": "card_000004_club_newell_s_old_boys.png",
+    "numberSource": "https://www.infobae.com/deportes/2020/12/02/newells-saco-a-la-venta-la-camiseta-con-la-que-lionel-messi-homenajeo-a-maradona-en-barcelona/"
   },
   {
     "id": "card_000004_national_argentina",
@@ -708,12 +724,14 @@
     ],
     "crest": null,
     "art": {
-      "head": 12,
-      "pose": "strike",
+      "head": 11,
+      "pose": "sprint",
       "captain": true,
-      "reference": 1986
+      "reference": 1986,
+      "edition": "0.2.1"
     },
-    "asset": "card_000004_national_argentina.png"
+    "asset": "card_000004_national_argentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-maradona/rueckennummern/spieler/8024"
   },
   {
     "id": "card_000005_club_cannes",
@@ -733,7 +751,7 @@
     "scope": "domestic_league",
     "appearances": 61,
     "goals": 6,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -741,9 +759,11 @@
       "head": 13,
       "pose": "dribble",
       "captain": false,
-      "reference": 1990
+      "reference": 1990,
+      "printedNumber": null
     },
-    "asset": "card_000005_club_cannes.png"
+    "asset": "card_000005_club_cannes.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zinedine-zidane/rueckennummern/spieler/3111"
   },
   {
     "id": "card_000005_club_bordeaux",
@@ -773,7 +793,8 @@
       "captain": false,
       "reference": 1994
     },
-    "asset": "card_000005_club_bordeaux.png"
+    "asset": "card_000005_club_bordeaux.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zinedine-zidane/rueckennummern/spieler/3111"
   },
   {
     "id": "card_000005_club_juventus",
@@ -803,7 +824,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000005_club_juventus.png"
+    "asset": "card_000005_club_juventus.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zinedine-zidane/rueckennummern/spieler/3111"
   },
   {
     "id": "card_000005_club_real_madrid",
@@ -826,14 +848,16 @@
     "number": 5,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 14,
-      "pose": "sprint",
+      "pose": "stand",
       "captain": false,
-      "reference": 2004
+      "reference": 2004,
+      "edition": "0.2.1"
     },
-    "asset": "card_000005_club_real_madrid.png"
+    "asset": "card_000005_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zinedine-zidane/rueckennummern/spieler/3111"
   },
   {
     "id": "card_000005_national_france",
@@ -882,9 +906,11 @@
       "head": 14,
       "pose": "dribble",
       "captain": false,
-      "reference": 2001
+      "reference": 2001,
+      "edition": "0.2.1"
     },
-    "asset": "card_000005_national_france.png"
+    "asset": "card_000005_national_france.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zinedine-zidane/rueckennummern/spieler/3111"
   },
   {
     "id": "card_000006_club_cruzeiro",
@@ -914,7 +940,8 @@
       "captain": false,
       "reference": 1993
     },
-    "asset": "card_000006_club_cruzeiro.png"
+    "asset": "card_000006_club_cruzeiro.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_psv",
@@ -944,7 +971,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000006_club_psv.png"
+    "asset": "card_000006_club_psv.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_barcelona",
@@ -974,7 +1002,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000006_club_barcelona.png"
+    "asset": "card_000006_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_inter_milan",
@@ -1004,7 +1033,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000006_club_inter_milan.png"
+    "asset": "card_000006_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_real_madrid",
@@ -1027,14 +1057,15 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 155,
       "pose": "strike",
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000006_club_real_madrid.png"
+    "asset": "card_000006_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_ac_milan",
@@ -1064,7 +1095,8 @@
       "captain": false,
       "reference": 2007
     },
-    "asset": "card_000006_club_ac_milan.png"
+    "asset": "card_000006_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_club_corinthians",
@@ -1094,7 +1126,8 @@
       "captain": false,
       "reference": 2010
     },
-    "asset": "card_000006_club_corinthians.png"
+    "asset": "card_000006_club_corinthians.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000006_national_brazil",
@@ -1160,7 +1193,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000006_national_brazil.png"
+    "asset": "card_000006_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldo-nazario/rueckennummern/spieler/3140"
   },
   {
     "id": "card_000007_club_ajax",
@@ -1198,7 +1232,8 @@
       "captain": false,
       "reference": 1972
     },
-    "asset": "card_000007_club_ajax.png"
+    "asset": "card_000007_club_ajax.png",
+    "numberSource": "https://www.transfermarkt.co.uk/johan-cruyff/rueckennummern/spieler/8021"
   },
   {
     "id": "card_000007_club_barcelona",
@@ -1228,7 +1263,8 @@
       "captain": false,
       "reference": 1976
     },
-    "asset": "card_000007_club_barcelona.png"
+    "asset": "card_000007_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/johan-cruyff/rueckennummern/spieler/8021"
   },
   {
     "id": "card_000007_club_los_angeles_aztecs",
@@ -1258,7 +1294,8 @@
       "captain": false,
       "reference": 1979
     },
-    "asset": "card_000007_club_los_angeles_aztecs.png"
+    "asset": "card_000007_club_los_angeles_aztecs.png",
+    "numberSource": "https://losangelesaztecs.com/?aztec_profile=johan-cruyff"
   },
   {
     "id": "card_000007_club_washington_diplomats",
@@ -1288,7 +1325,8 @@
       "captain": false,
       "reference": 1980
     },
-    "asset": "card_000007_club_washington_diplomats.png"
+    "asset": "card_000007_club_washington_diplomats.png",
+    "numberSource": "https://funwhileitlasted.net/wp-content/uploads/2021/01/6-1-1980-Washington-Diplomats-vs.-New-York-Cosmos-Game-Notes.pdf#page=3"
   },
   {
     "id": "card_000007_club_levante",
@@ -1308,7 +1346,7 @@
     "scope": "domestic_league",
     "appearances": 10,
     "goals": 2,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -1316,9 +1354,11 @@
       "head": 18,
       "pose": "control",
       "captain": false,
-      "reference": 1981
+      "reference": 1981,
+      "printedNumber": null
     },
-    "asset": "card_000007_club_levante.png"
+    "asset": "card_000007_club_levante.png",
+    "numberSource": "https://www.levanteud.com/noticias/cruyff-jugo-en-el-levante"
   },
   {
     "id": "card_000007_club_feyenoord",
@@ -1338,7 +1378,7 @@
     "scope": "domestic_league",
     "appearances": 33,
     "goals": 11,
-    "number": 14,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -1346,9 +1386,11 @@
       "head": 18,
       "pose": "sprint",
       "captain": false,
-      "reference": 1983
+      "reference": 1983,
+      "printedNumber": 14
     },
-    "asset": "card_000007_club_feyenoord.png"
+    "asset": "card_000007_club_feyenoord.png",
+    "numberSource": "https://www.transfermarkt.co.uk/johan-cruyff/rueckennummern/spieler/8021"
   },
   {
     "id": "card_000007_national_netherlands",
@@ -1393,7 +1435,8 @@
       "captain": false,
       "reference": 1972
     },
-    "asset": "card_000007_national_netherlands.png"
+    "asset": "card_000007_national_netherlands.png",
+    "numberSource": "https://www.transfermarkt.co.uk/johan-cruyff/rueckennummern/spieler/8021"
   },
   {
     "id": "card_000008_club_gremio",
@@ -1413,7 +1456,7 @@
     "scope": "domestic_league",
     "appearances": 89,
     "goals": 47,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -1421,9 +1464,11 @@
       "head": 19,
       "pose": "sprint",
       "captain": false,
-      "reference": 1999
+      "reference": 1999,
+      "printedNumber": null
     },
-    "asset": "card_000008_club_gremio.png"
+    "asset": "card_000008_club_gremio.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_paris_saint_germain",
@@ -1453,7 +1498,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000008_club_paris_saint_germain.png"
+    "asset": "card_000008_club_paris_saint_germain.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_barcelona",
@@ -1476,14 +1522,16 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 20,
-      "pose": "strike",
+      "pose": "sprint",
       "captain": false,
-      "reference": 2006
+      "reference": 2006,
+      "edition": "0.2.1"
     },
-    "asset": "card_000008_club_barcelona.png"
+    "asset": "card_000008_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_ac_milan",
@@ -1513,7 +1561,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000008_club_ac_milan.png"
+    "asset": "card_000008_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_flamengo",
@@ -1543,7 +1592,8 @@
       "captain": false,
       "reference": 2011
     },
-    "asset": "card_000008_club_flamengo.png"
+    "asset": "card_000008_club_flamengo.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_atletico_mineiro",
@@ -1573,7 +1623,8 @@
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000008_club_atletico_mineiro.png"
+    "asset": "card_000008_club_atletico_mineiro.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_queretaro",
@@ -1603,7 +1654,8 @@
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000008_club_queretaro.png"
+    "asset": "card_000008_club_queretaro.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_club_fluminense",
@@ -1633,7 +1685,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000008_club_fluminense.png"
+    "asset": "card_000008_club_fluminense.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000008_national_brazil",
@@ -1686,11 +1739,13 @@
     "crest": "cbf.png",
     "art": {
       "head": 20,
-      "pose": "sprint",
+      "pose": "dribble",
       "captain": false,
-      "reference": 2007
+      "reference": 2007,
+      "edition": "0.2.1"
     },
-    "asset": "card_000008_national_brazil.png"
+    "asset": "card_000008_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ronaldinho/rueckennummern/spieler/3373"
   },
   {
     "id": "card_000009_club_manchester_united",
@@ -1713,7 +1768,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 21,
       "pose": "dribble",
@@ -1780,7 +1835,7 @@
     "number": 23,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 22,
       "pose": "control",
@@ -2022,7 +2077,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 26,
       "pose": "sprint",
@@ -2069,7 +2124,7 @@
         ]
       }
     ],
-    "crest": null,
+    "crest": "national_france.png",
     "art": {
       "head": 26,
       "pose": "dribble",
@@ -2140,7 +2195,7 @@
     "number": 11,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 27,
       "pose": "sprint",
@@ -2176,7 +2231,8 @@
       "head": 28,
       "pose": "dribble",
       "captain": false,
-      "reference": 2020
+      "reference": 2020,
+      "edition": "0.2.1"
     },
     "asset": "card_000011_club_paris_saint_germain.png",
     "numberSource": "https://www.transfermarkt.co.uk/neymar/rueckennummern/spieler/68290"
@@ -2245,10 +2301,11 @@
     ],
     "crest": "cbf.png",
     "art": {
-      "head": 28,
-      "pose": "control",
+      "head": 151,
+      "pose": "strike",
       "captain": false,
-      "reference": 2014
+      "reference": 2014,
+      "edition": "0.2.1"
     },
     "asset": "card_000011_national_brazil.png",
     "numberSource": "https://www.transfermarkt.co.uk/neymar/rueckennummern/spieler/68290"
@@ -2399,12 +2456,13 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_city.png",
     "art": {
       "head": 30,
-      "pose": "sprint",
+      "pose": "stride",
       "captain": false,
-      "reference": 2023
+      "reference": 2023,
+      "edition": "0.2.1"
     },
     "asset": "card_000012_club_manchester_city.png",
     "numberSource": "https://www.transfermarkt.co.uk/erling-haaland/rueckennummern/spieler/418560"
@@ -2435,10 +2493,11 @@
     "honours": [],
     "crest": null,
     "art": {
-      "head": 30,
-      "pose": "dribble",
+      "head": 29,
+      "pose": "stride",
       "captain": false,
-      "reference": 2022
+      "reference": 2022,
+      "edition": "0.2.1"
     },
     "asset": "card_000012_national_norway.png",
     "numberSource": "https://www.transfermarkt.co.uk/erling-haaland/rueckennummern/spieler/418560"
@@ -2502,7 +2561,8 @@
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000013_club_bayer_leverkusen.png"
+    "asset": "card_000013_club_bayer_leverkusen.png",
+    "numberSource": "https://www.transfermarkt.co.uk/heung-min-son/rueckennummern/spieler/91845"
   },
   {
     "id": "card_000013_club_tottenham_hotspur",
@@ -2525,12 +2585,13 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_tottenham_hotspur.png",
     "art": {
       "head": 32,
-      "pose": "control",
+      "pose": "sprint",
       "captain": false,
-      "reference": 2021
+      "reference": 2021,
+      "edition": "0.2.1"
     },
     "asset": "card_000013_club_tottenham_hotspur.png",
     "numberSource": "https://www.transfermarkt.co.uk/heung-min-son/rueckennummern/spieler/91845"
@@ -2593,10 +2654,11 @@
     "honours": [],
     "crest": null,
     "art": {
-      "head": 32,
-      "pose": "dribble",
+      "head": 31,
+      "pose": "stand",
       "captain": true,
-      "reference": 2019
+      "reference": 2019,
+      "edition": "0.2.1"
     },
     "asset": "card_000013_national_south_korea.png",
     "numberSource": "https://www.transfermarkt.co.uk/heung-min-son/rueckennummern/spieler/91845"
@@ -2629,7 +2691,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000014_club_dinamo_zagreb.png"
+    "asset": "card_000014_club_dinamo_zagreb.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luka-modric/rueckennummern/spieler/27992"
   },
   {
     "id": "card_000014_club_zrinjski_mostar",
@@ -2744,7 +2807,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 34,
       "pose": "strike",
@@ -2765,13 +2828,15 @@
         "end": null,
         "name": "AC Milan",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 34,
+        "goals": 2,
+        "source": "https://www.statmuse.com/fc/ask?q=Modric+stats+2025-26",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 34,
+    "goals": 2,
     "number": 14,
     "competitions": [],
     "honours": [],
@@ -2909,7 +2974,7 @@
     "number": 17,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 35,
       "pose": "dribble",
@@ -2947,7 +3012,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000015_club_fiorentina.png"
+    "asset": "card_000015_club_fiorentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mohamed-salah/rueckennummern/spieler/148455"
   },
   {
     "id": "card_000015_club_roma",
@@ -3010,12 +3076,13 @@
     "number": 11,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_liverpool.png",
     "art": {
       "head": 36,
       "pose": "sprint",
       "captain": false,
-      "reference": 2021
+      "reference": 2021,
+      "edition": "0.2.1"
     },
     "asset": "card_000015_club_liverpool.png",
     "numberSource": "https://www.transfermarkt.co.uk/mohamed-salah/rueckennummern/spieler/148455"
@@ -3049,7 +3116,8 @@
       "head": 36,
       "pose": "dribble",
       "captain": false,
-      "reference": 2019
+      "reference": 2019,
+      "edition": "0.2.1"
     },
     "asset": "card_000015_national_egypt.png",
     "numberSource": "https://www.transfermarkt.co.uk/mohamed-salah/rueckennummern/spieler/148455"
@@ -3082,7 +3150,8 @@
       "captain": false,
       "reference": 1962
     },
-    "asset": "card_000016_club_dynamo_moscow.png"
+    "asset": "card_000016_club_dynamo_moscow.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lev-yashin/rueckennummern/spieler/174987"
   },
   {
     "id": "card_000016_national_soviet_union",
@@ -3121,7 +3190,8 @@
       "captain": false,
       "reference": 1960
     },
-    "asset": "card_000016_national_soviet_union.png"
+    "asset": "card_000016_national_soviet_union.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lev-yashin/rueckennummern/spieler/174987"
   },
   {
     "id": "card_000017_club_parma",
@@ -3196,7 +3266,8 @@
       "head": 39,
       "pose": "keeper",
       "captain": false,
-      "reference": 2006
+      "reference": 2006,
+      "edition": "0.2.1"
     },
     "asset": "card_000017_club_juventus.png",
     "numberSource": "https://www.transfermarkt.co.uk/gianluigi-buffon/rueckennummern/spieler/5023"
@@ -3273,7 +3344,8 @@
       "head": 40,
       "pose": "keeper",
       "captain": true,
-      "reference": 2009
+      "reference": 2009,
+      "edition": "0.2.1"
     },
     "asset": "card_000017_national_italy.png",
     "numberSource": "https://www.transfermarkt.co.uk/gianluigi-buffon/rueckennummern/spieler/5023"
@@ -3306,7 +3378,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000018_club_ac_milan.png"
+    "asset": "card_000018_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/paolo-maldini/rueckennummern/spieler/5803"
   },
   {
     "id": "card_000018_national_italy",
@@ -3346,7 +3419,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000018_national_italy.png"
+    "asset": "card_000018_national_italy.png",
+    "numberSource": "https://www.transfermarkt.co.uk/paolo-maldini/rueckennummern/spieler/5803"
   },
   {
     "id": "card_000019_club_bayern_munich",
@@ -3376,7 +3450,8 @@
       "captain": false,
       "reference": 1974
     },
-    "asset": "card_000019_club_bayern_munich.png"
+    "asset": "card_000019_club_bayern_munich.png",
+    "numberSource": "https://www.transfermarkt.co.uk/franz-beckenbauer/rueckennummern/spieler/72347"
   },
   {
     "id": "card_000019_club_new_york_cosmos",
@@ -3414,7 +3489,8 @@
       "captain": false,
       "reference": 1978
     },
-    "asset": "card_000019_club_new_york_cosmos.png"
+    "asset": "card_000019_club_new_york_cosmos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/franz-beckenbauer/rueckennummern/spieler/72347"
   },
   {
     "id": "card_000019_club_hamburger_sv",
@@ -3444,7 +3520,8 @@
       "captain": false,
       "reference": 1981
     },
-    "asset": "card_000019_club_hamburger_sv.png"
+    "asset": "card_000019_club_hamburger_sv.png",
+    "numberSource": "https://www.transfermarkt.co.uk/franz-beckenbauer/rueckennummern/spieler/72347"
   },
   {
     "id": "card_000019_national_west_germany",
@@ -3489,7 +3566,8 @@
       "captain": true,
       "reference": 1974
     },
-    "asset": "card_000019_national_west_germany.png"
+    "asset": "card_000019_national_west_germany.png",
+    "numberSource": "https://www.transfermarkt.co.uk/franz-beckenbauer/rueckennummern/spieler/72347"
   },
   {
     "id": "card_000020_club_uniao_sao_joao",
@@ -3579,7 +3657,8 @@
       "captain": false,
       "reference": 1994
     },
-    "asset": "card_000020_club_palmeiras.png"
+    "asset": "card_000020_club_palmeiras.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_inter_milan",
@@ -3609,7 +3688,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000020_club_inter_milan.png"
+    "asset": "card_000020_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_real_madrid",
@@ -3632,14 +3712,15 @@
     "number": 3,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 45,
       "pose": "sprint",
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000020_club_real_madrid.png"
+    "asset": "card_000020_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_fenerbahce",
@@ -3669,7 +3750,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000020_club_fenerbahce.png"
+    "asset": "card_000020_club_fenerbahce.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_corinthians",
@@ -3699,7 +3781,8 @@
       "captain": false,
       "reference": 2010
     },
-    "asset": "card_000020_club_corinthians.png"
+    "asset": "card_000020_club_corinthians.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_anzhi_makhachkala",
@@ -3729,7 +3812,8 @@
       "captain": false,
       "reference": 2011
     },
-    "asset": "card_000020_club_anzhi_makhachkala.png"
+    "asset": "card_000020_club_anzhi_makhachkala.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_club_delhi_dynamos",
@@ -3759,7 +3843,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000020_club_delhi_dynamos.png"
+    "asset": "card_000020_club_delhi_dynamos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000020_national_brazil",
@@ -3818,7 +3903,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000020_national_brazil.png"
+    "asset": "card_000020_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roberto-carlos/rueckennummern/spieler/7518"
   },
   {
     "id": "card_000021_club_barcelona",
@@ -3841,7 +3927,7 @@
     "number": 8,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 156,
       "pose": "dribble",
@@ -3988,7 +4074,8 @@
       "captain": false,
       "reference": 1997
     },
-    "asset": "card_000022_club_monaco.png"
+    "asset": "card_000022_club_monaco.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000022_club_juventus",
@@ -4018,7 +4105,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000022_club_juventus.png"
+    "asset": "card_000022_club_juventus.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000022_club_arsenal",
@@ -4049,14 +4137,15 @@
     "number": 14,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_arsenal.png",
     "art": {
       "head": 49,
       "pose": "sprint",
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000022_club_arsenal.png"
+    "asset": "card_000022_club_arsenal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000022_club_barcelona",
@@ -4079,14 +4168,15 @@
     "number": 14,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 50,
       "pose": "dribble",
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000022_club_barcelona.png"
+    "asset": "card_000022_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000022_club_new_york_red_bulls",
@@ -4116,7 +4206,8 @@
       "captain": false,
       "reference": 2012
     },
-    "asset": "card_000022_club_new_york_red_bulls.png"
+    "asset": "card_000022_club_new_york_red_bulls.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000022_national_france",
@@ -4173,7 +4264,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000022_national_france.png"
+    "asset": "card_000022_national_france.png",
+    "numberSource": "https://www.transfermarkt.co.uk/thierry-henry/rueckennummern/spieler/3207"
   },
   {
     "id": "card_000023_club_malmo_ff",
@@ -4234,7 +4326,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000023_club_ajax.png"
+    "asset": "card_000023_club_ajax.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zlatan-ibrahimovi%C4%87/rueckennummern/spieler/3455"
   },
   {
     "id": "card_000023_club_juventus",
@@ -4319,7 +4412,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 51,
       "pose": "control",
@@ -4428,7 +4521,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 52,
       "pose": "strike",
@@ -4710,7 +4803,8 @@
       "captain": false,
       "reference": 1990
     },
-    "asset": "card_000024_club_monaco.png"
+    "asset": "card_000024_club_monaco.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_paris_saint_germain",
@@ -4740,7 +4834,8 @@
       "captain": false,
       "reference": 1993
     },
-    "asset": "card_000024_club_paris_saint_germain.png"
+    "asset": "card_000024_club_paris_saint_germain.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_ac_milan",
@@ -4770,7 +4865,8 @@
       "captain": false,
       "reference": 1998
     },
-    "asset": "card_000024_club_ac_milan.png"
+    "asset": "card_000024_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_chelsea",
@@ -4790,7 +4886,7 @@
     "scope": "domestic_league",
     "appearances": 11,
     "goals": 3,
-    "number": 9,
+    "number": 31,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -4798,9 +4894,11 @@
       "head": 54,
       "pose": "dribble",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": 9
     },
-    "asset": "card_000024_club_chelsea.png"
+    "asset": "card_000024_club_chelsea.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_manchester_city",
@@ -4820,7 +4918,7 @@
     "scope": "domestic_league",
     "appearances": 7,
     "goals": 1,
-    "number": null,
+    "number": 22,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -4828,9 +4926,11 @@
       "head": 54,
       "pose": "strike",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": null
     },
-    "asset": "card_000024_club_manchester_city.png"
+    "asset": "card_000024_club_manchester_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_marseille",
@@ -4850,7 +4950,7 @@
     "scope": "domestic_league",
     "appearances": 19,
     "goals": 5,
-    "number": null,
+    "number": 29,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -4858,9 +4958,11 @@
       "head": 54,
       "pose": "control",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": null
     },
-    "asset": "card_000024_club_marseille.png"
+    "asset": "card_000024_club_marseille.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000024_club_al_jazira",
@@ -4922,7 +5024,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000024_national_liberia.png"
+    "asset": "card_000024_national_liberia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/george-weah/rueckennummern/spieler/8542"
   },
   {
     "id": "card_000025_club_barcelona",
@@ -4945,7 +5048,7 @@
     "number": 6,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 55,
       "pose": "dribble",
@@ -5054,7 +5157,7 @@
     "number": 1,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 56,
       "pose": "keeper",
@@ -5202,7 +5305,7 @@
     "number": 4,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 57,
       "pose": "sprint",
@@ -5426,7 +5529,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 58,
       "pose": "strike",
@@ -5851,7 +5954,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000030_club_juventus.png"
+    "asset": "card_000030_club_juventus.png",
+    "numberSource": "https://www.transfermarkt.co.uk/alessandro-del-piero/rueckennummern/spieler/4289"
   },
   {
     "id": "card_000030_club_sydney_fc",
@@ -5881,7 +5985,8 @@
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000030_club_sydney_fc.png"
+    "asset": "card_000030_club_sydney_fc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/alessandro-del-piero/rueckennummern/spieler/4289"
   },
   {
     "id": "card_000030_club_delhi_dynamos",
@@ -5911,7 +6016,8 @@
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000030_club_delhi_dynamos.png"
+    "asset": "card_000030_club_delhi_dynamos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/alessandro-del-piero/rueckennummern/spieler/4289"
   },
   {
     "id": "card_000030_national_italy",
@@ -5950,7 +6056,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000030_national_italy.png"
+    "asset": "card_000030_national_italy.png",
+    "numberSource": "https://www.transfermarkt.co.uk/alessandro-del-piero/rueckennummern/spieler/4289"
   },
   {
     "id": "card_000031_club_roma",
@@ -6087,7 +6194,8 @@
       "head": 62,
       "pose": "keeper",
       "captain": false,
-      "reference": 2019
+      "reference": 2019,
+      "edition": "0.2.1"
     },
     "asset": "card_000032_club_bayern_munich.png",
     "numberSource": "https://www.transfermarkt.co.uk/manuel-neuer/rueckennummern/spieler/17259"
@@ -6135,7 +6243,8 @@
       "head": 62,
       "pose": "keeper",
       "captain": true,
-      "reference": 2018
+      "reference": 2018,
+      "edition": "0.2.1"
     },
     "asset": "card_000032_national_germany.png",
     "numberSource": "https://www.transfermarkt.co.uk/manuel-neuer/rueckennummern/spieler/17259"
@@ -6400,7 +6509,8 @@
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000034_club_lazio.png"
+    "asset": "card_000034_club_lazio.png",
+    "numberSource": "https://www.transfermarkt.co.uk/miroslav-klose/rueckennummern/spieler/10"
   },
   {
     "id": "card_000034_national_germany",
@@ -6507,7 +6617,8 @@
       "captain": false,
       "reference": 1973
     },
-    "asset": "card_000035_club_bayern_munich.png"
+    "asset": "card_000035_club_bayern_munich.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gerd-muller/rueckennummern/spieler/35604"
   },
   {
     "id": "card_000035_club_fort_lauderdale_strikers",
@@ -6527,7 +6638,7 @@
     "scope": "domestic_league",
     "appearances": 71,
     "goals": 38,
-    "number": null,
+    "number": 15,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -6535,9 +6646,11 @@
       "head": 65,
       "pose": "dribble",
       "captain": false,
-      "reference": 1980
+      "reference": 1980,
+      "printedNumber": null
     },
-    "asset": "card_000035_club_fort_lauderdale_strikers.png"
+    "asset": "card_000035_club_fort_lauderdale_strikers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gerd-muller/rueckennummern/spieler/35604"
   },
   {
     "id": "card_000035_national_west_germany",
@@ -6594,7 +6707,8 @@
       "captain": false,
       "reference": 1970
     },
-    "asset": "card_000035_national_west_germany.png"
+    "asset": "card_000035_national_west_germany.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gerd-muller/rueckennummern/spieler/35604"
   },
   {
     "id": "card_000036_club_everton",
@@ -6656,7 +6770,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 66,
       "pose": "dribble",
@@ -6789,7 +6903,8 @@
       "captain": false,
       "reference": 1966
     },
-    "asset": "card_000037_club_manchester_united.png"
+    "asset": "card_000037_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/bobby-charlton/rueckennummern/spieler/174874"
   },
   {
     "id": "card_000037_club_preston_north_end",
@@ -6991,7 +7106,8 @@
       "captain": false,
       "reference": 1965
     },
-    "asset": "card_000037_national_england.png"
+    "asset": "card_000037_national_england.png",
+    "numberSource": "https://www.transfermarkt.co.uk/bobby-charlton/rueckennummern/spieler/174874"
   },
   {
     "id": "card_000038_club_liverpool",
@@ -7109,7 +7225,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_tottenham_hotspur.png",
     "art": {
       "head": 69,
       "pose": "control",
@@ -7306,7 +7422,7 @@
         ]
       }
     ],
-    "crest": null,
+    "crest": "national_england.png",
     "art": {
       "head": 69,
       "pose": "dribble",
@@ -7368,7 +7484,7 @@
     "number": 15,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 70,
       "pose": "dribble",
@@ -7461,7 +7577,7 @@
     "number": 17,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_city.png",
     "art": {
       "head": 70,
       "pose": "sprint",
@@ -7482,13 +7598,15 @@
         "end": null,
         "name": "Napoli",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 18,
+        "goals": 5,
+        "source": "https://calcio.napoli.it/calciatori/kevin-de-bruyne.html",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 18,
+    "goals": 5,
     "number": 11,
     "competitions": [],
     "honours": [],
@@ -7564,7 +7682,8 @@
       "captain": false,
       "reference": 2010
     },
-    "asset": "card_000041_club_lille.png"
+    "asset": "card_000041_club_lille.png",
+    "numberSource": "https://www.transfermarkt.co.uk/eden-hazard/rueckennummern/spieler/50202"
   },
   {
     "id": "card_000041_club_chelsea",
@@ -7587,7 +7706,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 71,
       "pose": "strike",
@@ -7618,7 +7737,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 71,
       "pose": "control",
@@ -7776,7 +7895,7 @@
     "number": 4,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_liverpool.png",
     "art": {
       "head": 72,
       "pose": "dribble",
@@ -7810,7 +7929,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_netherlands.png",
     "art": {
       "head": 72,
       "pose": "strike",
@@ -7911,7 +8030,7 @@
     "number": 16,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 73,
       "pose": "dribble",
@@ -7942,7 +8061,7 @@
     "number": 11,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 73,
       "pose": "strike",
@@ -8199,7 +8318,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 74,
       "pose": "dribble",
@@ -8334,7 +8453,7 @@
     "number": 11,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 75,
       "pose": "control",
@@ -8486,7 +8605,7 @@
     "scope": "domestic_league",
     "appearances": 119,
     "goals": 2,
-    "number": null,
+    "number": 1,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -8494,9 +8613,11 @@
       "head": 76,
       "pose": "keeper",
       "captain": false,
-      "reference": 1989
+      "reference": 1989,
+      "printedNumber": null
     },
-    "asset": "card_000046_club_br_ndby.png"
+    "asset": "card_000046_club_br_ndby.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000046_club_manchester_united",
@@ -8526,7 +8647,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000046_club_manchester_united.png"
+    "asset": "card_000046_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000046_club_sporting_cp",
@@ -8556,7 +8678,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000046_club_sporting_cp.png"
+    "asset": "card_000046_club_sporting_cp.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000046_club_aston_villa",
@@ -8586,7 +8709,8 @@
       "captain": false,
       "reference": 2001
     },
-    "asset": "card_000046_club_aston_villa.png"
+    "asset": "card_000046_club_aston_villa.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000046_club_manchester_city",
@@ -8616,7 +8740,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000046_club_manchester_city.png"
+    "asset": "card_000046_club_manchester_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000046_national_denmark",
@@ -8655,7 +8780,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000046_national_denmark.png"
+    "asset": "card_000046_national_denmark.png",
+    "numberSource": "https://www.transfermarkt.co.uk/peter-schmeichel/rueckennummern/spieler/3465"
   },
   {
     "id": "card_000047_club_dynamo_kyiv",
@@ -8693,7 +8819,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000047_club_dynamo_kyiv.png"
+    "asset": "card_000047_club_dynamo_kyiv.png",
+    "numberSource": "https://www.transfermarkt.co.uk/andriy-shevchenko/rueckennummern/spieler/3522"
   },
   {
     "id": "card_000047_club_ac_milan",
@@ -8731,7 +8858,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000047_club_ac_milan.png"
+    "asset": "card_000047_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/andriy-shevchenko/rueckennummern/spieler/3522"
   },
   {
     "id": "card_000047_club_chelsea",
@@ -8754,14 +8882,15 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 77,
       "pose": "dribble",
       "captain": false,
       "reference": 2007
     },
-    "asset": "card_000047_club_chelsea.png"
+    "asset": "card_000047_club_chelsea.png",
+    "numberSource": "https://www.transfermarkt.co.uk/andriy-shevchenko/rueckennummern/spieler/3522"
   },
   {
     "id": "card_000047_national_ukraine",
@@ -8793,7 +8922,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000047_national_ukraine.png"
+    "asset": "card_000047_national_ukraine.png",
+    "numberSource": "https://www.transfermarkt.co.uk/andriy-shevchenko/rueckennummern/spieler/3522"
   },
   {
     "id": "card_000048_club_sporting_cp",
@@ -8813,7 +8943,7 @@
     "scope": "domestic_league",
     "appearances": 129,
     "goals": 16,
-    "number": null,
+    "number": 7,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -8821,9 +8951,11 @@
       "head": 78,
       "pose": "sprint",
       "captain": false,
-      "reference": 1992
+      "reference": 1992,
+      "printedNumber": null
     },
-    "asset": "card_000048_club_sporting_cp.png"
+    "asset": "card_000048_club_sporting_cp.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-figo/rueckennummern/spieler/3446"
   },
   {
     "id": "card_000048_club_barcelona",
@@ -8853,7 +8985,8 @@
       "captain": false,
       "reference": 1998
     },
-    "asset": "card_000048_club_barcelona.png"
+    "asset": "card_000048_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-figo/rueckennummern/spieler/3446"
   },
   {
     "id": "card_000048_club_real_madrid",
@@ -8876,14 +9009,15 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 78,
       "pose": "strike",
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000048_club_real_madrid.png"
+    "asset": "card_000048_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-figo/rueckennummern/spieler/3446"
   },
   {
     "id": "card_000048_club_inter_milan",
@@ -8913,7 +9047,8 @@
       "captain": false,
       "reference": 2007
     },
-    "asset": "card_000048_club_inter_milan.png"
+    "asset": "card_000048_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-figo/rueckennummern/spieler/3446"
   },
   {
     "id": "card_000048_national_portugal",
@@ -8952,7 +9087,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000048_national_portugal.png"
+    "asset": "card_000048_national_portugal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-figo/rueckennummern/spieler/3446"
   },
   {
     "id": "card_000049_club_nancy",
@@ -8982,7 +9118,8 @@
       "captain": false,
       "reference": 1976
     },
-    "asset": "card_000049_club_nancy.png"
+    "asset": "card_000049_club_nancy.png",
+    "numberSource": "https://www.asnl.net/122/photos_pro/photos/index/a%3A559"
   },
   {
     "id": "card_000049_club_saint_etienne",
@@ -9012,7 +9149,8 @@
       "captain": false,
       "reference": 1980
     },
-    "asset": "card_000049_club_saint_etienne.png"
+    "asset": "card_000049_club_saint_etienne.png",
+    "numberSource": "https://www.transfermarkt.co.uk/michel-platini/rueckennummern/spieler/88994"
   },
   {
     "id": "card_000049_club_juventus",
@@ -9042,7 +9180,8 @@
       "captain": false,
       "reference": 1985
     },
-    "asset": "card_000049_club_juventus.png"
+    "asset": "card_000049_club_juventus.png",
+    "numberSource": "https://www.transfermarkt.co.uk/michel-platini/rueckennummern/spieler/88994"
   },
   {
     "id": "card_000049_national_france",
@@ -9088,7 +9227,8 @@
       "captain": false,
       "reference": 1982
     },
-    "asset": "card_000049_national_france.png"
+    "asset": "card_000049_national_france.png",
+    "numberSource": "https://www.transfermarkt.co.uk/michel-platini/rueckennummern/spieler/88994"
   },
   {
     "id": "card_000049_national_kuwait",
@@ -9108,7 +9248,7 @@
     "scope": "senior_international",
     "appearances": 1,
     "goals": 0,
-    "number": null,
+    "number": 10,
     "competitions": [
       "国际友谊赛 · 1988 年对苏联"
     ],
@@ -9118,9 +9258,11 @@
       "head": 79,
       "pose": "dribble",
       "captain": false,
-      "reference": 1988
+      "reference": 1988,
+      "printedNumber": null
     },
-    "asset": "card_000049_national_kuwait.png"
+    "asset": "card_000049_national_kuwait.png",
+    "numberSource": "https://arabicpost.net/sports/2023/04/05/%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A8%D9%84%D8%A7%D8%AA%D9%8A%D9%86%D9%8A-%D8%A8%D9%82%D9%85%D9%8A%D8%B5-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/"
   },
   {
     "id": "card_000050_club_sao_paulo",
@@ -9221,7 +9363,7 @@
     "number": 8,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 80,
       "pose": "sprint",
@@ -9327,7 +9469,7 @@
     "scope": "domestic_league",
     "appearances": 216,
     "goals": 33,
-    "number": null,
+    "number": 2,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -9335,9 +9477,11 @@
       "head": 81,
       "pose": "control",
       "captain": false,
-      "reference": 1992
+      "reference": 1992,
+      "printedNumber": null
     },
-    "asset": "card_000051_club_sao_paulo.png"
+    "asset": "card_000051_club_sao_paulo.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000051_club_zaragoza",
@@ -9357,7 +9501,7 @@
     "scope": "domestic_league",
     "appearances": 16,
     "goals": 0,
-    "number": null,
+    "number": 5,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -9365,9 +9509,11 @@
       "head": 81,
       "pose": "sprint",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000051_club_zaragoza.png"
+    "asset": "card_000051_club_zaragoza.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000051_club_juventude",
@@ -9417,7 +9563,7 @@
     "scope": "domestic_league",
     "appearances": 41,
     "goals": 2,
-    "number": null,
+    "number": 2,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -9425,9 +9571,11 @@
       "head": 81,
       "pose": "strike",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000051_club_palmeiras.png"
+    "asset": "card_000051_club_palmeiras.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000051_club_roma",
@@ -9457,7 +9605,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000051_club_roma.png"
+    "asset": "card_000051_club_roma.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000051_club_ac_milan",
@@ -9487,7 +9636,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000051_club_ac_milan.png"
+    "asset": "card_000051_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000051_national_brazil",
@@ -9546,7 +9696,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000051_national_brazil.png"
+    "asset": "card_000051_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cafu/rueckennummern/spieler/5937"
   },
   {
     "id": "card_000052_club_vasco_da_gama",
@@ -9600,7 +9751,8 @@
       "captain": false,
       "reference": 1986
     },
-    "asset": "card_000052_club_vasco_da_gama.png"
+    "asset": "card_000052_club_vasco_da_gama.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_psv",
@@ -9630,7 +9782,8 @@
       "captain": false,
       "reference": 1991
     },
-    "asset": "card_000052_club_psv.png"
+    "asset": "card_000052_club_psv.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_barcelona",
@@ -9660,7 +9813,8 @@
       "captain": false,
       "reference": 1994
     },
-    "asset": "card_000052_club_barcelona.png"
+    "asset": "card_000052_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_flamengo",
@@ -9706,7 +9860,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000052_club_flamengo.png"
+    "asset": "card_000052_club_flamengo.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_valencia",
@@ -9726,7 +9881,7 @@
     "scope": "domestic_league",
     "appearances": 11,
     "goals": 5,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -9734,9 +9889,11 @@
       "head": 82,
       "pose": "sprint",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000052_club_valencia.png"
+    "asset": "card_000052_club_valencia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_fluminense",
@@ -9766,7 +9923,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000052_club_fluminense.png"
+    "asset": "card_000052_club_fluminense.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_al_sadd",
@@ -9826,7 +9984,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000052_club_miami_fc.png"
+    "asset": "card_000052_club_miami_fc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_adelaide_united",
@@ -9846,7 +10005,7 @@
     "scope": "domestic_league",
     "appearances": 4,
     "goals": 1,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -9854,9 +10013,11 @@
       "head": 82,
       "pose": "sprint",
       "captain": false,
-      "reference": 2006
+      "reference": 2006,
+      "printedNumber": null
     },
-    "asset": "card_000052_club_adelaide_united.png"
+    "asset": "card_000052_club_adelaide_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000052_club_america_rj",
@@ -9950,7 +10111,8 @@
       "captain": false,
       "reference": 1997
     },
-    "asset": "card_000052_national_brazil.png"
+    "asset": "card_000052_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/romario/rueckennummern/spieler/7942"
   },
   {
     "id": "card_000053_club_santa_cruz",
@@ -10008,7 +10170,7 @@
     "scope": "domestic_league",
     "appearances": 39,
     "goals": 10,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -10016,9 +10178,11 @@
       "head": 83,
       "pose": "strike",
       "captain": false,
-      "reference": 1993
+      "reference": 1993,
+      "printedNumber": null
     },
-    "asset": "card_000053_club_mogi_mirim.png"
+    "asset": "card_000053_club_mogi_mirim.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_corinthians",
@@ -10068,7 +10232,7 @@
     "scope": "domestic_league",
     "appearances": 112,
     "goals": 67,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -10076,9 +10240,11 @@
       "head": 83,
       "pose": "sprint",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000053_club_palmeiras.png"
+    "asset": "card_000053_club_palmeiras.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_deportivo_la_coruna",
@@ -10098,7 +10264,7 @@
     "scope": "domestic_league",
     "appearances": 41,
     "goals": 21,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -10106,9 +10272,11 @@
       "head": 83,
       "pose": "dribble",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000053_club_deportivo_la_coruna.png"
+    "asset": "card_000053_club_deportivo_la_coruna.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_barcelona",
@@ -10138,7 +10306,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000053_club_barcelona.png"
+    "asset": "card_000053_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_ac_milan",
@@ -10168,7 +10337,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000053_club_ac_milan.png"
+    "asset": "card_000053_club_ac_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_cruzeiro",
@@ -10228,7 +10398,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000053_club_olympiacos.png"
+    "asset": "card_000053_club_olympiacos.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_aek_athens",
@@ -10258,7 +10429,8 @@
       "captain": false,
       "reference": 2007
     },
-    "asset": "card_000053_club_aek_athens.png"
+    "asset": "card_000053_club_aek_athens.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_bunyodkor",
@@ -10278,7 +10450,7 @@
     "scope": "domestic_league",
     "appearances": 53,
     "goals": 33,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -10286,9 +10458,11 @@
       "head": 83,
       "pose": "control",
       "captain": false,
-      "reference": 2009
+      "reference": 2009,
+      "printedNumber": null
     },
-    "asset": "card_000053_club_bunyodkor.png"
+    "asset": "card_000053_club_bunyodkor.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_sao_paulo",
@@ -10308,7 +10482,7 @@
     "scope": "domestic_league",
     "appearances": 39,
     "goals": 6,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -10316,9 +10490,11 @@
       "head": 83,
       "pose": "sprint",
       "captain": false,
-      "reference": 2011
+      "reference": 2011,
+      "printedNumber": null
     },
-    "asset": "card_000053_club_sao_paulo.png"
+    "asset": "card_000053_club_sao_paulo.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000053_club_kabuscorp",
@@ -10436,7 +10612,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000053_national_brazil.png"
+    "asset": "card_000053_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/rivaldo/rueckennummern/spieler/3372"
   },
   {
     "id": "card_000054_club_serrano",
@@ -10496,7 +10673,8 @@
       "captain": false,
       "reference": 1960
     },
-    "asset": "card_000054_club_botafogo.png"
+    "asset": "card_000054_club_botafogo.png",
+    "numberSource": "https://www.botafogo.com.br/simbolos"
   },
   {
     "id": "card_000054_club_corinthians",
@@ -10699,7 +10877,8 @@
       "captain": false,
       "reference": 1961
     },
-    "asset": "card_000054_national_brazil.png"
+    "asset": "card_000054_national_brazil.png",
+    "numberSource": "https://www.transfermarkt.co.uk/garrincha/rueckennummern/spieler/151263"
   },
   {
     "id": "card_000055_club_internacional",
@@ -10785,7 +10964,7 @@
     "number": 1,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_liverpool.png",
     "art": {
       "head": 85,
       "pose": "keeper",
@@ -10826,7 +11005,7 @@
         ]
       }
     ],
-    "crest": null,
+    "crest": "national_brazil.png",
     "art": {
       "head": 85,
       "pose": "keeper",
@@ -10889,7 +11068,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 86,
       "pose": "dribble",
@@ -10923,7 +11102,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_brazil.png",
     "art": {
       "head": 86,
       "pose": "strike",
@@ -11009,7 +11188,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000057_club_benfica.png"
+    "asset": "card_000057_club_benfica.png",
+    "numberSource": "https://www.transfermarkt.co.uk/angel-di-maria/rueckennummern/spieler/45320"
   },
   {
     "id": "card_000057_club_real_madrid",
@@ -11032,7 +11212,7 @@
     "number": 22,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 87,
       "pose": "control",
@@ -11063,7 +11243,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 87,
       "pose": "sprint",
@@ -11260,7 +11440,7 @@
     "scope": "domestic_league",
     "appearances": 34,
     "goals": 13,
-    "number": null,
+    "number": 16,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -11268,9 +11448,11 @@
       "head": 88,
       "pose": "sprint",
       "captain": false,
-      "reference": 1990
+      "reference": 1990,
+      "printedNumber": null
     },
-    "asset": "card_000058_club_boca_juniors.png"
+    "asset": "card_000058_club_boca_juniors.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gabriel-batistuta/rueckennummern/spieler/5959"
   },
   {
     "id": "card_000058_club_fiorentina",
@@ -11300,7 +11482,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000058_club_fiorentina.png"
+    "asset": "card_000058_club_fiorentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gabriel-batistuta/rueckennummern/spieler/5959"
   },
   {
     "id": "card_000058_club_roma",
@@ -11330,7 +11513,8 @@
       "captain": false,
       "reference": 2001
     },
-    "asset": "card_000058_club_roma.png"
+    "asset": "card_000058_club_roma.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gabriel-batistuta/rueckennummern/spieler/5959"
   },
   {
     "id": "card_000058_club_inter_milan",
@@ -11360,7 +11544,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000058_club_inter_milan.png"
+    "asset": "card_000058_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gabriel-batistuta/rueckennummern/spieler/5959"
   },
   {
     "id": "card_000058_club_al_arabi",
@@ -11436,7 +11621,8 @@
       "captain": false,
       "reference": 1997
     },
-    "asset": "card_000058_national_argentina.png"
+    "asset": "card_000058_national_argentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/gabriel-batistuta/rueckennummern/spieler/5959"
   },
   {
     "id": "card_000059_club_talleres",
@@ -11606,7 +11792,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000060_club_boca_juniors.png"
+    "asset": "card_000060_club_boca_juniors.png",
+    "numberSource": "https://www.transfermarkt.co.uk/juan-roman-riquelme/rueckennummern/spieler/3854"
   },
   {
     "id": "card_000060_club_barcelona",
@@ -11629,14 +11816,15 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 90,
       "pose": "dribble",
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000060_club_barcelona.png"
+    "asset": "card_000060_club_barcelona.png",
+    "numberSource": "https://www.transfermarkt.co.uk/juan-roman-riquelme/rueckennummern/spieler/3854"
   },
   {
     "id": "card_000060_club_villarreal",
@@ -11674,7 +11862,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000060_club_villarreal.png"
+    "asset": "card_000060_club_villarreal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/juan-roman-riquelme/rueckennummern/spieler/3854"
   },
   {
     "id": "card_000060_club_argentinos_juniors",
@@ -11704,7 +11893,8 @@
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000060_club_argentinos_juniors.png"
+    "asset": "card_000060_club_argentinos_juniors.png",
+    "numberSource": "https://www.transfermarkt.co.uk/juan-roman-riquelme/rueckennummern/spieler/3854"
   },
   {
     "id": "card_000060_national_argentina",
@@ -11736,7 +11926,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000060_national_argentina.png"
+    "asset": "card_000060_national_argentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/juan-roman-riquelme/rueckennummern/spieler/3854"
   },
   {
     "id": "card_000061_club_nacional",
@@ -11836,7 +12027,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000061_club_ajax.png"
+    "asset": "card_000061_club_ajax.png",
+    "numberSource": "https://www.transfermarkt.co.uk/luis-suarez/rueckennummern/spieler/44352"
   },
   {
     "id": "card_000061_club_liverpool",
@@ -11859,7 +12051,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_liverpool.png",
     "art": {
       "head": 91,
       "pose": "sprint",
@@ -11890,7 +12082,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 91,
       "pose": "dribble",
@@ -12058,7 +12250,7 @@
     "scope": "domestic_league",
     "appearances": 80,
     "goals": 37,
-    "number": null,
+    "number": 18,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12066,9 +12258,11 @@
       "head": 92,
       "pose": "strike",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_independiente.png"
+    "asset": "card_000062_club_independiente.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_manchester_united",
@@ -12091,14 +12285,15 @@
     "number": 21,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 92,
       "pose": "control",
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000062_club_manchester_united.png"
+    "asset": "card_000062_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_villarreal",
@@ -12128,7 +12323,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000062_club_villarreal.png"
+    "asset": "card_000062_club_villarreal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_atletico_madrid",
@@ -12158,7 +12354,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000062_club_atletico_madrid.png"
+    "asset": "card_000062_club_atletico_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_inter_milan",
@@ -12188,7 +12385,8 @@
       "captain": false,
       "reference": 2011
     },
-    "asset": "card_000062_club_inter_milan.png"
+    "asset": "card_000062_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_internacional",
@@ -12208,7 +12406,7 @@
     "scope": "domestic_league",
     "appearances": 34,
     "goals": 10,
-    "number": null,
+    "number": 7,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12216,9 +12414,11 @@
       "head": 92,
       "pose": "control",
       "captain": false,
-      "reference": 2013
+      "reference": 2013,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_internacional.png"
+    "asset": "card_000062_club_internacional.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_cerezo_osaka",
@@ -12238,7 +12438,7 @@
     "scope": "domestic_league",
     "appearances": 42,
     "goals": 17,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12246,9 +12446,11 @@
       "head": 92,
       "pose": "sprint",
       "captain": false,
-      "reference": 2014
+      "reference": 2014,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_cerezo_osaka.png"
+    "asset": "card_000062_club_cerezo_osaka.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_penarol",
@@ -12268,7 +12470,7 @@
     "scope": "domestic_league",
     "appearances": 30,
     "goals": 8,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12276,9 +12478,11 @@
       "head": 92,
       "pose": "dribble",
       "captain": false,
-      "reference": 2015
+      "reference": 2015,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_penarol.png"
+    "asset": "card_000062_club_penarol.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_mumbai_city",
@@ -12298,7 +12502,7 @@
     "scope": "domestic_league",
     "appearances": 11,
     "goals": 5,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12306,9 +12510,11 @@
       "head": 92,
       "pose": "strike",
       "captain": false,
-      "reference": 2016
+      "reference": 2016,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_mumbai_city.png"
+    "asset": "card_000062_club_mumbai_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_club_kitchee",
@@ -12328,7 +12534,7 @@
     "scope": "domestic_league",
     "appearances": 7,
     "goals": 5,
-    "number": null,
+    "number": 18,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12336,9 +12542,11 @@
       "head": 92,
       "pose": "control",
       "captain": false,
-      "reference": 2018
+      "reference": 2018,
+      "printedNumber": null
     },
-    "asset": "card_000062_club_kitchee.png"
+    "asset": "card_000062_club_kitchee.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000062_national_uruguay",
@@ -12383,7 +12591,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000062_national_uruguay.png"
+    "asset": "card_000062_national_uruguay.png",
+    "numberSource": "https://www.transfermarkt.co.uk/diego-forlan/rueckennummern/spieler/3408"
   },
   {
     "id": "card_000063_club_danubio",
@@ -12530,7 +12739,7 @@
     "number": 7,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 93,
       "pose": "control",
@@ -12759,7 +12968,7 @@
     "scope": "domestic_league",
     "appearances": 77,
     "goals": 4,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -12767,9 +12976,11 @@
       "head": 94,
       "pose": "control",
       "captain": false,
-      "reference": 1989
+      "reference": 1989,
+      "printedNumber": null
     },
-    "asset": "card_000064_club_montpellier.png"
+    "asset": "card_000064_club_montpellier.png",
+    "numberSource": "https://www.transfermarkt.co.uk/carlos-valderrama/rueckennummern/spieler/88998"
   },
   {
     "id": "card_000064_club_real_valladolid",
@@ -12897,7 +13108,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000064_club_tampa_bay_mutiny.png"
+    "asset": "card_000064_club_tampa_bay_mutiny.png",
+    "numberSource": "https://www.transfermarkt.co.uk/carlos-valderrama/rueckennummern/spieler/88998"
   },
   {
     "id": "card_000064_club_miami_fusion",
@@ -12927,7 +13139,8 @@
       "captain": false,
       "reference": 1998
     },
-    "asset": "card_000064_club_miami_fusion.png"
+    "asset": "card_000064_club_miami_fusion.png",
+    "numberSource": "https://www.transfermarkt.co.uk/carlos-valderrama/rueckennummern/spieler/88998"
   },
   {
     "id": "card_000064_club_colorado_rapids",
@@ -12957,7 +13170,8 @@
       "captain": false,
       "reference": 2001
     },
-    "asset": "card_000064_club_colorado_rapids.png"
+    "asset": "card_000064_club_colorado_rapids.png",
+    "numberSource": "https://www.transfermarkt.co.uk/carlos-valderrama/rueckennummern/spieler/88998"
   },
   {
     "id": "card_000064_national_colombia",
@@ -12989,7 +13203,8 @@
       "captain": false,
       "reference": 1992
     },
-    "asset": "card_000064_national_colombia.png"
+    "asset": "card_000064_national_colombia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/carlos-valderrama/rueckennummern/spieler/88998"
   },
   {
     "id": "card_000065_club_envigado",
@@ -13135,7 +13350,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 95,
       "pose": "dribble",
@@ -13517,7 +13732,7 @@
     "scope": "domestic_league",
     "appearances": 59,
     "goals": 21,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13525,9 +13740,11 @@
       "head": 96,
       "pose": "dribble",
       "captain": false,
-      "reference": 1991
+      "reference": 1991,
+      "printedNumber": null
     },
-    "asset": "card_000066_club_sevilla.png"
+    "asset": "card_000066_club_sevilla.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000066_club_real_madrid",
@@ -13557,7 +13774,8 @@
       "captain": false,
       "reference": 1994
     },
-    "asset": "card_000066_club_real_madrid.png"
+    "asset": "card_000066_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000066_club_inter_milan",
@@ -13587,7 +13805,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000066_club_inter_milan.png"
+    "asset": "card_000066_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000066_club_america",
@@ -13607,7 +13826,7 @@
     "scope": "domestic_league",
     "appearances": 63,
     "goals": 33,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13615,9 +13834,11 @@
       "head": 96,
       "pose": "sprint",
       "captain": false,
-      "reference": 2002
+      "reference": 2002,
+      "printedNumber": null
     },
-    "asset": "card_000066_club_america.png"
+    "asset": "card_000066_club_america.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000066_club_colo_colo",
@@ -13637,7 +13858,7 @@
     "scope": "domestic_league",
     "appearances": 14,
     "goals": 8,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13645,9 +13866,11 @@
       "head": 96,
       "pose": "dribble",
       "captain": false,
-      "reference": 2003
+      "reference": 2003,
+      "printedNumber": null
     },
-    "asset": "card_000066_club_colo_colo.png"
+    "asset": "card_000066_club_colo_colo.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000066_national_chile",
@@ -13679,7 +13902,8 @@
       "captain": false,
       "reference": 1995
     },
-    "asset": "card_000066_national_chile.png"
+    "asset": "card_000066_national_chile.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ivan-zamorano/rueckennummern/spieler/129083"
   },
   {
     "id": "card_000067_club_sportivo_luqueno",
@@ -13789,7 +14013,7 @@
     "scope": "domestic_league",
     "appearances": 79,
     "goals": 1,
-    "number": null,
+    "number": 1,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13797,9 +14021,11 @@
       "head": 97,
       "pose": "keeper",
       "captain": false,
-      "reference": 1989
+      "reference": 1989,
+      "printedNumber": null
     },
-    "asset": "card_000067_club_zaragoza.png"
+    "asset": "card_000067_club_zaragoza.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jose-luis-chilavert/rueckennummern/spieler/5604"
   },
   {
     "id": "card_000067_club_velez_sarsfield",
@@ -13837,7 +14063,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000067_club_velez_sarsfield.png"
+    "asset": "card_000067_club_velez_sarsfield.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jose-luis-chilavert/rueckennummern/spieler/5604"
   },
   {
     "id": "card_000067_club_strasbourg",
@@ -13857,7 +14084,7 @@
     "scope": "domestic_league",
     "appearances": 50,
     "goals": 0,
-    "number": null,
+    "number": 1,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13865,9 +14092,11 @@
       "head": 97,
       "pose": "keeper",
       "captain": false,
-      "reference": 2001
+      "reference": 2001,
+      "printedNumber": null
     },
-    "asset": "card_000067_club_strasbourg.png"
+    "asset": "card_000067_club_strasbourg.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jose-luis-chilavert/rueckennummern/spieler/5604"
   },
   {
     "id": "card_000067_club_penarol",
@@ -13929,7 +14158,8 @@
       "captain": false,
       "reference": 1997
     },
-    "asset": "card_000067_national_paraguay.png"
+    "asset": "card_000067_national_paraguay.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jose-luis-chilavert/rueckennummern/spieler/5604"
   },
   {
     "id": "card_000068_club_kyoto_purple_sanga",
@@ -13949,7 +14179,7 @@
     "scope": "domestic_league",
     "appearances": 76,
     "goals": 11,
-    "number": null,
+    "number": 7,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -13957,9 +14187,11 @@
       "head": 98,
       "pose": "sprint",
       "captain": false,
-      "reference": 2001
+      "reference": 2001,
+      "printedNumber": null
     },
-    "asset": "card_000068_club_kyoto_purple_sanga.png"
+    "asset": "card_000068_club_kyoto_purple_sanga.png",
+    "numberSource": "https://www.transfermarkt.co.uk/park-ji-sung/rueckennummern/spieler/4592"
   },
   {
     "id": "card_000068_club_psv",
@@ -13997,7 +14229,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000068_club_psv.png"
+    "asset": "card_000068_club_psv.png",
+    "numberSource": "https://www.transfermarkt.co.uk/park-ji-sung/rueckennummern/spieler/4592"
   },
   {
     "id": "card_000068_club_manchester_united",
@@ -14020,14 +14253,15 @@
     "number": 13,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 98,
       "pose": "strike",
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000068_club_manchester_united.png"
+    "asset": "card_000068_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/park-ji-sung/rueckennummern/spieler/4592"
   },
   {
     "id": "card_000068_club_queens_park_rangers",
@@ -14057,7 +14291,8 @@
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000068_club_queens_park_rangers.png"
+    "asset": "card_000068_club_queens_park_rangers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/park-ji-sung/rueckennummern/spieler/4592"
   },
   {
     "id": "card_000068_national_south_korea",
@@ -14089,7 +14324,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000068_national_south_korea.png"
+    "asset": "card_000068_national_south_korea.png",
+    "numberSource": "https://www.transfermarkt.co.uk/park-ji-sung/rueckennummern/spieler/4592"
   },
   {
     "id": "card_000069_club_korea_trust_bank",
@@ -14199,7 +14435,7 @@
     "scope": "domestic_league",
     "appearances": 122,
     "goals": 46,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -14207,9 +14443,11 @@
       "head": 99,
       "pose": "sprint",
       "captain": false,
-      "reference": 1981
+      "reference": 1981,
+      "printedNumber": null
     },
-    "asset": "card_000069_club_eintracht_frankfurt.png"
+    "asset": "card_000069_club_eintracht_frankfurt.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cha-bum-kun/rueckennummern/spieler/96628"
   },
   {
     "id": "card_000069_club_bayer_leverkusen",
@@ -14239,7 +14477,8 @@
       "captain": false,
       "reference": 1986
     },
-    "asset": "card_000069_club_bayer_leverkusen.png"
+    "asset": "card_000069_club_bayer_leverkusen.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cha-bum-kun/rueckennummern/spieler/96628"
   },
   {
     "id": "card_000069_national_south_korea",
@@ -14271,7 +14510,8 @@
       "captain": false,
       "reference": 1980
     },
-    "asset": "card_000069_national_south_korea.png"
+    "asset": "card_000069_national_south_korea.png",
+    "numberSource": "https://www.transfermarkt.co.uk/cha-bum-kun/rueckennummern/spieler/96628"
   },
   {
     "id": "card_000070_club_gyeongju_khnp",
@@ -14484,7 +14724,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_south_korea.png",
     "art": {
       "head": 100,
       "pose": "sprint",
@@ -14512,7 +14752,7 @@
     "scope": "domestic_league",
     "appearances": 85,
     "goals": 16,
-    "number": null,
+    "number": 7,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -14520,9 +14760,11 @@
       "head": 101,
       "pose": "control",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000071_club_bellmare_hiratsuka.png"
+    "asset": "card_000071_club_bellmare_hiratsuka.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_perugia",
@@ -14552,7 +14794,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000071_club_perugia.png"
+    "asset": "card_000071_club_perugia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_roma",
@@ -14582,7 +14825,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000071_club_roma.png"
+    "asset": "card_000071_club_roma.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_parma",
@@ -14612,7 +14856,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000071_club_parma.png"
+    "asset": "card_000071_club_parma.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_bologna",
@@ -14632,7 +14877,7 @@
     "scope": "domestic_league",
     "appearances": 17,
     "goals": 2,
-    "number": null,
+    "number": 16,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -14640,9 +14885,11 @@
       "head": 101,
       "pose": "control",
       "captain": false,
-      "reference": 2004
+      "reference": 2004,
+      "printedNumber": null
     },
-    "asset": "card_000071_club_bologna.png"
+    "asset": "card_000071_club_bologna.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_fiorentina",
@@ -14662,7 +14909,7 @@
     "scope": "domestic_league",
     "appearances": 20,
     "goals": 0,
-    "number": null,
+    "number": 7,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -14670,9 +14917,11 @@
       "head": 101,
       "pose": "sprint",
       "captain": false,
-      "reference": 2005
+      "reference": 2005,
+      "printedNumber": null
     },
-    "asset": "card_000071_club_fiorentina.png"
+    "asset": "card_000071_club_fiorentina.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_club_bolton_wanderers",
@@ -14692,7 +14941,7 @@
     "scope": "domestic_league",
     "appearances": 21,
     "goals": 1,
-    "number": null,
+    "number": 16,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -14700,9 +14949,11 @@
       "head": 101,
       "pose": "dribble",
       "captain": false,
-      "reference": 2005
+      "reference": 2005,
+      "printedNumber": null
     },
-    "asset": "card_000071_club_bolton_wanderers.png"
+    "asset": "card_000071_club_bolton_wanderers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000071_national_japan",
@@ -14741,7 +14992,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000071_national_japan.png"
+    "asset": "card_000071_national_japan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hidetoshi-nakata/rueckennummern/spieler/5875"
   },
   {
     "id": "card_000072_club_nagoya_grampus_eight",
@@ -15224,7 +15476,7 @@
     "number": 26,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 103,
       "pose": "control",
@@ -15489,7 +15741,8 @@
       "captain": false,
       "reference": 2021
     },
-    "asset": "card_000074_club_union_sg.png"
+    "asset": "card_000074_club_union_sg.png",
+    "numberSource": "https://www.transfermarkt.co.uk/kaoru-mitoma/rueckennummern/spieler/504849"
   },
   {
     "id": "card_000074_national_japan",
@@ -15515,7 +15768,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_japan.png",
     "art": {
       "head": 104,
       "pose": "dribble",
@@ -15608,7 +15861,7 @@
     "number": null,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 105,
       "pose": "dribble",
@@ -15774,7 +16027,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_japan.png",
     "art": {
       "head": 105,
       "pose": "strike",
@@ -15995,7 +16248,7 @@
         ]
       }
     ],
-    "crest": null,
+    "crest": "national_japan.png",
     "art": {
       "head": 106,
       "pose": "dribble",
@@ -16023,7 +16276,7 @@
     "scope": "domestic_league",
     "appearances": 123,
     "goals": 7,
-    "number": null,
+    "number": 27,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16031,9 +16284,11 @@
       "head": 107,
       "pose": "dribble",
       "captain": false,
-      "reference": 1999
+      "reference": 1999,
+      "printedNumber": null
     },
-    "asset": "card_000077_club_dalian_shide.png"
+    "asset": "card_000077_club_dalian_shide.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_club_crystal_palace",
@@ -16093,7 +16348,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000077_club_manchester_city.png"
+    "asset": "card_000077_club_manchester_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_club_sheffield_united",
@@ -16113,7 +16369,7 @@
     "scope": "domestic_league",
     "appearances": 12,
     "goals": 0,
-    "number": null,
+    "number": 12,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16121,9 +16377,11 @@
       "head": 107,
       "pose": "sprint",
       "captain": false,
-      "reference": 2009
+      "reference": 2009,
+      "printedNumber": null
     },
-    "asset": "card_000077_club_sheffield_united.png"
+    "asset": "card_000077_club_sheffield_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_club_chengdu_blades",
@@ -16143,7 +16401,7 @@
     "scope": "domestic_league",
     "appearances": 10,
     "goals": 0,
-    "number": null,
+    "number": 27,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16151,9 +16409,11 @@
       "head": 107,
       "pose": "dribble",
       "captain": false,
-      "reference": 2009
+      "reference": 2009,
+      "printedNumber": null
     },
-    "asset": "card_000077_club_chengdu_blades.png"
+    "asset": "card_000077_club_chengdu_blades.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_club_beijing_renhe",
@@ -16181,7 +16441,7 @@
     "scope": "domestic_league",
     "appearances": 127,
     "goals": 1,
-    "number": null,
+    "number": 17,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16189,9 +16449,11 @@
       "head": 107,
       "pose": "strike",
       "captain": false,
-      "reference": 2012
+      "reference": 2012,
+      "printedNumber": null
     },
-    "asset": "card_000077_club_beijing_renhe.png"
+    "asset": "card_000077_club_beijing_renhe.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_club_chongqing_lifan",
@@ -16211,7 +16473,7 @@
     "scope": "domestic_league",
     "appearances": 28,
     "goals": 0,
-    "number": null,
+    "number": 15,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16219,9 +16481,11 @@
       "head": 107,
       "pose": "control",
       "captain": false,
-      "reference": 2015
+      "reference": 2015,
+      "printedNumber": null
     },
-    "asset": "card_000077_club_chongqing_lifan.png"
+    "asset": "card_000077_club_chongqing_lifan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000077_national_china",
@@ -16253,7 +16517,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000077_national_china.png"
+    "asset": "card_000077_national_china.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sun-jihai/rueckennummern/spieler/3806"
   },
   {
     "id": "card_000078_club_shanghai_port",
@@ -16292,7 +16557,8 @@
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000078_club_shanghai_port.png"
+    "asset": "card_000078_club_shanghai_port.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wu-lei/rueckennummern/spieler/140436"
   },
   {
     "id": "card_000078_club_espanyol",
@@ -16322,7 +16588,8 @@
       "captain": false,
       "reference": 2020
     },
-    "asset": "card_000078_club_espanyol.png"
+    "asset": "card_000078_club_espanyol.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wu-lei/rueckennummern/spieler/140436"
   },
   {
     "id": "card_000078_national_china",
@@ -16355,7 +16622,8 @@
       "captain": false,
       "reference": 2019
     },
-    "asset": "card_000078_national_china.png"
+    "asset": "card_000078_national_china.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wu-lei/rueckennummern/spieler/140436"
   },
   {
     "id": "card_000079_club_shanghai_shenhua",
@@ -16385,7 +16653,8 @@
       "captain": false,
       "reference": 1996
     },
-    "asset": "card_000079_club_shanghai_shenhua.png"
+    "asset": "card_000079_club_shanghai_shenhua.png",
+    "numberSource": "https://www.transfermarkt.co.uk/fan-zhiyi/rueckennummern/spieler/204051"
   },
   {
     "id": "card_000079_club_crystal_palace",
@@ -16415,7 +16684,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000079_club_crystal_palace.png"
+    "asset": "card_000079_club_crystal_palace.png",
+    "numberSource": "https://www.transfermarkt.co.uk/fan-zhiyi/rueckennummern/spieler/204051"
   },
   {
     "id": "card_000079_club_dundee",
@@ -16465,7 +16735,7 @@
     "scope": "domestic_league",
     "appearances": 12,
     "goals": 4,
-    "number": null,
+    "number": 32,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16473,9 +16743,11 @@
       "head": 109,
       "pose": "strike",
       "captain": false,
-      "reference": 2002
+      "reference": 2002,
+      "printedNumber": null
     },
-    "asset": "card_000079_club_beijing_renhe.png"
+    "asset": "card_000079_club_beijing_renhe.png",
+    "numberSource": "https://www.transfermarkt.co.uk/fan-zhiyi/rueckennummern/spieler/204051"
   },
   {
     "id": "card_000079_club_cardiff_city",
@@ -16533,7 +16805,7 @@
     "scope": "domestic_league",
     "appearances": 14,
     "goals": 1,
-    "number": null,
+    "number": 33,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16541,9 +16813,11 @@
       "head": 109,
       "pose": "sprint",
       "captain": false,
-      "reference": 2003
+      "reference": 2003,
+      "printedNumber": null
     },
-    "asset": "card_000079_club_rangers_hkg.png"
+    "asset": "card_000079_club_rangers_hkg.png",
+    "numberSource": "https://www.transfermarkt.co.uk/fan-zhiyi/rueckennummern/spieler/204051"
   },
   {
     "id": "card_000079_club_shanghai_zobon",
@@ -16605,7 +16879,8 @@
       "captain": false,
       "reference": 1998
     },
-    "asset": "card_000079_national_china.png"
+    "asset": "card_000079_national_china.png",
+    "numberSource": "https://www.transfermarkt.co.uk/fan-zhiyi/rueckennummern/spieler/204051"
   },
   {
     "id": "card_000080_club_liaoning_fc",
@@ -16655,7 +16930,7 @@
     "scope": "domestic_league",
     "appearances": 82,
     "goals": 13,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16663,9 +16938,11 @@
       "head": 110,
       "pose": "dribble",
       "captain": false,
-      "reference": 2002
+      "reference": 2002,
+      "printedNumber": null
     },
-    "asset": "card_000080_club_shenzhen_jianlibao.png"
+    "asset": "card_000080_club_shenzhen_jianlibao.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000080_club_shandong_luneng_taishan",
@@ -16695,7 +16972,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000080_club_shandong_luneng_taishan.png"
+    "asset": "card_000080_club_shandong_luneng_taishan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000080_club_charlton_athletic",
@@ -16733,7 +17011,8 @@
       "captain": false,
       "reference": 2007
     },
-    "asset": "card_000080_club_charlton_athletic.png"
+    "asset": "card_000080_club_charlton_athletic.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000080_club_celtic",
@@ -16763,7 +17042,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000080_club_celtic.png"
+    "asset": "card_000080_club_celtic.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000080_club_guangzhou_fc",
@@ -16793,7 +17073,8 @@
       "captain": false,
       "reference": 2017
     },
-    "asset": "card_000080_club_guangzhou_fc.png"
+    "asset": "card_000080_club_guangzhou_fc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000080_national_china",
@@ -16825,7 +17106,8 @@
       "captain": false,
       "reference": 2012
     },
-    "asset": "card_000080_national_china.png"
+    "asset": "card_000080_national_china.png",
+    "numberSource": "https://www.transfermarkt.co.uk/zheng-zhi/rueckennummern/spieler/21556"
   },
   {
     "id": "card_000081_club_esteghlal_ardabil",
@@ -16905,7 +17187,7 @@
     "scope": "domestic_league",
     "appearances": 75,
     "goals": 49,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16913,9 +17195,11 @@
       "head": 111,
       "pose": "control",
       "captain": false,
-      "reference": 1992
+      "reference": 1992,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_bank_tejarat.png"
+    "asset": "card_000081_club_bank_tejarat.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_persepolis",
@@ -16943,7 +17227,7 @@
     "scope": "domestic_league",
     "appearances": 66,
     "goals": 39,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16951,9 +17235,11 @@
       "head": 111,
       "pose": "sprint",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_persepolis.png"
+    "asset": "card_000081_club_persepolis.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_al_sadd",
@@ -16973,7 +17259,7 @@
     "scope": "domestic_league",
     "appearances": 16,
     "goals": 10,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -16981,9 +17267,11 @@
       "head": 111,
       "pose": "dribble",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_al_sadd.png"
+    "asset": "card_000081_club_al_sadd.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_arminia_bielefeld",
@@ -17003,7 +17291,7 @@
     "scope": "domestic_league",
     "appearances": 25,
     "goals": 7,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17011,9 +17299,11 @@
       "head": 111,
       "pose": "strike",
       "captain": false,
-      "reference": 1997
+      "reference": 1997,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_arminia_bielefeld.png"
+    "asset": "card_000081_club_arminia_bielefeld.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_bayern_munich",
@@ -17043,7 +17333,8 @@
       "captain": false,
       "reference": 1998
     },
-    "asset": "card_000081_club_bayern_munich.png"
+    "asset": "card_000081_club_bayern_munich.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_hertha_bsc",
@@ -17063,7 +17354,7 @@
     "scope": "domestic_league",
     "appearances": 59,
     "goals": 6,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17071,9 +17362,11 @@
       "head": 111,
       "pose": "sprint",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_hertha_bsc.png"
+    "asset": "card_000081_club_hertha_bsc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_al_shabab",
@@ -17093,7 +17386,7 @@
     "scope": "domestic_league",
     "appearances": 21,
     "goals": 11,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17101,9 +17394,11 @@
       "head": 111,
       "pose": "dribble",
       "captain": false,
-      "reference": 2002
+      "reference": 2002,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_al_shabab.png"
+    "asset": "card_000081_club_al_shabab.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_saba_battery",
@@ -17123,7 +17418,7 @@
     "scope": "domestic_league",
     "appearances": 51,
     "goals": 23,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17131,9 +17426,11 @@
       "head": 111,
       "pose": "strike",
       "captain": false,
-      "reference": 2005
+      "reference": 2005,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_saba_battery.png"
+    "asset": "card_000081_club_saba_battery.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_club_saipa",
@@ -17153,7 +17450,7 @@
     "scope": "domestic_league",
     "appearances": 26,
     "goals": 10,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17161,9 +17458,11 @@
       "head": 111,
       "pose": "control",
       "captain": false,
-      "reference": 2006
+      "reference": 2006,
+      "printedNumber": null
     },
-    "asset": "card_000081_club_saipa.png"
+    "asset": "card_000081_club_saipa.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000081_national_iran",
@@ -17195,7 +17494,8 @@
       "captain": true,
       "reference": 2000
     },
-    "asset": "card_000081_national_iran.png"
+    "asset": "card_000081_national_iran.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ali-daei/rueckennummern/spieler/335"
   },
   {
     "id": "card_000082_club_shahin_bushehr",
@@ -17404,7 +17704,7 @@
     "number": 99,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_inter_milan.png",
     "art": {
       "head": 112,
       "pose": "sprint",
@@ -17425,13 +17725,15 @@
         "end": null,
         "name": "Olympiacos",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 24,
+        "goals": 10,
+        "source": "https://www.besoccer.com/competition/rankings/super_league_greece/2026/groupall/top-scorers",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 24,
+    "goals": 10,
     "number": 99,
     "competitions": [],
     "honours": [],
@@ -17507,7 +17809,8 @@
       "captain": false,
       "reference": 1999
     },
-    "asset": "card_000083_club_al_hilal.png"
+    "asset": "card_000083_club_al_hilal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sami-al-jaber/rueckennummern/spieler/31384"
   },
   {
     "id": "card_000083_club_wolverhampton_wanderers",
@@ -17527,7 +17830,7 @@
     "scope": "domestic_league",
     "appearances": 4,
     "goals": 0,
-    "number": null,
+    "number": 26,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -17535,9 +17838,11 @@
       "head": 113,
       "pose": "sprint",
       "captain": false,
-      "reference": 2000
+      "reference": 2000,
+      "printedNumber": null
     },
-    "asset": "card_000083_club_wolverhampton_wanderers.png"
+    "asset": "card_000083_club_wolverhampton_wanderers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sami-al-jaber/rueckennummern/spieler/31384"
   },
   {
     "id": "card_000083_national_saudi_arabia",
@@ -17576,7 +17881,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000083_national_saudi_arabia.png"
+    "asset": "card_000083_national_saudi_arabia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/sami-al-jaber/rueckennummern/spieler/31384"
   },
   {
     "id": "card_000084_club_al_hilal",
@@ -18077,7 +18383,8 @@
       "captain": false,
       "reference": 2016
     },
-    "asset": "card_000086_club_muangthong_united.png"
+    "asset": "card_000086_club_muangthong_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/chanathip-songkrasin/rueckennummern/spieler/239602"
   },
   {
     "id": "card_000086_club_hokkaido_consadole_sapporo",
@@ -18160,13 +18467,15 @@
         "end": null,
         "name": "BG Pathum United",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 49,
+        "goals": 8,
+        "source": "https://www.national-football-teams.com/player/49876/Chanathip_Songkrasin.html",
+        "cutoff": "2024–25"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 49,
+    "goals": 8,
     "number": 18,
     "competitions": [],
     "honours": [],
@@ -18345,7 +18654,7 @@
     "number": 11,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 117,
       "pose": "strike",
@@ -18665,7 +18974,7 @@
     "number": 24,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 118,
       "pose": "sprint",
@@ -18930,7 +19239,7 @@
     "number": 9,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 119,
       "pose": "dribble",
@@ -19023,7 +19332,7 @@
     "number": 29,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 119,
       "pose": "sprint",
@@ -19465,7 +19774,7 @@
     "scope": "domestic_league",
     "appearances": 95,
     "goals": 37,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -19473,9 +19782,11 @@
       "head": 120,
       "pose": "dribble",
       "captain": false,
-      "reference": 1987
+      "reference": 1987,
+      "printedNumber": null
     },
-    "asset": "card_000090_club_montpellier.png"
+    "asset": "card_000090_club_montpellier.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roger-milla/rueckennummern/spieler/88989"
   },
   {
     "id": "card_000090_club_saint_pierroise",
@@ -19611,7 +19922,8 @@
       "captain": false,
       "reference": 1985
     },
-    "asset": "card_000090_national_cameroon.png"
+    "asset": "card_000090_national_cameroon.png",
+    "numberSource": "https://www.transfermarkt.co.uk/roger-milla/rueckennummern/spieler/88989"
   },
   {
     "id": "card_000091_club_metz",
@@ -19727,7 +20039,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_liverpool.png",
     "art": {
       "head": 121,
       "pose": "strike",
@@ -19955,7 +20267,7 @@
     "number": 26,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 122,
       "pose": "control",
@@ -20086,7 +20398,7 @@
     "scope": "domestic_league",
     "appearances": 90,
     "goals": 18,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -20094,9 +20406,11 @@
       "head": 123,
       "pose": "strike",
       "captain": false,
-      "reference": 1994
+      "reference": 1994,
+      "printedNumber": null
     },
-    "asset": "card_000093_club_eintracht_frankfurt.png"
+    "asset": "card_000093_club_eintracht_frankfurt.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000093_club_fenerbahce",
@@ -20126,7 +20440,8 @@
       "captain": false,
       "reference": 1997
     },
-    "asset": "card_000093_club_fenerbahce.png"
+    "asset": "card_000093_club_fenerbahce.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000093_club_paris_saint_germain",
@@ -20156,7 +20471,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000093_club_paris_saint_germain.png"
+    "asset": "card_000093_club_paris_saint_germain.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000093_club_bolton_wanderers",
@@ -20186,7 +20502,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000093_club_bolton_wanderers.png"
+    "asset": "card_000093_club_bolton_wanderers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000093_club_qatar_sc",
@@ -20236,7 +20553,7 @@
     "scope": "domestic_league",
     "appearances": 18,
     "goals": 0,
-    "number": null,
+    "number": 44,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -20244,9 +20561,11 @@
       "head": 123,
       "pose": "control",
       "captain": false,
-      "reference": 2007
+      "reference": 2007,
+      "printedNumber": null
     },
-    "asset": "card_000093_club_hull_city.png"
+    "asset": "card_000093_club_hull_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000093_club_durgapur_vox_champions",
@@ -20315,7 +20634,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000093_national_nigeria.png"
+    "asset": "card_000093_national_nigeria.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jay-jay-okocha/rueckennummern/spieler/3708"
   },
   {
     "id": "card_000094_club_iwuanyanwu_nationale",
@@ -20365,7 +20685,7 @@
     "scope": "domestic_league",
     "appearances": 54,
     "goals": 25,
-    "number": null,
+    "number": 8,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -20373,9 +20693,11 @@
       "head": 124,
       "pose": "control",
       "captain": false,
-      "reference": 1994
+      "reference": 1994,
+      "printedNumber": null
     },
-    "asset": "card_000094_club_ajax.png"
+    "asset": "card_000094_club_ajax.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000094_club_inter_milan",
@@ -20395,7 +20717,7 @@
     "scope": "domestic_league",
     "appearances": 12,
     "goals": 1,
-    "number": null,
+    "number": 11,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -20403,9 +20725,11 @@
       "head": 124,
       "pose": "sprint",
       "captain": false,
-      "reference": 1997
+      "reference": 1997,
+      "printedNumber": null
     },
-    "asset": "card_000094_club_inter_milan.png"
+    "asset": "card_000094_club_inter_milan.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000094_club_arsenal",
@@ -20428,14 +20752,15 @@
     "number": 25,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_arsenal.png",
     "art": {
       "head": 124,
       "pose": "dribble",
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000094_club_arsenal.png"
+    "asset": "card_000094_club_arsenal.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000094_club_west_bromwich_albion",
@@ -20455,7 +20780,7 @@
     "scope": "domestic_league",
     "appearances": 53,
     "goals": 7,
-    "number": null,
+    "number": 25,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -20463,9 +20788,11 @@
       "head": 124,
       "pose": "strike",
       "captain": false,
-      "reference": 2005
+      "reference": 2005,
+      "printedNumber": null
     },
-    "asset": "card_000094_club_west_bromwich_albion.png"
+    "asset": "card_000094_club_west_bromwich_albion.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000094_club_portsmouth",
@@ -20495,7 +20822,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000094_club_portsmouth.png"
+    "asset": "card_000094_club_portsmouth.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000094_national_nigeria",
@@ -20527,7 +20855,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000094_national_nigeria.png"
+    "asset": "card_000094_national_nigeria.png",
+    "numberSource": "https://www.transfermarkt.co.uk/nwankwo-kanu/rueckennummern/spieler/3133"
   },
   {
     "id": "card_000095_club_bastia",
@@ -20612,7 +20941,7 @@
     "number": 5,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 125,
       "pose": "dribble",
@@ -20643,7 +20972,7 @@
     "number": 15,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 125,
       "pose": "strike",
@@ -21212,7 +21541,7 @@
     "number": 19,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 127,
       "pose": "dribble",
@@ -21463,7 +21792,7 @@
     "number": 26,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_city.png",
     "art": {
       "head": 128,
       "pose": "dribble",
@@ -21754,7 +22083,8 @@
       "captain": false,
       "reference": 1988
     },
-    "asset": "card_000099_club_liverpool.png"
+    "asset": "card_000099_club_liverpool.png",
+    "numberSource": "https://www.transfermarkt.co.uk/bruce-grobbelaar/rueckennummern/spieler/145786"
   },
   {
     "id": "card_000099_club_stoke_city",
@@ -21804,7 +22134,7 @@
     "scope": "domestic_league",
     "appearances": 32,
     "goals": 0,
-    "number": null,
+    "number": 1,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -21812,9 +22142,11 @@
       "head": 129,
       "pose": "keeper",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000099_club_southampton.png"
+    "asset": "card_000099_club_southampton.png",
+    "numberSource": "https://www.transfermarkt.co.uk/bruce-grobbelaar/rueckennummern/spieler/145786"
   },
   {
     "id": "card_000099_club_plymouth_argyle",
@@ -21894,7 +22226,7 @@
     "scope": "domestic_league",
     "appearances": 0,
     "goals": 0,
-    "number": null,
+    "number": 26,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -21902,9 +22234,11 @@
       "head": 129,
       "pose": "keeper",
       "captain": false,
-      "reference": 1997
+      "reference": 1997,
+      "printedNumber": null
     },
-    "asset": "card_000099_club_sheffield_wednesday.png"
+    "asset": "card_000099_club_sheffield_wednesday.png",
+    "numberSource": "https://www.transfermarkt.co.uk/bruce-grobbelaar/rueckennummern/spieler/145786"
   },
   {
     "id": "card_000099_club_oldham_athletic",
@@ -22166,7 +22500,7 @@
     "scope": "domestic_league",
     "appearances": 7,
     "goals": 0,
-    "number": null,
+    "number": 23,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -22174,9 +22508,11 @@
       "head": 130,
       "pose": "sprint",
       "captain": false,
-      "reference": 2003
+      "reference": 2003,
+      "printedNumber": null
     },
-    "asset": "card_000100_club_bayer_leverkusen.png"
+    "asset": "card_000100_club_bayer_leverkusen.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_club_san_jose_earthquakes",
@@ -22196,7 +22532,7 @@
     "scope": "domestic_league",
     "appearances": 87,
     "goals": 32,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -22204,9 +22540,11 @@
       "head": 130,
       "pose": "dribble",
       "captain": false,
-      "reference": 2002
+      "reference": 2002,
+      "printedNumber": null
     },
-    "asset": "card_000100_club_san_jose_earthquakes.png"
+    "asset": "card_000100_club_san_jose_earthquakes.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_club_la_galaxy",
@@ -22244,7 +22582,8 @@
       "captain": false,
       "reference": 2011
     },
-    "asset": "card_000100_club_la_galaxy.png"
+    "asset": "card_000100_club_la_galaxy.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_club_bayern_munich",
@@ -22274,7 +22613,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000100_club_bayern_munich.png"
+    "asset": "card_000100_club_bayern_munich.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_club_everton",
@@ -22312,7 +22652,8 @@
       "captain": false,
       "reference": 2010
     },
-    "asset": "card_000100_club_everton.png"
+    "asset": "card_000100_club_everton.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_club_leon",
@@ -22332,7 +22673,7 @@
     "scope": "domestic_league",
     "appearances": 6,
     "goals": 0,
-    "number": null,
+    "number": 20,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -22340,9 +22681,11 @@
       "head": 130,
       "pose": "dribble",
       "captain": false,
-      "reference": 2018
+      "reference": 2018,
+      "printedNumber": null
     },
-    "asset": "card_000100_club_leon.png"
+    "asset": "card_000100_club_leon.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000100_national_united_states",
@@ -22390,7 +22733,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000100_national_united_states.png"
+    "asset": "card_000100_national_united_states.png",
+    "numberSource": "https://www.transfermarkt.co.uk/landon-donovan/rueckennummern/spieler/68"
   },
   {
     "id": "card_000101_club_new_england_revolution",
@@ -22648,7 +22992,7 @@
     "number": 1,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 132,
       "pose": "keeper",
@@ -22852,7 +23196,7 @@
     "number": 10,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 133,
       "pose": "sprint",
@@ -22927,7 +23271,7 @@
         ]
       }
     ],
-    "crest": null,
+    "crest": "national_united_states.png",
     "art": {
       "head": 133,
       "pose": "strike",
@@ -23024,7 +23368,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_canada.png",
     "art": {
       "head": 134,
       "pose": "strike",
@@ -23093,7 +23437,8 @@
       "captain": false,
       "reference": 2023
     },
-    "asset": "card_000105_club_lille.png"
+    "asset": "card_000105_club_lille.png",
+    "numberSource": "https://www.transfermarkt.co.uk/jonathan-david/rueckennummern/spieler/533738"
   },
   {
     "id": "card_000105_club_juventus",
@@ -23106,13 +23451,15 @@
         "end": null,
         "name": "Juventus",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 35,
+        "goals": 6,
+        "source": "https://www.statmuse.com/fc/ask?q=Jonathan+David+2025-26+stats",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 35,
+    "goals": 6,
     "number": 30,
     "competitions": [],
     "honours": [],
@@ -23150,7 +23497,7 @@
       "世界杯 2022"
     ],
     "honours": [],
-    "crest": null,
+    "crest": "national_canada.png",
     "art": {
       "head": 135,
       "pose": "sprint",
@@ -23256,7 +23603,8 @@
       "captain": false,
       "reference": 1981
     },
-    "asset": "card_000106_club_atletico_madrid.png"
+    "asset": "card_000106_club_atletico_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hugo-sanchez/rueckennummern/spieler/84528"
   },
   {
     "id": "card_000106_club_real_madrid",
@@ -23286,7 +23634,8 @@
       "captain": false,
       "reference": 1989
     },
-    "asset": "card_000106_club_real_madrid.png"
+    "asset": "card_000106_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hugo-sanchez/rueckennummern/spieler/84528"
   },
   {
     "id": "card_000106_club_america",
@@ -23456,7 +23805,7 @@
     "scope": "domestic_league",
     "appearances": 11,
     "goals": 2,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -23464,9 +23813,11 @@
       "head": 136,
       "pose": "control",
       "captain": false,
-      "reference": 1997
+      "reference": 1997,
+      "printedNumber": null
     },
-    "asset": "card_000106_club_atletico_celaya.png"
+    "asset": "card_000106_club_atletico_celaya.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hugo-sanchez/rueckennummern/spieler/84528"
   },
   {
     "id": "card_000106_national_mexico",
@@ -23498,7 +23849,8 @@
       "captain": false,
       "reference": 1987
     },
-    "asset": "card_000106_national_mexico.png"
+    "asset": "card_000106_national_mexico.png",
+    "numberSource": "https://www.transfermarkt.co.uk/hugo-sanchez/rueckennummern/spieler/84528"
   },
   {
     "id": "card_000107_club_atlas",
@@ -23591,7 +23943,7 @@
     "number": 4,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_barcelona.png",
     "art": {
       "head": 137,
       "pose": "dribble",
@@ -24008,13 +24360,15 @@
         "end": null,
         "name": "AEL Limassol",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 22,
+        "goals": 0,
+        "source": "https://es.besoccer.com/jugador/g-ochoa-183235",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 22,
+    "goals": 0,
     "number": 13,
     "competitions": [],
     "honours": [],
@@ -24116,7 +24470,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000109_club_guadalajara.png"
+    "asset": "card_000109_club_guadalajara.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_manchester_united",
@@ -24139,14 +24494,15 @@
     "number": 14,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 139,
       "pose": "strike",
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000109_club_manchester_united.png"
+    "asset": "card_000109_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_real_madrid",
@@ -24169,14 +24525,15 @@
     "number": 14,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 139,
       "pose": "control",
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000109_club_real_madrid.png"
+    "asset": "card_000109_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_bayer_leverkusen",
@@ -24206,7 +24563,8 @@
       "captain": false,
       "reference": 2016
     },
-    "asset": "card_000109_club_bayer_leverkusen.png"
+    "asset": "card_000109_club_bayer_leverkusen.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_west_ham_united",
@@ -24236,7 +24594,8 @@
       "captain": false,
       "reference": 2018
     },
-    "asset": "card_000109_club_west_ham_united.png"
+    "asset": "card_000109_club_west_ham_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_sevilla",
@@ -24266,7 +24625,8 @@
       "captain": false,
       "reference": 2019
     },
-    "asset": "card_000109_club_sevilla.png"
+    "asset": "card_000109_club_sevilla.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_club_la_galaxy",
@@ -24296,7 +24656,8 @@
       "captain": false,
       "reference": 2021
     },
-    "asset": "card_000109_club_la_galaxy.png"
+    "asset": "card_000109_club_la_galaxy.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000109_national_mexico",
@@ -24335,7 +24696,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000109_national_mexico.png"
+    "asset": "card_000109_national_mexico.png",
+    "numberSource": "https://www.transfermarkt.co.uk/javier-hernandez/rueckennummern/spieler/50935"
   },
   {
     "id": "card_000110_club_saprissa",
@@ -24459,7 +24821,7 @@
     "number": 1,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_real_madrid.png",
     "art": {
       "head": 140,
       "pose": "keeper",
@@ -24573,13 +24935,15 @@
         "end": null,
         "name": "Pumas UNAM",
         "loan": false,
-        "appearances": null,
-        "goals": null
+        "appearances": 38,
+        "goals": 0,
+        "source": "https://statz.ai/player/keylor-navas/186029",
+        "cutoff": "2025–26"
       }
     ],
     "scope": "domestic_league",
-    "appearances": null,
-    "goals": null,
+    "appearances": 38,
+    "goals": 0,
     "number": 1,
     "competitions": [],
     "honours": [],
@@ -24645,7 +25009,7 @@
     "scope": "domestic_league",
     "appearances": 231,
     "goals": 73,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24653,9 +25017,11 @@
       "head": 141,
       "pose": "control",
       "captain": false,
-      "reference": 1994
+      "reference": 1994,
+      "printedNumber": null
     },
-    "asset": "card_000111_club_aston_villa.png"
+    "asset": "card_000111_club_aston_villa.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_club_manchester_united",
@@ -24678,14 +25044,15 @@
     "number": 19,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_manchester_united.png",
     "art": {
       "head": 141,
       "pose": "sprint",
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000111_club_manchester_united.png"
+    "asset": "card_000111_club_manchester_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_club_blackburn_rovers",
@@ -24705,7 +25072,7 @@
     "scope": "domestic_league",
     "appearances": 60,
     "goals": 12,
-    "number": null,
+    "number": 19,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24713,9 +25080,11 @@
       "head": 141,
       "pose": "dribble",
       "captain": false,
-      "reference": 2003
+      "reference": 2003,
+      "printedNumber": null
     },
-    "asset": "card_000111_club_blackburn_rovers.png"
+    "asset": "card_000111_club_blackburn_rovers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_club_birmingham_city",
@@ -24735,7 +25104,7 @@
     "scope": "domestic_league",
     "appearances": 13,
     "goals": 2,
-    "number": null,
+    "number": 33,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24743,9 +25112,11 @@
       "head": 141,
       "pose": "strike",
       "captain": false,
-      "reference": 2004
+      "reference": 2004,
+      "printedNumber": null
     },
-    "asset": "card_000111_club_birmingham_city.png"
+    "asset": "card_000111_club_birmingham_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_club_sydney_fc",
@@ -24765,7 +25136,7 @@
     "scope": "domestic_league",
     "appearances": 22,
     "goals": 7,
-    "number": null,
+    "number": 19,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24773,9 +25144,11 @@
       "head": 141,
       "pose": "control",
       "captain": false,
-      "reference": 2005
+      "reference": 2005,
+      "printedNumber": null
     },
-    "asset": "card_000111_club_sydney_fc.png"
+    "asset": "card_000111_club_sydney_fc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_club_sunderland",
@@ -24795,7 +25168,7 @@
     "scope": "domestic_league",
     "appearances": 59,
     "goals": 6,
-    "number": null,
+    "number": 19,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24803,9 +25176,11 @@
       "head": 141,
       "pose": "sprint",
       "captain": false,
-      "reference": 2007
+      "reference": 2007,
+      "printedNumber": null
     },
-    "asset": "card_000111_club_sunderland.png"
+    "asset": "card_000111_club_sunderland.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000111_national_trinidad_and_tobago",
@@ -24837,7 +25212,8 @@
       "captain": false,
       "reference": 2001
     },
-    "asset": "card_000111_national_trinidad_and_tobago.png"
+    "asset": "card_000111_national_trinidad_and_tobago.png",
+    "numberSource": "https://www.transfermarkt.co.uk/dwight-yorke/rueckennummern/spieler/3223"
   },
   {
     "id": "card_000112_club_sydney_united",
@@ -24895,7 +25271,7 @@
     "scope": "domestic_league",
     "appearances": 227,
     "goals": 52,
-    "number": null,
+    "number": 4,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -24903,9 +25279,11 @@
       "head": 142,
       "pose": "dribble",
       "captain": false,
-      "reference": 2001
+      "reference": 2001,
+      "printedNumber": null
     },
-    "asset": "card_000112_club_millwall.png"
+    "asset": "card_000112_club_millwall.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_everton",
@@ -24935,7 +25313,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000112_club_everton.png"
+    "asset": "card_000112_club_everton.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_new_york_red_bulls",
@@ -24965,7 +25344,8 @@
       "captain": false,
       "reference": 2013
     },
-    "asset": "card_000112_club_new_york_red_bulls.png"
+    "asset": "card_000112_club_new_york_red_bulls.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_shanghai_shenhua",
@@ -24995,7 +25375,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000112_club_shanghai_shenhua.png"
+    "asset": "card_000112_club_shanghai_shenhua.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_hangzhou_greentown",
@@ -25015,7 +25396,7 @@
     "scope": "domestic_league",
     "appearances": 17,
     "goals": 4,
-    "number": null,
+    "number": 17,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25023,9 +25404,11 @@
       "head": 142,
       "pose": "dribble",
       "captain": false,
-      "reference": 2016
+      "reference": 2016,
+      "printedNumber": null
     },
-    "asset": "card_000112_club_hangzhou_greentown.png"
+    "asset": "card_000112_club_hangzhou_greentown.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_melbourne_city",
@@ -25055,7 +25438,8 @@
       "captain": false,
       "reference": 2016
     },
-    "asset": "card_000112_club_melbourne_city.png"
+    "asset": "card_000112_club_melbourne_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_club_jamshedpur",
@@ -25075,7 +25459,7 @@
     "scope": "domestic_league",
     "appearances": 12,
     "goals": 2,
-    "number": null,
+    "number": 17,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25083,9 +25467,11 @@
       "head": 142,
       "pose": "control",
       "captain": false,
-      "reference": 2018
+      "reference": 2018,
+      "printedNumber": null
     },
-    "asset": "card_000112_club_jamshedpur.png"
+    "asset": "card_000112_club_jamshedpur.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000112_national_australia",
@@ -25130,7 +25516,8 @@
       "captain": false,
       "reference": 2012
     },
-    "asset": "card_000112_national_australia.png"
+    "asset": "card_000112_national_australia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/tim-cahill/rueckennummern/spieler/13556"
   },
   {
     "id": "card_000113_club_marconi_stallions",
@@ -25210,7 +25597,7 @@
     "scope": "domestic_league",
     "appearances": 4,
     "goals": 0,
-    "number": null,
+    "number": 16,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25218,9 +25605,11 @@
       "head": 143,
       "pose": "keeper",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000113_club_1_fc_kaiserslautern.png"
+    "asset": "card_000113_club_1_fc_kaiserslautern.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000113_club_bradford_city",
@@ -25280,7 +25669,8 @@
       "captain": false,
       "reference": 2003
     },
-    "asset": "card_000113_club_middlesbrough.png"
+    "asset": "card_000113_club_middlesbrough.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000113_club_fulham",
@@ -25310,7 +25700,8 @@
       "captain": false,
       "reference": 2011
     },
-    "asset": "card_000113_club_fulham.png"
+    "asset": "card_000113_club_fulham.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000113_club_chelsea",
@@ -25333,14 +25724,15 @@
     "number": 23,
     "competitions": [],
     "honours": [],
-    "crest": null,
+    "crest": "club_chelsea.png",
     "art": {
       "head": 143,
       "pose": "keeper",
       "captain": false,
       "reference": 2014
     },
-    "asset": "card_000113_club_chelsea.png"
+    "asset": "card_000113_club_chelsea.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000113_club_leicester_city",
@@ -25370,7 +25762,8 @@
       "captain": false,
       "reference": 2015
     },
-    "asset": "card_000113_club_leicester_city.png"
+    "asset": "card_000113_club_leicester_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000113_national_australia",
@@ -25409,7 +25802,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000113_national_australia.png"
+    "asset": "card_000113_national_australia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-schwarzer/rueckennummern/spieler/3357"
   },
   {
     "id": "card_000114_club_leeds_united",
@@ -25439,7 +25833,8 @@
       "captain": false,
       "reference": 2000
     },
-    "asset": "card_000114_club_leeds_united.png"
+    "asset": "card_000114_club_leeds_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000114_club_liverpool",
@@ -25469,7 +25864,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000114_club_liverpool.png"
+    "asset": "card_000114_club_liverpool.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000114_club_galatasaray",
@@ -25499,7 +25895,8 @@
       "captain": false,
       "reference": 2009
     },
-    "asset": "card_000114_club_galatasaray.png"
+    "asset": "card_000114_club_galatasaray.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000114_club_melbourne_victory",
@@ -25519,7 +25916,7 @@
     "scope": "domestic_league",
     "appearances": 25,
     "goals": 8,
-    "number": null,
+    "number": 22,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25527,9 +25924,11 @@
       "head": 144,
       "pose": "dribble",
       "captain": false,
-      "reference": 2011
+      "reference": 2011,
+      "printedNumber": null
     },
-    "asset": "card_000114_club_melbourne_victory.png"
+    "asset": "card_000114_club_melbourne_victory.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000114_club_al_gharafa",
@@ -25579,7 +25978,7 @@
     "scope": "domestic_league",
     "appearances": 16,
     "goals": 2,
-    "number": null,
+    "number": 10,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25587,9 +25986,11 @@
       "head": 144,
       "pose": "control",
       "captain": false,
-      "reference": 2013
+      "reference": 2013,
+      "printedNumber": null
     },
-    "asset": "card_000114_club_melbourne_city.png"
+    "asset": "card_000114_club_melbourne_city.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000114_national_australia",
@@ -25628,7 +26029,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000114_national_australia.png"
+    "asset": "card_000114_national_australia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/harry-kewell/rueckennummern/spieler/3241"
   },
   {
     "id": "card_000115_club_melbourne_knights",
@@ -25678,7 +26080,7 @@
     "scope": "domestic_league",
     "appearances": 84,
     "goals": 40,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25686,9 +26088,11 @@
       "head": 145,
       "pose": "sprint",
       "captain": false,
-      "reference": 1996
+      "reference": 1996,
+      "printedNumber": null
     },
-    "asset": "card_000115_club_dinamo_zagreb.png"
+    "asset": "card_000115_club_dinamo_zagreb.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000115_club_celtic",
@@ -25708,7 +26112,7 @@
     "scope": "domestic_league",
     "appearances": 37,
     "goals": 30,
-    "number": null,
+    "number": 36,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25716,9 +26120,11 @@
       "head": 145,
       "pose": "dribble",
       "captain": false,
-      "reference": 1999
+      "reference": 1999,
+      "printedNumber": null
     },
-    "asset": "card_000115_club_celtic.png"
+    "asset": "card_000115_club_celtic.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000115_club_leeds_united",
@@ -25748,7 +26154,8 @@
       "captain": false,
       "reference": 2002
     },
-    "asset": "card_000115_club_leeds_united.png"
+    "asset": "card_000115_club_leeds_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000115_club_middlesbrough",
@@ -25778,7 +26185,8 @@
       "captain": false,
       "reference": 2005
     },
-    "asset": "card_000115_club_middlesbrough.png"
+    "asset": "card_000115_club_middlesbrough.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000115_club_newcastle_united",
@@ -25808,7 +26216,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000115_club_newcastle_united.png"
+    "asset": "card_000115_club_newcastle_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000115_national_australia",
@@ -25840,7 +26249,8 @@
       "captain": false,
       "reference": 2001
     },
-    "asset": "card_000115_national_australia.png"
+    "asset": "card_000115_national_australia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/mark-viduka/rueckennummern/spieler/3242"
   },
   {
     "id": "card_000116_club_millwall",
@@ -25860,7 +26270,7 @@
     "scope": "domestic_league",
     "appearances": 152,
     "goals": 13,
-    "number": null,
+    "number": 14,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25868,9 +26278,11 @@
       "head": 146,
       "pose": "sprint",
       "captain": false,
-      "reference": 1998
+      "reference": 1998,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_millwall.png"
+    "asset": "card_000116_club_millwall.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_blackburn_rovers",
@@ -25900,7 +26312,8 @@
       "captain": false,
       "reference": 2004
     },
-    "asset": "card_000116_club_blackburn_rovers.png"
+    "asset": "card_000116_club_blackburn_rovers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_west_ham_united",
@@ -25930,7 +26343,8 @@
       "captain": false,
       "reference": 2008
     },
-    "asset": "card_000116_club_west_ham_united.png"
+    "asset": "card_000116_club_west_ham_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_everton",
@@ -25950,7 +26364,7 @@
     "scope": "domestic_league",
     "appearances": 12,
     "goals": 0,
-    "number": null,
+    "number": 23,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25958,9 +26372,11 @@
       "head": 146,
       "pose": "control",
       "captain": false,
-      "reference": 2009
+      "reference": 2009,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_everton.png"
+    "asset": "card_000116_club_everton.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_galatasaray",
@@ -25980,7 +26396,7 @@
     "scope": "domestic_league",
     "appearances": 39,
     "goals": 1,
-    "number": null,
+    "number": 2,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -25988,9 +26404,11 @@
       "head": 146,
       "pose": "sprint",
       "captain": false,
-      "reference": 2010
+      "reference": 2010,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_galatasaray.png"
+    "asset": "card_000116_club_galatasaray.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_al_jazira",
@@ -26010,7 +26428,7 @@
     "scope": "domestic_league",
     "appearances": 19,
     "goals": 3,
-    "number": null,
+    "number": 2,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26018,9 +26436,11 @@
       "head": 146,
       "pose": "dribble",
       "captain": false,
-      "reference": 2011
+      "reference": 2011,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_al_jazira.png"
+    "asset": "card_000116_club_al_jazira.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_al_wasl",
@@ -26040,7 +26460,7 @@
     "scope": "domestic_league",
     "appearances": 4,
     "goals": 0,
-    "number": null,
+    "number": 2,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26048,9 +26468,11 @@
       "head": 146,
       "pose": "strike",
       "captain": false,
-      "reference": 2012
+      "reference": 2012,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_al_wasl.png"
+    "asset": "card_000116_club_al_wasl.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_sydney_fc",
@@ -26070,7 +26492,7 @@
     "scope": "domestic_league",
     "appearances": 3,
     "goals": 0,
-    "number": null,
+    "number": 32,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26078,9 +26500,11 @@
       "head": 146,
       "pose": "control",
       "captain": false,
-      "reference": 2013
+      "reference": 2013,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_sydney_fc.png"
+    "asset": "card_000116_club_sydney_fc.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_omiya_ardija",
@@ -26100,7 +26524,7 @@
     "scope": "domestic_league",
     "appearances": 9,
     "goals": 0,
-    "number": null,
+    "number": 22,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26108,9 +26532,11 @@
       "head": 146,
       "pose": "sprint",
       "captain": false,
-      "reference": 2013
+      "reference": 2013,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_omiya_ardija.png"
+    "asset": "card_000116_club_omiya_ardija.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_watford",
@@ -26130,7 +26556,7 @@
     "scope": "domestic_league",
     "appearances": 1,
     "goals": 0,
-    "number": null,
+    "number": 29,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26138,9 +26564,11 @@
       "head": 146,
       "pose": "dribble",
       "captain": false,
-      "reference": 2014
+      "reference": 2014,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_watford.png"
+    "asset": "card_000116_club_watford.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_club_doncaster_rovers",
@@ -26160,7 +26588,7 @@
     "scope": "domestic_league",
     "appearances": 4,
     "goals": 0,
-    "number": null,
+    "number": 27,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -26168,9 +26596,11 @@
       "head": 146,
       "pose": "strike",
       "captain": false,
-      "reference": 2014
+      "reference": 2014,
+      "printedNumber": null
     },
-    "asset": "card_000116_club_doncaster_rovers.png"
+    "asset": "card_000116_club_doncaster_rovers.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000116_national_australia",
@@ -26209,7 +26639,8 @@
       "captain": false,
       "reference": 2006
     },
-    "asset": "card_000116_national_australia.png"
+    "asset": "card_000116_national_australia.png",
+    "numberSource": "https://www.transfermarkt.co.uk/lucas-neill/rueckennummern/spieler/3826"
   },
   {
     "id": "card_000117_club_cambridge",
@@ -27065,7 +27496,7 @@
     "scope": "domestic_league",
     "appearances": 100,
     "goals": 43,
-    "number": null,
+    "number": 14,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -27073,9 +27504,11 @@
       "head": 149,
       "pose": "control",
       "captain": false,
-      "reference": 1984
+      "reference": 1984,
+      "printedNumber": null
     },
-    "asset": "card_000119_club_fc_zurich.png"
+    "asset": "card_000119_club_fc_zurich.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wynton-rufer/rueckennummern/spieler/9538"
   },
   {
     "id": "card_000119_club_fc_aarau",
@@ -27155,7 +27588,7 @@
     "scope": "domestic_league",
     "appearances": 174,
     "goals": 59,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": "bremen.png",
@@ -27163,9 +27596,11 @@
       "head": 149,
       "pose": "strike",
       "captain": false,
-      "reference": 1992
+      "reference": 1992,
+      "printedNumber": null
     },
-    "asset": "card_000119_club_werder_bremen.png"
+    "asset": "card_000119_club_werder_bremen.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wynton-rufer/rueckennummern/spieler/9538"
   },
   {
     "id": "card_000119_club_jef_united",
@@ -27185,7 +27620,7 @@
     "scope": "domestic_league",
     "appearances": 54,
     "goals": 38,
-    "number": null,
+    "number": 9,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -27193,9 +27628,11 @@
       "head": 149,
       "pose": "control",
       "captain": false,
-      "reference": 1995
+      "reference": 1995,
+      "printedNumber": null
     },
-    "asset": "card_000119_club_jef_united.png"
+    "asset": "card_000119_club_jef_united.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wynton-rufer/rueckennummern/spieler/9538"
   },
   {
     "id": "card_000119_club_1_fc_kaiserslautern",
@@ -27215,7 +27652,7 @@
     "scope": "domestic_league",
     "appearances": 14,
     "goals": 4,
-    "number": null,
+    "number": 12,
     "competitions": [],
     "honours": [],
     "crest": null,
@@ -27223,9 +27660,11 @@
       "head": 149,
       "pose": "sprint",
       "captain": false,
-      "reference": 1997
+      "reference": 1997,
+      "printedNumber": null
     },
-    "asset": "card_000119_club_1_fc_kaiserslautern.png"
+    "asset": "card_000119_club_1_fc_kaiserslautern.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wynton-rufer/rueckennummern/spieler/9538"
   },
   {
     "id": "card_000119_club_central_united",
@@ -27335,7 +27774,7 @@
     "scope": "senior_international",
     "appearances": 23,
     "goals": 12,
-    "number": 9,
+    "number": 7,
     "competitions": [
       "世界杯 1982"
     ],
@@ -27345,9 +27784,11 @@
       "head": 149,
       "pose": "sprint",
       "captain": false,
-      "reference": 1990
+      "reference": 1990,
+      "printedNumber": 9
     },
-    "asset": "card_000119_national_new_zealand.png"
+    "asset": "card_000119_national_new_zealand.png",
+    "numberSource": "https://www.transfermarkt.co.uk/wynton-rufer/rueckennummern/spieler/9538"
   },
   {
     "id": "card_000120_club_budapest_honved",
@@ -27377,7 +27818,8 @@
       "captain": false,
       "reference": 1950
     },
-    "asset": "card_000120_club_budapest_honved.png"
+    "asset": "card_000120_club_budapest_honved.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ferenc-puskas/rueckennummern/spieler/103092"
   },
   {
     "id": "card_000120_club_real_madrid",
@@ -27407,7 +27849,8 @@
       "captain": false,
       "reference": 1962
     },
-    "asset": "card_000120_club_real_madrid.png"
+    "asset": "card_000120_club_real_madrid.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ferenc-puskas/rueckennummern/spieler/103092"
   },
   {
     "id": "card_000120_national_hungary",
@@ -27439,7 +27882,8 @@
       "captain": true,
       "reference": 1951
     },
-    "asset": "card_000120_national_hungary.png"
+    "asset": "card_000120_national_hungary.png",
+    "numberSource": "https://www.transfermarkt.co.uk/ferenc-puskas/rueckennummern/spieler/103092"
   },
   {
     "id": "card_000120_national_spain",

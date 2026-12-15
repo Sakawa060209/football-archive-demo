@@ -37,15 +37,15 @@
   display: grid;
   align-items: center;
   justify-items: center;
-  width: 69%;
-  height: 55%;
-  left: 17%;
-  top: 15%;
+  width: 60%;
+  height: 60%;
+  left: 20%;
+  top: 12%;
 }
-.card .figure img {
+.card .figure .sprite {
   width: 100%;
   height: 100%;
-  max-height: 72cqw;
+  max-height: 80cqw;
   object-fit: contain;
   filter: drop-shadow(2px 2px 0 #0b0c1e99) drop-shadow(0 0 2px #f6dd9a55);
 }
@@ -57,22 +57,22 @@
   left: 11%;
 }
 .card .grade {
-  top: 17%;
+  top: 16%;
   color: var(--rim);
-  font: 14cqw/0.9 var(--pixel);
+  font: 10cqw/0.9 var(--pixel);
   text-shadow:
     0.85cqw 0.85cqw #231b33,
     0 0 2px #20162b;
 }
 .card .position {
-  top: 28%;
+  top: 24%;
   color: #fffaeb;
-  font: 7.6cqw/1 var(--pixel);
+  font: 7cqw/1 var(--pixel);
   text-shadow: 0.6cqw 0.6cqw #15112b;
 }
 .card .nation {
-  top: 38%;
-  width: 15%;
+  top: 31%;
+  width: 13%;
   box-shadow: 0 1px 3px #030716;
 }
 .card .nation .flag {
@@ -82,7 +82,7 @@
 }
 .cardName {
   position: absolute;
-  inset: 71% 15% auto;
+  inset: 72.4% 15% auto;
   font-family: var(--pixel);
   line-height: 1.06;
   white-space: nowrap;
@@ -92,7 +92,7 @@
 }
 .cardNo {
   position: absolute;
-  inset: 80% 18% auto;
+  inset: 80.5% 18% auto;
   font: 4.8cqw/1 var(--pixel);
   color: #fff4d9;
   text-align: center;
@@ -107,7 +107,7 @@
 .card.locked .frame {
   filter: saturate(0.5) brightness(0.47);
 }
-.card.locked .figure img {
+.card.locked .figure .sprite {
   filter: brightness(0) drop-shadow(0 0 1px #8a9cbf);
 }
 .card.locked .grade {

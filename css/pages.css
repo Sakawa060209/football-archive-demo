@@ -156,7 +156,7 @@ select {
   align-items: center;
   margin-bottom: 13px;
 }
-.identity img {
+.identity .sprite {
   width: 76px;
   height: 76px;
 }

@@ -103,7 +103,7 @@ function loadProfile(p) {
   if (!profileLoads.has(p.chunk)) {
     const onLoad = new Promise((resolve, reject) => {
       const script = document.createElement('script')
-      script.src = 'data/profiles/' + p.chunk + '.js?v=020'
+      script.src = 'data/profiles/' + p.chunk + '.js?v=021'
       script.onload = resolve
       script.onerror = () => {
         script.remove()
@@ -120,11 +120,12 @@ function loadProfile(p) {
 }
 
 const footer =
-  '<footer class="wrap foot"><span>世界足球像素图鉴</span><a href="' +
+  '<footer class="wrap foot"><span>足球图鉴 V0.2.1</span><a href="https://football-logos.cc/" target="_blank" rel="noopener">队徽 · football-logos.cc</a><a href="' +
   repo +
   '" target="_blank" rel="noopener">GitHub ↗</a></footer>'
 const views = {
   home,
+  studio,
   draw: () => home(true),
   archive,
   clubs: archive,
@@ -393,6 +394,50 @@ document.addEventListener('change', (e) => {
     e.target.value = ''
   } else if (e.target.id !== 'search') filter(e)
 })
+// Some V0.2 PNGs predate the shirt research. Patch just their number area
+// in memory at native resolution, leaving all original PNGs untouched.
+function updatePrintedNumber(img, c) {
+  const canvas = document.createElement('canvas')
+  canvas.width = 96
+  canvas.height = 128
+  canvas.className = 'sprite'
+  canvas.setAttribute('aria-hidden', 'true')
+  canvas.dataset.shirt = String(c.shirt)
+  const ctx = canvas.getContext('2d')
+  ctx.drawImage(img, 0, 0)
+  if (c.printedNumber != null) {
+    ctx.fillStyle = c.team.kit.colors[0]
+    ctx.fillRect(37, 64, 16, 12)
+  }
+  const digits = ['75557', '26227', '71747', '71717', '55711', '74717', '74757', '71111', '75757', '75717']
+  const label = String(c.shirt)
+  const light = c.team.kit.colors[0].toLowerCase() === '#ffffff'
+  for (const padding of [1, 0]) {
+    ctx.fillStyle = Boolean(padding) !== light ? '#151124' : '#fffdea'
+    for (let i = 0; i < label.length; i++) {
+      const glyph = digits[label[i]]
+      for (let r = 0; r < 5; r++)
+        for (let x = 0; x < 3; x++)
+          if (glyph[r] & (4 >> x)) {
+            ctx.fillRect(
+              46 - 4 * label.length + 8 * i + x * 2 - padding,
+              65 + r * 2 - padding,
+              2 + 2 * padding,
+              2 + 2 * padding,
+            )
+          }
+    }
+  }
+  img.replaceWith(canvas)
+}
+document.addEventListener(
+  'load',
+  ({ target }) => {
+    const id = target.dataset?.shirtCard
+    if (id && target.isConnected) updatePrintedNumber(target, game.cardById.get(id))
+  },
+  true,
+)
 document.addEventListener(
   'error',
   (e) => {

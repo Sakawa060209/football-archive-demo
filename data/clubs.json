@@ -20,9 +20,28 @@
       "pattern": "stripes",
       "kind": "representative"
     },
-    "crests": [],
+    "crests": [
+      {
+        "asset": "club_barcelona.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 9,
+        "from": 2002,
+        "to": null
+      }
+    ],
     "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
-    "official": "https://www.fcbarcelona.com/en/club/identity/the-crest"
+    "official": "https://www.fcbarcelona.com/en/club/identity/the-crest",
+    "identifier": {
+      "asset": "club_barcelona.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "club_paris_saint_germain",
@@ -45,9 +64,28 @@
       "pattern": "centre",
       "kind": "representative"
     },
-    "crests": [],
+    "crests": [
+      {
+        "asset": "club_paris_saint_germain.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 9,
+        "from": 2024,
+        "to": null
+      }
+    ],
     "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
-    "official": "https://www.psg.fr/en/the-club/about/identity"
+    "official": "https://www.psg.fr/en/the-club/about/identity",
+    "identifier": {
+      "asset": "club_paris_saint_germain.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "club_inter_miami",
@@ -70,7 +108,15 @@
     },
     "crests": [],
     "source": "https://en.wikipedia.org/wiki/Inter_Miami_CF",
-    "official": "https://www.intermiamicf.com/"
+    "official": "https://www.intermiamicf.com/",
+    "identifier": {
+      "asset": "club_inter_miami.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 7
+    }
   },
   {
     "id": "national_argentina",
@@ -102,7 +148,15 @@
       }
     ],
     "source": "https://en.wikipedia.org/wiki/Argentina_national_football_team",
-    "official": "https://www.afa.com.ar/"
+    "official": "https://www.afa.com.ar/",
+    "identifier": {
+      "asset": "national_argentina.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_sporting_cp",
@@ -127,7 +181,15 @@
     },
     "crests": [],
     "source": "https://en.wikipedia.org/wiki/Sporting_CP",
-    "official": "https://www.sporting.pt/en"
+    "official": "https://www.sporting.pt/en",
+    "identifier": {
+      "asset": "club_sporting_cp.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/portugal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_manchester_united",
@@ -150,9 +212,28 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
+    "crests": [
+      {
+        "asset": "club_manchester_united.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 23,
+        "from": 1998,
+        "to": null
+      }
+    ],
     "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-    "official": "https://www.manutd.com/"
+    "official": "https://www.manutd.com/",
+    "identifier": {
+      "asset": "club_manchester_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 23
+    }
   },
   {
     "id": "club_real_madrid",
@@ -175,9 +256,28 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
+    "crests": [
+      {
+        "asset": "club_real_madrid.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 10,
+        "from": 2001,
+        "to": null
+      }
+    ],
     "source": "https://en.wikipedia.org/wiki/Real_Madrid",
-    "official": "https://www.realmadrid.com/en-US"
+    "official": "https://www.realmadrid.com/en-US",
+    "identifier": {
+      "asset": "club_real_madrid.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_juventus",
@@ -218,7 +318,15 @@
         "author": "Interbrand – Global Brand Consultancy / Juventus Football Club SpA"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Juventus_FC"
+    "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+    "identifier": {
+      "asset": "club_juventus.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_al_nassr",
@@ -240,7 +348,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+    "source": "https://en.wikipedia.org/wiki/Al-Nassr_FC",
+    "identifier": {
+      "asset": "club_al_nassr.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/saudi-arabia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "national_portugal",
@@ -263,7 +379,15 @@
     },
     "crests": [],
     "source": "https://en.wikipedia.org/wiki/Portugal_national_football_team",
-    "official": "https://www.fpf.pt/"
+    "official": "https://www.fpf.pt/",
+    "identifier": {
+      "asset": "national_portugal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/portugal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_santos",
@@ -294,7 +418,15 @@
         "author": "Santos Futebol Clube"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Santos_FC"
+    "source": "https://en.wikipedia.org/wiki/Santos_FC",
+    "identifier": {
+      "asset": "club_santos.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 4
+    }
   },
   {
     "id": "club_new_york_cosmos",
@@ -345,9 +477,27 @@
         "source": "https://commons.wikimedia.org/wiki/File:Brazilian_Football_Confederation_logo.svg",
         "license": "Public domain",
         "author": "Confederação Brasileira de Futebol"
+      },
+      {
+        "asset": "national_brazil.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2020,
+        "to": null
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+    "identifier": {
+      "asset": "national_brazil.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_argentinos_juniors",
@@ -369,7 +519,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    "source": "https://en.wikipedia.org/wiki/Argentinos_Juniors",
+    "identifier": {
+      "asset": "club_argentinos_juniors.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_boca_juniors",
@@ -402,7 +560,15 @@
         "author": "Lorenzo Shakespear Estudio [1]  (Vector graphics by Trandos)"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Boca_Juniors"
+    "source": "https://en.wikipedia.org/wiki/Boca_Juniors",
+    "identifier": {
+      "asset": "club_boca_juniors.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 16
+    }
   },
   {
     "id": "club_napoli",
@@ -424,7 +590,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/SSC_Napoli"
+    "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
+    "identifier": {
+      "asset": "club_napoli.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 12
+    }
   },
   {
     "id": "club_sevilla",
@@ -446,7 +620,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sevilla_FC"
+    "source": "https://en.wikipedia.org/wiki/Sevilla_FC",
+    "identifier": {
+      "asset": "club_sevilla.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 12
+    }
   },
   {
     "id": "club_newell_s_old_boys",
@@ -468,7 +650,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Newell's_Old_Boys"
+    "source": "https://en.wikipedia.org/wiki/Newell's_Old_Boys",
+    "identifier": {
+      "asset": "club_newell_s_old_boys.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 4
+    }
   },
   {
     "id": "club_cannes",
@@ -512,7 +702,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Girondins_de_Bordeaux"
+    "source": "https://en.wikipedia.org/wiki/FC_Girondins_de_Bordeaux",
+    "identifier": {
+      "asset": "club_bordeaux.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 16
+    }
   },
   {
     "id": "national_france",
@@ -533,8 +731,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/France_national_football_team"
+    "crests": [
+      {
+        "asset": "national_france.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 2,
+        "from": 2018,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/France_national_football_team",
+    "identifier": {
+      "asset": "national_france.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 2
+    }
   },
   {
     "id": "club_cruzeiro",
@@ -556,7 +773,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Cruzeiro_Esporte_Clube"
+    "source": "https://en.wikipedia.org/wiki/Cruzeiro_Esporte_Clube",
+    "identifier": {
+      "asset": "club_cruzeiro.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_psv",
@@ -580,7 +805,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven"
+    "source": "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+    "identifier": {
+      "asset": "club_psv.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_inter_milan",
@@ -611,9 +844,27 @@
         "source": "https://commons.wikimedia.org/wiki/File:Inter_old_logo_(1999-2007).png",
         "license": "Public domain",
         "author": "Football Club Internazionale Milano"
+      },
+      {
+        "asset": "club_inter_milan.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 11,
+        "from": 2021,
+        "to": null
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Inter_Milan"
+    "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+    "identifier": {
+      "asset": "club_inter_milan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 11
+    }
   },
   {
     "id": "club_ac_milan",
@@ -647,7 +898,15 @@
         "author": "A.C. Milan\n\nUploaded by Vargklo at en.wikipedia"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/AC_Milan"
+    "source": "https://en.wikipedia.org/wiki/AC_Milan",
+    "identifier": {
+      "asset": "club_ac_milan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_corinthians",
@@ -669,7 +928,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista"
+    "source": "https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista",
+    "identifier": {
+      "asset": "club_corinthians.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_ajax",
@@ -700,7 +967,15 @@
         "author": "AFC Ajax"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/AFC_Ajax"
+    "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "identifier": {
+      "asset": "club_ajax.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_los_angeles_aztecs",
@@ -766,7 +1041,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Levante_UD"
+    "source": "https://en.wikipedia.org/wiki/Levante_UD",
+    "identifier": {
+      "asset": "club_levante.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 14
+    }
   },
   {
     "id": "club_feyenoord",
@@ -788,7 +1071,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Feyenoord"
+    "source": "https://en.wikipedia.org/wiki/Feyenoord",
+    "identifier": {
+      "asset": "club_feyenoord.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "national_netherlands",
@@ -809,8 +1100,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    "crests": [
+      {
+        "asset": "national_netherlands.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2014,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+    "identifier": {
+      "asset": "national_netherlands.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_gremio",
@@ -832,7 +1142,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Grêmio_FBPA"
+    "source": "https://en.wikipedia.org/wiki/Grêmio_FBPA",
+    "identifier": {
+      "asset": "club_gremio.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 12
+    }
   },
   {
     "id": "club_flamengo",
@@ -854,7 +1172,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/CR_Flamengo"
+    "source": "https://en.wikipedia.org/wiki/CR_Flamengo",
+    "identifier": {
+      "asset": "club_flamengo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 8
+    }
   },
   {
     "id": "club_atletico_mineiro",
@@ -876,7 +1202,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Clube_Atlético_Mineiro"
+    "source": "https://en.wikipedia.org/wiki/Clube_Atlético_Mineiro",
+    "identifier": {
+      "asset": "club_atletico_mineiro.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 14
+    }
   },
   {
     "id": "club_queretaro",
@@ -898,7 +1232,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Querétaro_F.C."
+    "source": "https://en.wikipedia.org/wiki/Querétaro_F.C.",
+    "identifier": {
+      "asset": "club_queretaro.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 11
+    }
   },
   {
     "id": "club_fluminense",
@@ -920,7 +1262,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Fluminense_FC"
+    "source": "https://en.wikipedia.org/wiki/Fluminense_FC",
+    "identifier": {
+      "asset": "club_fluminense.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 9
+    }
   },
   {
     "id": "club_preston_north_end",
@@ -942,7 +1292,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    "source": "https://en.wikipedia.org/wiki/Preston_North_End_F.C.",
+    "identifier": {
+      "asset": "club_preston_north_end.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 14
+    }
   },
   {
     "id": "club_la_galaxy",
@@ -964,7 +1322,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/LA_Galaxy"
+    "source": "https://en.wikipedia.org/wiki/LA_Galaxy",
+    "identifier": {
+      "asset": "club_la_galaxy.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 14
+    }
   },
   {
     "id": "national_england",
@@ -985,8 +1351,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/England_national_football_team"
+    "crests": [
+      {
+        "asset": "national_england.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2016,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team",
+    "identifier": {
+      "asset": "national_england.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_monaco",
@@ -1008,7 +1393,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+    "source": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
+    "identifier": {
+      "asset": "club_monaco.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 10
+    }
   },
   {
     "id": "club_al_hilal",
@@ -1032,7 +1425,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC"
+    "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC",
+    "identifier": {
+      "asset": "club_al_hilal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/saudi-arabia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 6
+    }
   },
   {
     "id": "club_bryne",
@@ -1054,7 +1455,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bryne_FK"
+    "source": "https://en.wikipedia.org/wiki/Bryne_FK",
+    "identifier": {
+      "asset": "club_bryne.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/norway-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_molde",
@@ -1076,7 +1485,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Molde_FK"
+    "source": "https://en.wikipedia.org/wiki/Molde_FK",
+    "identifier": {
+      "asset": "club_molde.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/norway-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_red_bull_salzburg",
@@ -1098,7 +1515,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg"
+    "source": "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg",
+    "identifier": {
+      "asset": "club_red_bull_salzburg.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/austria-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_borussia_dortmund",
@@ -1131,7 +1556,15 @@
         "author": "Lispir (Lispir)"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+    "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+    "identifier": {
+      "asset": "club_borussia_dortmund.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 14
+    }
   },
   {
     "id": "club_manchester_city",
@@ -1154,8 +1587,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+    "crests": [
+      {
+        "asset": "club_manchester_city.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 22,
+        "from": 2016,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+    "identifier": {
+      "asset": "club_manchester_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 22
+    }
   },
   {
     "id": "national_norway",
@@ -1177,7 +1629,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Norway_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Norway_national_football_team",
+    "identifier": {
+      "asset": "national_norway.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/norway-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_hamburger_sv",
@@ -1208,7 +1668,15 @@
         "author": "Hamburger SV"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Hamburger_SV"
+    "source": "https://en.wikipedia.org/wiki/Hamburger_SV",
+    "identifier": {
+      "asset": "club_hamburger_sv.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 21
+    }
   },
   {
     "id": "club_bayer_leverkusen",
@@ -1230,7 +1698,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen"
+    "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+    "identifier": {
+      "asset": "club_bayer_leverkusen.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 16
+    }
   },
   {
     "id": "club_tottenham_hotspur",
@@ -1253,8 +1729,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    "crests": [
+      {
+        "asset": "club_tottenham_hotspur.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 25,
+        "from": 2013,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+    "identifier": {
+      "asset": "club_tottenham_hotspur.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 25
+    }
   },
   {
     "id": "club_los_angeles_fc",
@@ -1276,7 +1771,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Los_Angeles_FC"
+    "source": "https://en.wikipedia.org/wiki/Los_Angeles_FC",
+    "identifier": {
+      "asset": "club_los_angeles_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 3
+    }
   },
   {
     "id": "national_south_korea",
@@ -1297,8 +1800,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/South_Korea_national_football_team"
+    "crests": [
+      {
+        "asset": "national_south_korea.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/south-korea-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2020,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/South_Korea_national_football_team",
+    "identifier": {
+      "asset": "national_south_korea.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/south-korea-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_dinamo_zagreb",
@@ -1320,7 +1842,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb"
+    "source": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+    "identifier": {
+      "asset": "club_dinamo_zagreb.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/croatia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 3
+    }
   },
   {
     "id": "club_zrinjski_mostar",
@@ -1342,7 +1872,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar"
+    "source": "https://en.wikipedia.org/wiki/HŠK_Zrinjski_Mostar",
+    "identifier": {
+      "asset": "club_zrinjski_mostar.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/bosnia-and-herzegovina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_inter_zapresic",
@@ -1386,7 +1924,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Croatia_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Croatia_national_football_team",
+    "identifier": {
+      "asset": "national_croatia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/croatia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_al_mokawloon",
@@ -1408,7 +1954,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC"
+    "source": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC",
+    "identifier": {
+      "asset": "club_al_mokawloon.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/egypt-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_basel",
@@ -1460,8 +2014,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Chelsea_F.C."
+    "crests": [
+      {
+        "asset": "club_chelsea.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 19,
+        "from": 2005,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+    "identifier": {
+      "asset": "club_chelsea.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 19
+    }
   },
   {
     "id": "club_fiorentina",
@@ -1483,7 +2056,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina"
+    "source": "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+    "identifier": {
+      "asset": "club_fiorentina.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 15
+    }
   },
   {
     "id": "club_roma",
@@ -1505,7 +2086,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AS_Roma"
+    "source": "https://en.wikipedia.org/wiki/AS_Roma",
+    "identifier": {
+      "asset": "club_roma.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 13
+    }
   },
   {
     "id": "club_liverpool",
@@ -1526,8 +2115,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+    "crests": [
+      {
+        "asset": "club_liverpool.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 21,
+        "from": 2012,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+    "identifier": {
+      "asset": "club_liverpool.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 21
+    }
   },
   {
     "id": "national_egypt",
@@ -1549,7 +2157,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Egypt_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Egypt_national_football_team",
+    "identifier": {
+      "asset": "national_egypt.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/egypt-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_dynamo_moscow",
@@ -1571,7 +2187,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow"
+    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow",
+    "identifier": {
+      "asset": "club_dynamo_moscow.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/russia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "national_soviet_union",
@@ -1624,7 +2248,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+    "source": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
+    "identifier": {
+      "asset": "club_parma.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 11
+    }
   },
   {
     "id": "national_italy",
@@ -1655,7 +2287,15 @@
         "author": "Independent Ideas for Federazione Italiana Giuoco Calcio"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team",
+    "identifier": {
+      "asset": "national_italy.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_bayern_munich",
@@ -1704,7 +2344,15 @@
         "author": "FC Bayern Munich"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+    "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "identifier": {
+      "asset": "club_bayern_munich.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 13
+    }
   },
   {
     "id": "national_west_germany",
@@ -1726,7 +2374,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team",
+    "identifier": {
+      "asset": "national_west_germany.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 2
+    }
   },
   {
     "id": "club_uniao_sao_joao",
@@ -1779,7 +2435,15 @@
         "author": "Sociedade Esportiva Palmeiras"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras"
+    "source": "https://en.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
+    "identifier": {
+      "asset": "club_palmeiras.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 20
+    }
   },
   {
     "id": "club_fenerbahce",
@@ -1801,7 +2465,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Fenerbahçe_S.K._(football_team)"
+    "source": "https://en.wikipedia.org/wiki/Fenerbahçe_S.K._(football_team)",
+    "identifier": {
+      "asset": "club_fenerbahce.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_anzhi_makhachkala",
@@ -1867,7 +2539,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Vissel_Kobe"
+    "source": "https://en.wikipedia.org/wiki/Vissel_Kobe",
+    "identifier": {
+      "asset": "club_vissel_kobe.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_emirates",
@@ -1889,7 +2569,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Emirates_Club"
+    "source": "https://en.wikipedia.org/wiki/Emirates_Club",
+    "identifier": {
+      "asset": "club_emirates.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uae-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "national_spain",
@@ -1911,7 +2599,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Spain_men's_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Spain_men's_national_football_team",
+    "identifier": {
+      "asset": "national_spain.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_arsenal",
@@ -1932,8 +2628,27 @@
       "pattern": "sleeves",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C."
+    "crests": [
+      {
+        "asset": "club_arsenal.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 17,
+        "from": 2002,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "identifier": {
+      "asset": "club_arsenal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 17
+    }
   },
   {
     "id": "club_new_york_red_bulls",
@@ -1957,7 +2672,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/New_York_Red_Bulls"
+    "source": "https://en.wikipedia.org/wiki/New_York_Red_Bulls",
+    "identifier": {
+      "asset": "club_new_york_red_bulls.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 14
+    }
   },
   {
     "id": "club_malmo_ff",
@@ -1979,7 +2702,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Malmö_FF"
+    "source": "https://en.wikipedia.org/wiki/Malmö_FF",
+    "identifier": {
+      "asset": "club_malmo_ff.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/sweden-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 10
+    }
   },
   {
     "id": "national_sweden",
@@ -2001,7 +2732,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sweden_men's_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Sweden_men's_national_football_team",
+    "identifier": {
+      "asset": "national_sweden.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/sweden-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_young_survivors",
@@ -2157,7 +2896,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+    "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+    "identifier": {
+      "asset": "club_marseille.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 9
+    }
   },
   {
     "id": "club_al_jazira",
@@ -2179,7 +2926,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club"
+    "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club",
+    "identifier": {
+      "asset": "club_al_jazira.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uae-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "national_liberia",
@@ -2201,7 +2956,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Liberia_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Liberia_national_football_team",
+    "identifier": {
+      "asset": "national_liberia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/liberia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_al_sadd",
@@ -2223,7 +2986,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC"
+    "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
+    "identifier": {
+      "asset": "club_al_sadd.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/qatar-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_porto",
@@ -2245,7 +3016,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Porto"
+    "source": "https://en.wikipedia.org/wiki/FC_Porto",
+    "identifier": {
+      "asset": "club_porto.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/portugal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "club_monterrey",
@@ -2267,7 +3046,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/C.F._Monterrey"
+    "source": "https://en.wikipedia.org/wiki/C.F._Monterrey",
+    "identifier": {
+      "asset": "club_monterrey.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_atletico_madrid",
@@ -2291,7 +3078,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Atlético_Madrid"
+    "source": "https://en.wikipedia.org/wiki/Atlético_Madrid",
+    "identifier": {
+      "asset": "club_atletico_madrid.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 11
+    }
   },
   {
     "id": "club_sagan_tosu",
@@ -2313,7 +3108,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sagan_Tosu"
+    "source": "https://en.wikipedia.org/wiki/Sagan_Tosu",
+    "identifier": {
+      "asset": "club_sagan_tosu.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 7
+    }
   },
   {
     "id": "club_brescia",
@@ -2335,7 +3138,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Brescia_Calcio"
+    "source": "https://en.wikipedia.org/wiki/Brescia_Calcio",
+    "identifier": {
+      "asset": "club_brescia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 19
+    }
   },
   {
     "id": "club_reggina",
@@ -2379,7 +3190,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/New_York_City_FC"
+    "source": "https://en.wikipedia.org/wiki/New_York_City_FC",
+    "identifier": {
+      "asset": "club_new_york_city_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 1
+    }
   },
   {
     "id": "club_padova",
@@ -2423,7 +3242,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sydney_FC"
+    "source": "https://en.wikipedia.org/wiki/Sydney_FC",
+    "identifier": {
+      "asset": "club_sydney_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/australia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_schalke_04",
@@ -2445,7 +3272,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Schalke_04"
+    "source": "https://en.wikipedia.org/wiki/FC_Schalke_04",
+    "identifier": {
+      "asset": "club_schalke_04.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 20
+    }
   },
   {
     "id": "national_germany",
@@ -2474,9 +3309,27 @@
         "source": "https://commons.wikimedia.org/wiki/File:Deutscher_Fu%C3%9Fball-Bund_logo.svg",
         "license": "Public domain",
         "author": "Deutscher Fußball-BundHermann-Neuberger-HausOtto-Fleck-Schneise 6D-60528 Frankfurt(SVG created by de:Benutzer:Marsupilami)"
+      },
+      {
+        "asset": "national_germany.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2021,
+        "to": null
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Germany_national_football_team",
+    "identifier": {
+      "asset": "national_germany.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_vfb_stuttgart",
@@ -2498,7 +3351,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart"
+    "source": "https://en.wikipedia.org/wiki/VfB_Stuttgart",
+    "identifier": {
+      "asset": "club_vfb_stuttgart.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 5
+    }
   },
   {
     "id": "club_fc_08_homburg",
@@ -2542,7 +3403,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern"
+    "source": "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+    "identifier": {
+      "asset": "club_1_fc_kaiserslautern.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "club_werder_bremen",
@@ -2573,7 +3442,15 @@
         "author": "Unknown authorUnknown author"
       }
     ],
-    "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen"
+    "source": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+    "identifier": {
+      "asset": "club_werder_bremen.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_lazio",
@@ -2595,7 +3472,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/S.S._Lazio"
+    "source": "https://en.wikipedia.org/wiki/S.S._Lazio",
+    "identifier": {
+      "asset": "club_lazio.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 14
+    }
   },
   {
     "id": "club_1861_nordlingen",
@@ -2661,7 +3546,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Everton_F.C."
+    "source": "https://en.wikipedia.org/wiki/Everton_F.C.",
+    "identifier": {
+      "asset": "club_everton.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 20
+    }
   },
   {
     "id": "club_d_c_united",
@@ -2683,7 +3576,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/D.C._United"
+    "source": "https://en.wikipedia.org/wiki/D.C._United",
+    "identifier": {
+      "asset": "club_d_c_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 7
+    }
   },
   {
     "id": "club_derby_county",
@@ -2705,7 +3606,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Derby_County_F.C."
+    "source": "https://en.wikipedia.org/wiki/Derby_County_F.C.",
+    "identifier": {
+      "asset": "club_derby_county.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 20
+    }
   },
   {
     "id": "club_waterford",
@@ -2815,7 +3724,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    "source": "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
+    "identifier": {
+      "asset": "club_leyton_orient.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 17
+    }
   },
   {
     "id": "club_millwall",
@@ -2837,7 +3754,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Millwall_F.C."
+    "source": "https://en.wikipedia.org/wiki/Millwall_F.C.",
+    "identifier": {
+      "asset": "club_millwall.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 25
+    }
   },
   {
     "id": "club_norwich_city",
@@ -2859,7 +3784,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Norwich_City_F.C.",
+    "identifier": {
+      "asset": "club_norwich_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 5
+    }
   },
   {
     "id": "club_leicester_city",
@@ -2881,7 +3814,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
+    "identifier": {
+      "asset": "club_leicester_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 16
+    }
   },
   {
     "id": "club_genk",
@@ -2903,7 +3844,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/KRC_Genk"
+    "source": "https://en.wikipedia.org/wiki/KRC_Genk",
+    "identifier": {
+      "asset": "club_genk.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_vfl_wolfsburg",
@@ -2925,7 +3874,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/VfL_Wolfsburg"
+    "source": "https://en.wikipedia.org/wiki/VfL_Wolfsburg",
+    "identifier": {
+      "asset": "club_vfl_wolfsburg.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 14
+    }
   },
   {
     "id": "national_belgium",
@@ -2947,7 +3904,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Belgium_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Belgium_national_football_team",
+    "identifier": {
+      "asset": "national_belgium.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_lille",
@@ -2969,7 +3934,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Lille_OSC"
+    "source": "https://en.wikipedia.org/wiki/Lille_OSC",
+    "identifier": {
+      "asset": "club_lille.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_groningen",
@@ -2991,7 +3964,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Groningen"
+    "source": "https://en.wikipedia.org/wiki/FC_Groningen",
+    "identifier": {
+      "asset": "club_groningen.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 10
+    }
   },
   {
     "id": "club_celtic",
@@ -3013,7 +3994,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Celtic_F.C."
+    "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+    "identifier": {
+      "asset": "club_celtic.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/scotland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_southampton",
@@ -3035,7 +4024,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Southampton_F.C."
+    "source": "https://en.wikipedia.org/wiki/Southampton_F.C.",
+    "identifier": {
+      "asset": "club_southampton.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 25
+    }
   },
   {
     "id": "club_delta_warsaw",
@@ -3079,7 +4076,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Znicz_Pruszków"
+    "source": "https://en.wikipedia.org/wiki/Znicz_Pruszków",
+    "identifier": {
+      "asset": "club_znicz_pruszkow.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/poland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 3
+    }
   },
   {
     "id": "club_lech_poznan",
@@ -3101,7 +4106,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Lech_Poznań"
+    "source": "https://en.wikipedia.org/wiki/Lech_Poznań",
+    "identifier": {
+      "asset": "club_lech_poznan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/poland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "national_poland",
@@ -3123,7 +4136,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Poland_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Poland_national_football_team",
+    "identifier": {
+      "asset": "national_poland.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/poland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "national_wales",
@@ -3145,7 +4166,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Wales_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Wales_national_football_team",
+    "identifier": {
+      "asset": "national_wales.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/wales-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_gladsaxe_hero",
@@ -3189,7 +4218,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hvidovre_IF"
+    "source": "https://en.wikipedia.org/wiki/Hvidovre_IF",
+    "identifier": {
+      "asset": "club_hvidovre.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/denmark-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 6
+    }
   },
   {
     "id": "club_br_ndby",
@@ -3211,7 +4248,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Brøndby_IF"
+    "source": "https://en.wikipedia.org/wiki/Brøndby_IF",
+    "identifier": {
+      "asset": "club_br_ndby.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/denmark-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_aston_villa",
@@ -3233,7 +4278,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+    "identifier": {
+      "asset": "club_aston_villa.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 18
+    }
   },
   {
     "id": "national_denmark",
@@ -3255,7 +4308,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Denmark_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Denmark_national_football_team",
+    "identifier": {
+      "asset": "national_denmark.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/denmark-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_dynamo_kyiv",
@@ -3277,7 +4338,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv"
+    "source": "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv",
+    "identifier": {
+      "asset": "club_dynamo_kyiv.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/ukraine-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "national_ukraine",
@@ -3299,7 +4368,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Ukraine_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Ukraine_national_football_team",
+    "identifier": {
+      "asset": "national_ukraine.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/ukraine-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_nancy",
@@ -3321,7 +4398,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AS_Nancy"
+    "source": "https://en.wikipedia.org/wiki/AS_Nancy",
+    "identifier": {
+      "asset": "club_nancy.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 12
+    }
   },
   {
     "id": "club_saint_etienne",
@@ -3343,7 +4428,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AS_Saint-Étienne"
+    "source": "https://en.wikipedia.org/wiki/AS_Saint-Étienne",
+    "identifier": {
+      "asset": "club_saint_etienne.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "national_kuwait",
@@ -3365,7 +4458,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Kuwait_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Kuwait_national_football_team",
+    "identifier": {
+      "asset": "national_kuwait.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/kuwait-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_sao_paulo",
@@ -3387,7 +4488,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/São_Paulo_FC"
+    "source": "https://en.wikipedia.org/wiki/São_Paulo_FC",
+    "identifier": {
+      "asset": "club_sao_paulo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 3
+    }
   },
   {
     "id": "club_orlando_city",
@@ -3409,7 +4518,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Orlando_City_SC"
+    "source": "https://en.wikipedia.org/wiki/Orlando_City_SC",
+    "identifier": {
+      "asset": "club_orlando_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 5
+    }
   },
   {
     "id": "club_zaragoza",
@@ -3433,7 +4550,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Real_Zaragoza"
+    "source": "https://en.wikipedia.org/wiki/Real_Zaragoza",
+    "identifier": {
+      "asset": "club_zaragoza.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 8
+    }
   },
   {
     "id": "club_juventude",
@@ -3477,7 +4602,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama"
+    "source": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama",
+    "identifier": {
+      "asset": "club_vasco_da_gama.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 7
+    }
   },
   {
     "id": "club_valencia",
@@ -3499,7 +4632,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Valencia_CF"
+    "source": "https://en.wikipedia.org/wiki/Valencia_CF",
+    "identifier": {
+      "asset": "club_valencia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 14
+    }
   },
   {
     "id": "club_miami_fc",
@@ -3521,7 +4662,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(2006–2016)"
+    "source": "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(2006–2016)",
+    "identifier": {
+      "asset": "club_miami_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 8
+    }
   },
   {
     "id": "club_adelaide_united",
@@ -3543,7 +4692,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Adelaide_United_FC"
+    "source": "https://en.wikipedia.org/wiki/Adelaide_United_FC",
+    "identifier": {
+      "asset": "club_adelaide_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/australia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "club_america_rj",
@@ -3631,7 +4788,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Deportivo_de_La_Coruña"
+    "source": "https://en.wikipedia.org/wiki/Deportivo_de_La_Coruña",
+    "identifier": {
+      "asset": "club_deportivo_la_coruna.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 18
+    }
   },
   {
     "id": "club_olympiacos",
@@ -3653,7 +4818,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C."
+    "source": "https://en.wikipedia.org/wiki/Olympiacos_F.C.",
+    "identifier": {
+      "asset": "club_olympiacos.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/greece-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 7
+    }
   },
   {
     "id": "club_aek_athens",
@@ -3675,7 +4848,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+    "source": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+    "identifier": {
+      "asset": "club_aek_athens.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/greece-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_bunyodkor",
@@ -3697,7 +4878,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Bunyodkor"
+    "source": "https://en.wikipedia.org/wiki/FC_Bunyodkor",
+    "identifier": {
+      "asset": "club_bunyodkor.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uzbekistan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_kabuscorp",
@@ -3785,7 +4974,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Botafogo_FR"
+    "source": "https://en.wikipedia.org/wiki/Botafogo_FR",
+    "identifier": {
+      "asset": "club_botafogo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 18
+    }
   },
   {
     "id": "club_atletico_junior",
@@ -3807,7 +5004,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Atlético_Junior"
+    "source": "https://en.wikipedia.org/wiki/Atlético_Junior",
+    "identifier": {
+      "asset": "club_atletico_junior.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 6
+    }
   },
   {
     "id": "club_sacrofano",
@@ -3873,7 +5078,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sport_Club_Internacional"
+    "source": "https://en.wikipedia.org/wiki/Sport_Club_Internacional",
+    "identifier": {
+      "asset": "club_internacional.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/brazil-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 13
+    }
   },
   {
     "id": "club_rosario_central",
@@ -3895,7 +5108,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Rosario_Central"
+    "source": "https://en.wikipedia.org/wiki/Rosario_Central",
+    "identifier": {
+      "asset": "club_rosario_central.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 10
+    }
   },
   {
     "id": "club_benfica",
@@ -3917,7 +5138,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/S.L._Benfica"
+    "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+    "identifier": {
+      "asset": "club_benfica.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/portugal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_river_plate",
@@ -3939,7 +5168,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Atlético_River_Plate"
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_River_Plate",
+    "identifier": {
+      "asset": "club_river_plate.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 9
+    }
   },
   {
     "id": "club_al_arabi",
@@ -3983,7 +5220,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Talleres_de_Remedios_de_Escalada"
+    "source": "https://en.wikipedia.org/wiki/Talleres_de_Remedios_de_Escalada",
+    "identifier": {
+      "asset": "club_talleres.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 16
+    }
   },
   {
     "id": "club_banfield",
@@ -4005,7 +5250,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Banfield"
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Banfield",
+    "identifier": {
+      "asset": "club_banfield.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 13
+    }
   },
   {
     "id": "club_villarreal",
@@ -4027,7 +5280,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Villarreal_CF"
+    "source": "https://en.wikipedia.org/wiki/Villarreal_CF",
+    "identifier": {
+      "asset": "club_villarreal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 15
+    }
   },
   {
     "id": "club_nacional",
@@ -4049,7 +5310,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Nacional_de_Football"
+    "source": "https://en.wikipedia.org/wiki/Club_Nacional_de_Football",
+    "identifier": {
+      "asset": "club_nacional.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uruguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "national_uruguay",
@@ -4071,7 +5340,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Uruguay_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+    "identifier": {
+      "asset": "national_uruguay.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uruguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_independiente",
@@ -4093,7 +5370,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Independiente"
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Independiente",
+    "identifier": {
+      "asset": "club_independiente.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 15
+    }
   },
   {
     "id": "club_cerezo_osaka",
@@ -4115,7 +5400,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Cerezo_Osaka"
+    "source": "https://en.wikipedia.org/wiki/Cerezo_Osaka",
+    "identifier": {
+      "asset": "club_cerezo_osaka.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 12
+    }
   },
   {
     "id": "club_penarol",
@@ -4137,7 +5430,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Peñarol"
+    "source": "https://en.wikipedia.org/wiki/Peñarol",
+    "identifier": {
+      "asset": "club_penarol.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uruguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_mumbai_city",
@@ -4159,7 +5460,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Mumbai_City_FC"
+    "source": "https://en.wikipedia.org/wiki/Mumbai_City_FC",
+    "identifier": {
+      "asset": "club_mumbai_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_kitchee",
@@ -4203,7 +5512,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Danubio_F.C."
+    "source": "https://en.wikipedia.org/wiki/Danubio_F.C.",
+    "identifier": {
+      "asset": "club_danubio.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uruguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_palermo",
@@ -4225,7 +5542,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Palermo_F.C."
+    "source": "https://en.wikipedia.org/wiki/Palermo_F.C.",
+    "identifier": {
+      "asset": "club_palermo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 10
+    }
   },
   {
     "id": "club_union_magdalena",
@@ -4247,7 +5572,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Unión_Magdalena"
+    "source": "https://en.wikipedia.org/wiki/Unión_Magdalena",
+    "identifier": {
+      "asset": "club_union_magdalena.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "club_millonarios",
@@ -4269,7 +5602,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Millonarios_F.C."
+    "source": "https://en.wikipedia.org/wiki/Millonarios_F.C.",
+    "identifier": {
+      "asset": "club_millonarios.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 8
+    }
   },
   {
     "id": "club_deportivo_cali",
@@ -4291,7 +5632,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Deportivo_Cali"
+    "source": "https://en.wikipedia.org/wiki/Deportivo_Cali",
+    "identifier": {
+      "asset": "club_deportivo_cali.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 6
+    }
   },
   {
     "id": "club_montpellier",
@@ -4313,7 +5662,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Montpellier_HSC"
+    "source": "https://en.wikipedia.org/wiki/Montpellier_HSC",
+    "identifier": {
+      "asset": "club_montpellier.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 11
+    }
   },
   {
     "id": "club_real_valladolid",
@@ -4335,7 +5692,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Real_Valladolid"
+    "source": "https://en.wikipedia.org/wiki/Real_Valladolid",
+    "identifier": {
+      "asset": "club_real_valladolid.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 5
+    }
   },
   {
     "id": "club_independiente_medellin",
@@ -4357,7 +5722,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Independiente_Medellín"
+    "source": "https://en.wikipedia.org/wiki/Independiente_Medellín",
+    "identifier": {
+      "asset": "club_independiente_medellin.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_tampa_bay_mutiny",
@@ -4423,7 +5796,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Colorado_Rapids"
+    "source": "https://en.wikipedia.org/wiki/Colorado_Rapids",
+    "identifier": {
+      "asset": "club_colorado_rapids.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "national_colombia",
@@ -4445,7 +5826,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Colombia_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Colombia_national_football_team",
+    "identifier": {
+      "asset": "national_colombia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_envigado",
@@ -4467,7 +5856,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Envigado_F.C."
+    "source": "https://en.wikipedia.org/wiki/Envigado_F.C.",
+    "identifier": {
+      "asset": "club_envigado.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/colombia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_al_rayyan",
@@ -4489,7 +5886,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC"
+    "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
+    "identifier": {
+      "asset": "club_al_rayyan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/qatar-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 7
+    }
   },
   {
     "id": "club_rayo_vallecano",
@@ -4511,7 +5916,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+    "source": "https://en.wikipedia.org/wiki/Rayo_Vallecano",
+    "identifier": {
+      "asset": "club_rayo_vallecano.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 10
+    }
   },
   {
     "id": "club_leon",
@@ -4533,7 +5946,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_León"
+    "source": "https://en.wikipedia.org/wiki/Club_León",
+    "identifier": {
+      "asset": "club_leon.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_cobresal",
@@ -4555,7 +5976,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Cobresal"
+    "source": "https://en.wikipedia.org/wiki/Cobresal",
+    "identifier": {
+      "asset": "club_cobresal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/chile-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_cobreandino",
@@ -4599,7 +6028,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_St._Gallen"
+    "source": "https://en.wikipedia.org/wiki/FC_St._Gallen",
+    "identifier": {
+      "asset": "club_st_gallen.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/switzerland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_america",
@@ -4621,7 +6058,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_América"
+    "source": "https://en.wikipedia.org/wiki/Club_América",
+    "identifier": {
+      "asset": "club_america.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_colo_colo",
@@ -4643,7 +6088,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Colo-Colo"
+    "source": "https://en.wikipedia.org/wiki/Colo-Colo",
+    "identifier": {
+      "asset": "club_colo_colo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/chile-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "national_chile",
@@ -4665,7 +6118,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Chile_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Chile_national_football_team",
+    "identifier": {
+      "asset": "national_chile.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/chile-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_sportivo_luqueno",
@@ -4687,7 +6148,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sportivo_Luqueño"
+    "source": "https://en.wikipedia.org/wiki/Sportivo_Luqueño",
+    "identifier": {
+      "asset": "club_sportivo_luqueno.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/paraguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "club_guarani",
@@ -4709,7 +6178,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Guaraní"
+    "source": "https://en.wikipedia.org/wiki/Club_Guaraní",
+    "identifier": {
+      "asset": "club_guarani.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/paraguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_san_lorenzo",
@@ -4731,7 +6208,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro"
+    "source": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro",
+    "identifier": {
+      "asset": "club_san_lorenzo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 11
+    }
   },
   {
     "id": "club_velez_sarsfield",
@@ -4753,7 +6238,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+    "source": "https://en.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield",
+    "identifier": {
+      "asset": "club_velez_sarsfield.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/argentina-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 4
+    }
   },
   {
     "id": "club_strasbourg",
@@ -4775,7 +6268,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace"
+    "source": "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace",
+    "identifier": {
+      "asset": "club_strasbourg.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 6
+    }
   },
   {
     "id": "national_paraguay",
@@ -4797,7 +6298,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Paraguay_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Paraguay_national_football_team",
+    "identifier": {
+      "asset": "national_paraguay.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/paraguay-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_kyoto_purple_sanga",
@@ -4819,7 +6328,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC"
+    "source": "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC",
+    "identifier": {
+      "asset": "club_kyoto_purple_sanga.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_queens_park_rangers",
@@ -4841,7 +6358,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+    "source": "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+    "identifier": {
+      "asset": "club_queens_park_rangers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 15
+    }
   },
   {
     "id": "club_korea_trust_bank",
@@ -4907,7 +6432,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/SV_Darmstadt_98"
+    "source": "https://en.wikipedia.org/wiki/SV_Darmstadt_98",
+    "identifier": {
+      "asset": "club_darmstadt_98.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_eintracht_frankfurt",
@@ -4929,7 +6462,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+    "source": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
+    "identifier": {
+      "asset": "club_eintracht_frankfurt.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 17
+    }
   },
   {
     "id": "club_gyeongju_khnp",
@@ -4973,7 +6514,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors"
+    "source": "https://en.wikipedia.org/wiki/Jeonbuk_Hyundai_Motors",
+    "identifier": {
+      "asset": "club_jeonbuk_hyundai_motors.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/south-korea-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_beijing_guoan",
@@ -4995,7 +6544,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C."
+    "source": "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C.",
+    "identifier": {
+      "asset": "club_beijing_guoan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_bellmare_hiratsuka",
@@ -5017,7 +6574,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Shonan_Bellmare"
+    "source": "https://en.wikipedia.org/wiki/Shonan_Bellmare",
+    "identifier": {
+      "asset": "club_bellmare_hiratsuka.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 10
+    }
   },
   {
     "id": "club_perugia",
@@ -5039,7 +6604,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AC_Perugia_Calcio"
+    "source": "https://en.wikipedia.org/wiki/AC_Perugia_Calcio",
+    "identifier": {
+      "asset": "club_perugia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 17
+    }
   },
   {
     "id": "club_bologna",
@@ -5061,7 +6634,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bologna_FC_1909"
+    "source": "https://en.wikipedia.org/wiki/Bologna_FC_1909",
+    "identifier": {
+      "asset": "club_bologna.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 18
+    }
   },
   {
     "id": "club_bolton_wanderers",
@@ -5083,7 +6664,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    "source": "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C.",
+    "identifier": {
+      "asset": "club_bolton_wanderers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 15
+    }
   },
   {
     "id": "national_japan",
@@ -5104,8 +6693,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Japan_national_football_team"
+    "crests": [
+      {
+        "asset": "national_japan.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2017,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Japan_national_football_team",
+    "identifier": {
+      "asset": "national_japan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_nagoya_grampus_eight",
@@ -5127,7 +6735,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Nagoya_Grampus"
+    "source": "https://en.wikipedia.org/wiki/Nagoya_Grampus",
+    "identifier": {
+      "asset": "club_nagoya_grampus_eight.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 9
+    }
   },
   {
     "id": "club_vvv_venlo",
@@ -5149,7 +6765,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/VVV-Venlo"
+    "source": "https://en.wikipedia.org/wiki/VVV-Venlo",
+    "identifier": {
+      "asset": "club_vvv_venlo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 10
+    }
   },
   {
     "id": "club_cska_moscow",
@@ -5171,7 +6795,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/PFC_CSKA_Moscow"
+    "source": "https://en.wikipedia.org/wiki/PFC_CSKA_Moscow",
+    "identifier": {
+      "asset": "club_cska_moscow.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/russia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_pachuca",
@@ -5193,7 +6825,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/C.F._Pachuca"
+    "source": "https://en.wikipedia.org/wiki/C.F._Pachuca",
+    "identifier": {
+      "asset": "club_pachuca.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 10
+    }
   },
   {
     "id": "club_melbourne_victory",
@@ -5215,7 +6855,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Melbourne_Victory_FC"
+    "source": "https://en.wikipedia.org/wiki/Melbourne_Victory_FC",
+    "identifier": {
+      "asset": "club_melbourne_victory.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/australia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "club_vitesse",
@@ -5237,7 +6885,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/SBV_Vitesse"
+    "source": "https://en.wikipedia.org/wiki/SBV_Vitesse",
+    "identifier": {
+      "asset": "club_vitesse.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/netherlands-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 8
+    }
   },
   {
     "id": "club_neftci_baku",
@@ -5259,7 +6915,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Neftçi_PFK"
+    "source": "https://en.wikipedia.org/wiki/Neftçi_PFK",
+    "identifier": {
+      "asset": "club_neftci_baku.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/azerbaijan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_suduva",
@@ -5325,7 +6989,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Beşiktaş_J.K."
+    "source": "https://en.wikipedia.org/wiki/Beşiktaş_J.K.",
+    "identifier": {
+      "asset": "club_besiktas.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_paok",
@@ -5347,7 +7019,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/PAOK_FC"
+    "source": "https://en.wikipedia.org/wiki/PAOK_FC",
+    "identifier": {
+      "asset": "club_paok.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/greece-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "club_sint_truiden",
@@ -5369,7 +7049,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sint-Truidense_V.V."
+    "source": "https://en.wikipedia.org/wiki/Sint-Truidense_V.V.",
+    "identifier": {
+      "asset": "club_sint_truiden.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 7
+    }
   },
   {
     "id": "club_kawasaki_frontale",
@@ -5391,7 +7079,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Kawasaki_Frontale"
+    "source": "https://en.wikipedia.org/wiki/Kawasaki_Frontale",
+    "identifier": {
+      "asset": "club_kawasaki_frontale.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 11
+    }
   },
   {
     "id": "club_brighton_hove_albion",
@@ -5413,7 +7109,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C."
+    "source": "https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C.",
+    "identifier": {
+      "asset": "club_brighton_hove_albion.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 23
+    }
   },
   {
     "id": "club_union_sg",
@@ -5435,7 +7139,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise"
+    "source": "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise",
+    "identifier": {
+      "asset": "club_union_sg.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_fc_tokyo",
@@ -5457,7 +7169,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Tokyo"
+    "source": "https://en.wikipedia.org/wiki/FC_Tokyo",
+    "identifier": {
+      "asset": "club_fc_tokyo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 11
+    }
   },
   {
     "id": "club_yokohama_f_marinos",
@@ -5479,7 +7199,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Yokohama_F._Marinos"
+    "source": "https://en.wikipedia.org/wiki/Yokohama_F._Marinos",
+    "identifier": {
+      "asset": "club_yokohama_f_marinos.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 8
+    }
   },
   {
     "id": "club_mallorca",
@@ -5501,7 +7229,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/RCD_Mallorca"
+    "source": "https://en.wikipedia.org/wiki/RCD_Mallorca",
+    "identifier": {
+      "asset": "club_mallorca.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 18
+    }
   },
   {
     "id": "club_getafe",
@@ -5523,7 +7259,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Getafe_CF"
+    "source": "https://en.wikipedia.org/wiki/Getafe_CF",
+    "identifier": {
+      "asset": "club_getafe.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "club_real_sociedad",
@@ -5545,7 +7289,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Real_Sociedad"
+    "source": "https://en.wikipedia.org/wiki/Real_Sociedad",
+    "identifier": {
+      "asset": "club_real_sociedad.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 17
+    }
   },
   {
     "id": "club_cesena",
@@ -5567,7 +7319,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AC_Cesena"
+    "source": "https://en.wikipedia.org/wiki/AC_Cesena",
+    "identifier": {
+      "asset": "club_cesena.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_galatasaray",
@@ -5589,7 +7349,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football_team)"
+    "source": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football_team)",
+    "identifier": {
+      "asset": "club_galatasaray.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_dalian_shide",
@@ -5633,7 +7401,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "identifier": {
+      "asset": "club_crystal_palace.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 19
+    }
   },
   {
     "id": "club_sheffield_united",
@@ -5655,7 +7431,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+    "identifier": {
+      "asset": "club_sheffield_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 21
+    }
   },
   {
     "id": "club_chengdu_blades",
@@ -5748,7 +7532,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/China_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/China_national_football_team",
+    "identifier": {
+      "asset": "national_china.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_shanghai_port",
@@ -5773,7 +7565,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Shanghai_Port_F.C."
+    "source": "https://en.wikipedia.org/wiki/Shanghai_Port_F.C.",
+    "identifier": {
+      "asset": "club_shanghai_port.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 6
+    }
   },
   {
     "id": "club_espanyol",
@@ -5795,7 +7595,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/RCD_Espanyol"
+    "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+    "identifier": {
+      "asset": "club_espanyol.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_shanghai_shenhua",
@@ -5817,7 +7625,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Shanghai_Greenland_Shenhua_F.C."
+    "source": "https://en.wikipedia.org/wiki/Shanghai_Greenland_Shenhua_F.C.",
+    "identifier": {
+      "asset": "club_shanghai_shenhua.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 3
+    }
   },
   {
     "id": "club_dundee",
@@ -5861,7 +7677,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+    "identifier": {
+      "asset": "club_cardiff_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 6
+    }
   },
   {
     "id": "club_rangers_hkg",
@@ -5973,7 +7797,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Shandong_Taishan_F.C."
+    "source": "https://en.wikipedia.org/wiki/Shandong_Taishan_F.C.",
+    "identifier": {
+      "asset": "club_shandong_luneng_taishan.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "club_charlton_athletic",
@@ -5995,7 +7827,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    "source": "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C.",
+    "identifier": {
+      "asset": "club_charlton_athletic.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 8
+    }
   },
   {
     "id": "club_guangzhou_fc",
@@ -6107,7 +7947,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Persepolis_F.C."
+    "source": "https://en.wikipedia.org/wiki/Persepolis_F.C.",
+    "identifier": {
+      "asset": "club_persepolis.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/iran-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_arminia_bielefeld",
@@ -6129,7 +7977,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Arminia_Bielefeld"
+    "source": "https://en.wikipedia.org/wiki/Arminia_Bielefeld",
+    "identifier": {
+      "asset": "club_arminia_bielefeld.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_hertha_bsc",
@@ -6151,13 +8007,21 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hertha_BSC"
+    "source": "https://en.wikipedia.org/wiki/Hertha_BSC",
+    "identifier": {
+      "asset": "club_hertha_bsc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 20
+    }
   },
   {
     "id": "club_al_shabab",
     "type": "club",
     "name": {
-      "zh": "利雅得青年",
+      "zh": "迪拜青年",
       "en": "Al Shabab"
     },
     "abbr": "AS",
@@ -6239,7 +8103,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Iran_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Iran_national_football_team",
+    "identifier": {
+      "asset": "national_iran.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/iran-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_shahin_bushehr",
@@ -6305,7 +8177,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al-Gharafa_Sports_Club"
+    "source": "https://en.wikipedia.org/wiki/Al-Gharafa_Sports_Club",
+    "identifier": {
+      "asset": "club_al_gharafa.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/qatar-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "club_rio_ave",
@@ -6327,7 +8207,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+    "source": "https://en.wikipedia.org/wiki/Rio_Ave_F.C.",
+    "identifier": {
+      "asset": "club_rio_ave.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/portugal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 12
+    }
   },
   {
     "id": "club_wolverhampton_wanderers",
@@ -6349,7 +8237,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    "source": "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C.",
+    "identifier": {
+      "asset": "club_wolverhampton_wanderers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 6,
+      "column": 24
+    }
   },
   {
     "id": "national_saudi_arabia",
@@ -6371,7 +8267,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team",
+    "identifier": {
+      "asset": "national_saudi_arabia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/saudi-arabia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_mohun_bagan",
@@ -6437,7 +8341,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/East_Bengal_FC"
+    "source": "https://en.wikipedia.org/wiki/East_Bengal_FC",
+    "identifier": {
+      "asset": "club_east_bengal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "club_dempo",
@@ -6547,7 +8459,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bengaluru_FC"
+    "source": "https://en.wikipedia.org/wiki/Bengaluru_FC",
+    "identifier": {
+      "asset": "club_bengaluru.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 6
+    }
   },
   {
     "id": "national_india",
@@ -6569,7 +8489,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/India_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/India_national_football_team",
+    "identifier": {
+      "asset": "national_india.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_bec_tero_sasana",
@@ -6635,7 +8563,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo"
+    "source": "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo",
+    "identifier": {
+      "asset": "club_hokkaido_consadole_sapporo.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 6
+    }
   },
   {
     "id": "club_bg_pathum_united",
@@ -6657,7 +8593,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/BG_Pathum_United_F.C.",
+    "identifier": {
+      "asset": "club_bg_pathum_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/thailand-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 6
+    }
   },
   {
     "id": "national_thailand",
@@ -6679,7 +8623,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Thailand_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Thailand_national_football_team",
+    "identifier": {
+      "asset": "national_thailand.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/thailand-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_le_mans",
@@ -6701,7 +8653,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Le_Mans_UC72"
+    "source": "https://en.wikipedia.org/wiki/Le_Mans_UC72",
+    "identifier": {
+      "asset": "club_le_mans.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 5
+    }
   },
   {
     "id": "club_guingamp",
@@ -6723,7 +8683,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/En_Avant_Guingamp"
+    "source": "https://en.wikipedia.org/wiki/En_Avant_Guingamp",
+    "identifier": {
+      "asset": "club_guingamp.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_montreal_impact",
@@ -6767,7 +8735,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Phoenix_Rising_FC"
+    "source": "https://en.wikipedia.org/wiki/Phoenix_Rising_FC",
+    "identifier": {
+      "asset": "club_phoenix_rising.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 7
+    }
   },
   {
     "id": "national_ivory_coast",
@@ -6789,7 +8765,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team",
+    "identifier": {
+      "asset": "national_ivory_coast.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/cote-d-ivoire-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_beveren",
@@ -6811,7 +8795,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/K.S.K._Beveren"
+    "source": "https://en.wikipedia.org/wiki/K.S.K._Beveren",
+    "identifier": {
+      "asset": "club_beveren.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 5
+    }
   },
   {
     "id": "club_metalurh_donetsk",
@@ -6877,7 +8869,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/CD_Leganés"
+    "source": "https://en.wikipedia.org/wiki/CD_Leganés",
+    "identifier": {
+      "asset": "club_leganes.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 13
+    }
   },
   {
     "id": "club_sampdoria",
@@ -6899,7 +8899,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+    "source": "https://en.wikipedia.org/wiki/U.C._Sampdoria",
+    "identifier": {
+      "asset": "club_sampdoria.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 15
+    }
   },
   {
     "id": "club_antalyaspor",
@@ -6921,7 +8929,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Antalyaspor"
+    "source": "https://en.wikipedia.org/wiki/Antalyaspor",
+    "identifier": {
+      "asset": "club_antalyaspor.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 8
+    }
   },
   {
     "id": "club_konyaspor",
@@ -6943,7 +8959,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Konyaspor"
+    "source": "https://en.wikipedia.org/wiki/Konyaspor",
+    "identifier": {
+      "asset": "club_konyaspor.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "club_qatar_sc",
@@ -6965,7 +8989,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Qatar_Sports_Club"
+    "source": "https://en.wikipedia.org/wiki/Qatar_Sports_Club",
+    "identifier": {
+      "asset": "club_qatar_sc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/qatar-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "national_cameroon",
@@ -6987,7 +9019,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Cameroon_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Cameroon_national_football_team",
+    "identifier": {
+      "asset": "national_cameroon.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/cameroon-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_eclair_de_douala",
@@ -7053,7 +9093,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Valenciennes_FC"
+    "source": "https://en.wikipedia.org/wiki/Valenciennes_FC",
+    "identifier": {
+      "asset": "club_valenciennes.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 20
+    }
   },
   {
     "id": "club_bastia",
@@ -7075,7 +9123,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/SC_Bastia"
+    "source": "https://en.wikipedia.org/wiki/SC_Bastia",
+    "identifier": {
+      "asset": "club_bastia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 15
+    }
   },
   {
     "id": "club_saint_pierroise",
@@ -7163,7 +9219,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Metz"
+    "source": "https://en.wikipedia.org/wiki/FC_Metz",
+    "identifier": {
+      "asset": "club_metz.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 9
+    }
   },
   {
     "id": "national_senegal",
@@ -7185,7 +9249,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Senegal_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Senegal_national_football_team",
+    "identifier": {
+      "asset": "national_senegal.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/senegal-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_borussia_neunkirchen",
@@ -7229,7 +9301,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    "source": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "identifier": {
+      "asset": "club_hull_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 13
+    }
   },
   {
     "id": "club_durgapur_vox_champions",
@@ -7273,7 +9353,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Nigeria_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Nigeria_national_football_team",
+    "identifier": {
+      "asset": "national_nigeria.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/nigeria-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_iwuanyanwu_nationale",
@@ -7317,7 +9405,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    "source": "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C.",
+    "identifier": {
+      "asset": "club_west_bromwich_albion.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 6,
+      "column": 19
+    }
   },
   {
     "id": "club_portsmouth",
@@ -7339,7 +9435,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+    "source": "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
+    "identifier": {
+      "asset": "club_portsmouth.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 13
+    }
   },
   {
     "id": "club_lyon",
@@ -7361,7 +9465,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
+    "source": "https://en.wikipedia.org/wiki/Olympique_Lyonnais",
+    "identifier": {
+      "asset": "club_lyon.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 8
+    }
   },
   {
     "id": "club_panathinaikos",
@@ -7383,7 +9495,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+    "source": "https://en.wikipedia.org/wiki/Panathinaikos_F.C.",
+    "identifier": {
+      "asset": "club_panathinaikos.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/greece-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_persib_bandung",
@@ -7427,7 +9547,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sabail_FK"
+    "source": "https://en.wikipedia.org/wiki/Sabail_FK",
+    "identifier": {
+      "asset": "club_sabail.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/azerbaijan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "national_ghana",
@@ -7449,7 +9577,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
+    "identifier": {
+      "asset": "national_ghana.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/ghana-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_liberty_professionals",
@@ -7493,7 +9629,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Udinese_Calcio"
+    "source": "https://en.wikipedia.org/wiki/Udinese_Calcio",
+    "identifier": {
+      "asset": "club_udinese.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 21
+    }
   },
   {
     "id": "club_modena",
@@ -7515,7 +9659,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Modena_F.C."
+    "source": "https://en.wikipedia.org/wiki/Modena_F.C.",
+    "identifier": {
+      "asset": "club_modena.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 19
+    }
   },
   {
     "id": "club_rennes",
@@ -7537,7 +9689,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+    "source": "https://en.wikipedia.org/wiki/Stade_Rennais_F.C.",
+    "identifier": {
+      "asset": "club_rennes.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "club_sunderland",
@@ -7559,7 +9719,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    "source": "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+    "identifier": {
+      "asset": "club_sunderland.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 6,
+      "column": 8
+    }
   },
   {
     "id": "club_al_ain",
@@ -7581,7 +9749,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Ain_FC"
+    "source": "https://en.wikipedia.org/wiki/Al_Ain_FC",
+    "identifier": {
+      "asset": "club_al_ain.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uae-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 3
+    }
   },
   {
     "id": "club_shabab_al_ahli",
@@ -7603,7 +9779,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Shabab_Al_Ahli_Club"
+    "source": "https://en.wikipedia.org/wiki/Shabab_Al_Ahli_Club",
+    "identifier": {
+      "asset": "club_shabab_al_ahli.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uae-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 4
+    }
   },
   {
     "id": "club_kayserispor",
@@ -7625,7 +9809,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Kayserispor"
+    "source": "https://en.wikipedia.org/wiki/Kayserispor",
+    "identifier": {
+      "asset": "club_kayserispor.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/turkey-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 6
+    }
   },
   {
     "id": "club_northeast_united",
@@ -7647,7 +9839,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/NorthEast_United"
+    "source": "https://en.wikipedia.org/wiki/NorthEast_United",
+    "identifier": {
+      "asset": "club_northeast_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 7
+    }
   },
   {
     "id": "club_legon_cities",
@@ -7691,7 +9891,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Morocco_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Morocco_national_football_team",
+    "identifier": {
+      "asset": "national_morocco.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/morocco-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_quimper",
@@ -7735,7 +9943,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Le_Havre_AC"
+    "source": "https://en.wikipedia.org/wiki/Le_Havre_AC",
+    "identifier": {
+      "asset": "club_le_havre.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "club_al_ahli",
@@ -7757,7 +9973,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC"
+    "source": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC",
+    "identifier": {
+      "asset": "club_al_ahli.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/saudi-arabia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "national_algeria",
@@ -7779,7 +10003,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Algeria_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Algeria_national_football_team",
+    "identifier": {
+      "asset": "national_algeria.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/algeria-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_highlanders",
@@ -7911,7 +10143,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+    "identifier": {
+      "asset": "club_crewe_alexandra.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 18
+    }
   },
   {
     "id": "club_stoke_city",
@@ -7933,7 +10173,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
+    "identifier": {
+      "asset": "club_stoke_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 6,
+      "column": 7
+    }
   },
   {
     "id": "club_plymouth_argyle",
@@ -7955,7 +10203,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
+    "source": "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C.",
+    "identifier": {
+      "asset": "club_plymouth_argyle.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 11
+    }
   },
   {
     "id": "club_oxford_united",
@@ -7977,7 +10233,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Oxford_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/Oxford_United_F.C.",
+    "identifier": {
+      "asset": "club_oxford_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 9
+    }
   },
   {
     "id": "club_sheffield_wednesday",
@@ -7999,7 +10263,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    "source": "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
+    "identifier": {
+      "asset": "club_sheffield_wednesday.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 22
+    }
   },
   {
     "id": "club_oldham_athletic",
@@ -8021,7 +10293,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
+    "source": "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C.",
+    "identifier": {
+      "asset": "club_oldham_athletic.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 8
+    }
   },
   {
     "id": "club_chesham_united",
@@ -8065,7 +10345,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bury_F.C."
+    "source": "https://en.wikipedia.org/wiki/Bury_F.C.",
+    "identifier": {
+      "asset": "club_bury.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 26
+    }
   },
   {
     "id": "club_lincoln_city",
@@ -8087,7 +10375,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+    "identifier": {
+      "asset": "club_lincoln_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 18
+    }
   },
   {
     "id": "club_northwich_victoria",
@@ -8175,7 +10471,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Zimbabwe_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe_national_football_team",
+    "identifier": {
+      "asset": "national_zimbabwe.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/zimbabwe-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_san_jose_earthquakes",
@@ -8197,7 +10501,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+    "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes",
+    "identifier": {
+      "asset": "club_san_jose_earthquakes.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 14
+    }
   },
   {
     "id": "national_united_states",
@@ -8218,8 +10530,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/United_States_men's_national_soccer_team"
+    "crests": [
+      {
+        "asset": "national_united_states.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2016,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/United_States_men's_national_soccer_team",
+    "identifier": {
+      "asset": "national_united_states.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_new_england_revolution",
@@ -8241,7 +10572,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/New_England_Revolution"
+    "source": "https://en.wikipedia.org/wiki/New_England_Revolution",
+    "identifier": {
+      "asset": "club_new_england_revolution.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 12
+    }
   },
   {
     "id": "club_fulham",
@@ -8263,7 +10602,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Fulham_F.C."
+    "source": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+    "identifier": {
+      "asset": "club_fulham.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 2
+    }
   },
   {
     "id": "club_seattle_sounders_fc",
@@ -8285,7 +10632,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC"
+    "source": "https://en.wikipedia.org/wiki/Seattle_Sounders_FC",
+    "identifier": {
+      "asset": "club_seattle_sounders_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 1
+    }
   },
   {
     "id": "club_north_jersey_imperials",
@@ -8351,7 +10706,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC"
+    "source": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC",
+    "identifier": {
+      "asset": "club_vancouver_whitecaps_fc.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/usa-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 4
+    }
   },
   {
     "id": "national_canada",
@@ -8372,8 +10735,27 @@
       "pattern": "trim",
       "kind": "representative"
     },
-    "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Canada_men's_national_soccer_team"
+    "crests": [
+      {
+        "asset": "national_canada.png",
+        "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/canada-1200x630.png",
+        "license": "https://football-logos.cc/license/",
+        "author": "football-logos.cc",
+        "row": 1,
+        "column": 1,
+        "from": 2014,
+        "to": null
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Canada_men's_national_soccer_team",
+    "identifier": {
+      "asset": "national_canada.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/canada-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_kaa_gent",
@@ -8395,7 +10777,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/KAA_Gent"
+    "source": "https://en.wikipedia.org/wiki/KAA_Gent",
+    "identifier": {
+      "asset": "club_kaa_gent.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "club_pumas_unam",
@@ -8417,7 +10807,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Pumas_UNAM"
+    "source": "https://en.wikipedia.org/wiki/Pumas_UNAM",
+    "identifier": {
+      "asset": "club_pumas_unam.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 9
+    }
   },
   {
     "id": "club_san_diego_sockers",
@@ -8549,7 +10947,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Mexico_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Mexico_national_football_team",
+    "identifier": {
+      "asset": "national_mexico.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_atlas",
@@ -8571,7 +10977,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Atlas_F.C."
+    "source": "https://en.wikipedia.org/wiki/Atlas_F.C.",
+    "identifier": {
+      "asset": "club_atlas.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 4
+    }
   },
   {
     "id": "club_hellas_verona",
@@ -8593,7 +11007,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hellas_Verona_F.C."
+    "source": "https://en.wikipedia.org/wiki/Hellas_Verona_F.C.",
+    "identifier": {
+      "asset": "club_hellas_verona.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 23
+    }
   },
   {
     "id": "club_san_luis",
@@ -8637,7 +11059,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/AC_Ajaccio"
+    "source": "https://en.wikipedia.org/wiki/AC_Ajaccio",
+    "identifier": {
+      "asset": "club_ajaccio.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/france-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 10
+    }
   },
   {
     "id": "club_malaga",
@@ -8659,7 +11089,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Málaga_CF"
+    "source": "https://en.wikipedia.org/wiki/Málaga_CF",
+    "identifier": {
+      "asset": "club_malaga.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 17
+    }
   },
   {
     "id": "club_granada",
@@ -8681,7 +11119,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Granada_CF"
+    "source": "https://en.wikipedia.org/wiki/Granada_CF",
+    "identifier": {
+      "asset": "club_granada.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 7
+    }
   },
   {
     "id": "club_standard_liege",
@@ -8703,7 +11149,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Standard_Liège"
+    "source": "https://en.wikipedia.org/wiki/Standard_Liège",
+    "identifier": {
+      "asset": "club_standard_liege.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/belgium-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 9
+    }
   },
   {
     "id": "club_salernitana",
@@ -8725,7 +11179,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/US_Salernitana_1919"
+    "source": "https://en.wikipedia.org/wiki/US_Salernitana_1919",
+    "identifier": {
+      "asset": "club_salernitana.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/italy-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 2
+    }
   },
   {
     "id": "club_avs",
@@ -8791,7 +11253,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/C.D._Guadalajara"
+    "source": "https://en.wikipedia.org/wiki/C.D._Guadalajara",
+    "identifier": {
+      "asset": "club_guadalajara.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/mexico-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "club_west_ham_united",
@@ -8813,7 +11283,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+    "identifier": {
+      "asset": "club_west_ham_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 26
+    }
   },
   {
     "id": "club_saprissa",
@@ -8835,7 +11313,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Deportivo_Saprissa"
+    "source": "https://en.wikipedia.org/wiki/Deportivo_Saprissa",
+    "identifier": {
+      "asset": "club_saprissa.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/costa-rica-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "club_albacete",
@@ -8857,7 +11343,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Albacete_Balompié"
+    "source": "https://en.wikipedia.org/wiki/Albacete_Balompié",
+    "identifier": {
+      "asset": "club_albacete.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/spain-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 2
+    }
   },
   {
     "id": "club_nottingham_forest",
@@ -8879,7 +11373,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    "source": "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+    "identifier": {
+      "asset": "club_nottingham_forest.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 5,
+      "column": 6
+    }
   },
   {
     "id": "national_costa_rica",
@@ -8901,7 +11403,15 @@
       ]
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Costa_Rica_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Costa_Rica_national_football_team",
+    "identifier": {
+      "asset": "national_costa_rica.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/costa-rica-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_blackburn_rovers",
@@ -8923,7 +11433,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    "source": "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+    "identifier": {
+      "asset": "club_blackburn_rovers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 13
+    }
   },
   {
     "id": "club_birmingham_city",
@@ -8945,7 +11463,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Birmingham_City_F.C.",
+    "identifier": {
+      "asset": "club_birmingham_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 12
+    }
   },
   {
     "id": "national_trinidad_and_tobago",
@@ -8967,7 +11493,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_national_football_team",
+    "identifier": {
+      "asset": "national_trinidad_and_tobago.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/trinidad-and-tobago-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_sydney_united",
@@ -9011,7 +11545,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hangzhou_Greentown_F.C."
+    "source": "https://en.wikipedia.org/wiki/Hangzhou_Greentown_F.C.",
+    "identifier": {
+      "asset": "club_hangzhou_greentown.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/china-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_melbourne_city",
@@ -9035,7 +11577,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Melbourne_City_FC"
+    "source": "https://en.wikipedia.org/wiki/Melbourne_City_FC",
+    "identifier": {
+      "asset": "club_melbourne_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/australia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 3
+    }
   },
   {
     "id": "club_jamshedpur",
@@ -9057,7 +11607,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Jamshedpur_FC"
+    "source": "https://en.wikipedia.org/wiki/Jamshedpur_FC",
+    "identifier": {
+      "asset": "club_jamshedpur.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/india-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "national_australia",
@@ -9079,7 +11637,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Australia_men's_national_soccer_team"
+    "source": "https://en.wikipedia.org/wiki/Australia_men's_national_soccer_team",
+    "identifier": {
+      "asset": "national_australia.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/australia-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_marconi_stallions",
@@ -9123,7 +11689,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+    "source": "https://en.wikipedia.org/wiki/Dynamo_Dresden",
+    "identifier": {
+      "asset": "club_dynamo_dresden.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/germany-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 7
+    }
   },
   {
     "id": "club_bradford_city",
@@ -9145,7 +11719,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bradford_City_A.F.C."
+    "source": "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+    "identifier": {
+      "asset": "club_bradford_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 19
+    }
   },
   {
     "id": "club_middlesbrough",
@@ -9167,7 +11749,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+    "identifier": {
+      "asset": "club_middlesbrough.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 24
+    }
   },
   {
     "id": "club_leeds_united",
@@ -9189,7 +11779,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+    "identifier": {
+      "asset": "club_leeds_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 15
+    }
   },
   {
     "id": "club_melbourne_knights",
@@ -9233,7 +11831,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+    "source": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+    "identifier": {
+      "asset": "club_newcastle_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 24
+    }
   },
   {
     "id": "club_al_wasl",
@@ -9255,7 +11861,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Al_Wasl_FC"
+    "source": "https://en.wikipedia.org/wiki/Al_Wasl_FC",
+    "identifier": {
+      "asset": "club_al_wasl.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/uae-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 1
+    }
   },
   {
     "id": "club_omiya_ardija",
@@ -9277,7 +11891,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Omiya_Ardija"
+    "source": "https://en.wikipedia.org/wiki/Omiya_Ardija",
+    "identifier": {
+      "asset": "club_omiya_ardija.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 12
+    }
   },
   {
     "id": "club_watford",
@@ -9299,7 +11921,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Watford_F.C."
+    "source": "https://en.wikipedia.org/wiki/Watford_F.C.",
+    "identifier": {
+      "asset": "club_watford.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 6,
+      "column": 17
+    }
   },
   {
     "id": "club_doncaster_rovers",
@@ -9321,7 +11951,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    "source": "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+    "identifier": {
+      "asset": "club_doncaster_rovers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 22
+    }
   },
   {
     "id": "club_cambridge",
@@ -9409,7 +12047,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Barnsley_F.C."
+    "source": "https://en.wikipedia.org/wiki/Barnsley_F.C.",
+    "identifier": {
+      "asset": "club_barnsley.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 9
+    }
   },
   {
     "id": "club_bristol_city",
@@ -9431,7 +12077,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+    "source": "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+    "identifier": {
+      "asset": "club_bristol_city.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 2,
+      "column": 24
+    }
   },
   {
     "id": "club_ipswich_town",
@@ -9453,7 +12107,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+    "source": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+    "identifier": {
+      "asset": "club_ipswich_town.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 4,
+      "column": 14
+    }
   },
   {
     "id": "club_burnley",
@@ -9475,7 +12137,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Burnley_F.C."
+    "source": "https://en.wikipedia.org/wiki/Burnley_F.C.",
+    "identifier": {
+      "asset": "club_burnley.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/england-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 1
+    }
   },
   {
     "id": "national_new_zealand",
@@ -9497,7 +12167,15 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team",
+    "identifier": {
+      "asset": "national_new_zealand.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/new-zealand-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   },
   {
     "id": "club_christchurch_united",
@@ -9607,7 +12285,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Zürich"
+    "source": "https://en.wikipedia.org/wiki/FC_Zürich",
+    "identifier": {
+      "asset": "club_fc_zurich.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/switzerland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 4
+    }
   },
   {
     "id": "club_fc_aarau",
@@ -9629,7 +12315,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/FC_Aarau"
+    "source": "https://en.wikipedia.org/wiki/FC_Aarau",
+    "identifier": {
+      "asset": "club_fc_aarau.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/switzerland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 5
+    }
   },
   {
     "id": "club_grasshoppers",
@@ -9651,7 +12345,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Grasshopper_Club_Zürich"
+    "source": "https://en.wikipedia.org/wiki/Grasshopper_Club_Zürich",
+    "identifier": {
+      "asset": "club_grasshoppers.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/switzerland-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 8
+    }
   },
   {
     "id": "club_jef_united",
@@ -9673,7 +12375,15 @@
       "kind": "colors"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/JEF_United_Chiba"
+    "source": "https://en.wikipedia.org/wiki/JEF_United_Chiba",
+    "identifier": {
+      "asset": "club_jef_united.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/japan-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 3,
+      "column": 7
+    }
   },
   {
     "id": "club_central_united",
@@ -9783,6 +12493,14 @@
       "kind": "representative"
     },
     "crests": [],
-    "source": "https://en.wikipedia.org/wiki/Hungary_national_football_team"
+    "source": "https://en.wikipedia.org/wiki/Hungary_national_football_team",
+    "identifier": {
+      "asset": "national_hungary.png",
+      "source": "https://github.com/Leo4815162342/football-logos/blob/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos/hungary-1200x630.png",
+      "license": "https://football-logos.cc/license/",
+      "author": "football-logos.cc",
+      "row": 1,
+      "column": 1
+    }
   }
 ]

@@ -1,8 +1,10 @@
-# 世界足球像素收藏图鉴 · Demo V0.2
+# 世界足球像素收藏图鉴 · Demo V0.2.1
 
-[在线试玩](https://sakawa060209.github.io/football-archive-demo/) · [梅西的生涯卡册](https://sakawa060209.github.io/football-archive-demo/#profile/player_000001) · [C 罗的曼联卡](https://sakawa060209.github.io/football-archive-demo/#profile/card_000002_club_manchester_united) · [全部卡片](https://sakawa060209.github.io/football-archive-demo/#cards)
+[在线试玩](https://sakawa060209.github.io/football-archive-demo/) · [24 张重制样卡](https://sakawa060209.github.io/football-archive-demo/#studio) · [梅西的生涯卡册](https://sakawa060209.github.io/football-archive-demo/#profile/player_000001) · [C 罗的曼联卡](https://sakawa060209.github.io/football-archive-demo/#profile/card_000002_club_manchester_united) · [全部卡片](https://sakawa060209.github.io/football-archive-demo/#cards)
 
 收集 120 名球员效力过的 385 家一线队俱乐部和 49 支成年国家队。共 840 张独立卡片，其中俱乐部卡 718 张，国家队卡 122 张。球员的主要国籍覆盖 47 个国家和地区。可以免费单抽、十连，或下载仓库并解压，双击 `index.html` 离线游玩。
+
+本版先重制 12 位球员各两张卡。首页的「24 张重制样卡」可以直接预览，点击任意一张进入档案。卡池、抽取概率和存档版本保持不变。
 
 ![游戏首页](docs/home.webp)
 
@@ -20,11 +22,11 @@
 
 每名球员在每支球队只有一张卡。租借和重返同队会保留多段履历，在同一张卡内汇总。入选条件是有成年一线队履历或代表成年国家队。青年、预备梯队、奥运队、地区代表队及室内足球记录已排除。球员签约后没在联赛出场也可能有记录。
 
-- 资料快照截至 2025 年底，星号表示该段履历截至快照仍在持续。持续中的跨年联赛采用截至 2024–25 赛季的完整数据。2025 年下半年才加盟的跨年联赛球员，缺少完整赛季数据时显示待核。
+- 球队履历以 2025 年底为快照，星号表示当时仍在队。跨年联赛一般统计到 2024–25 赛季。六张 2025 年加盟的卡已补入 2025–26 赛季，具体口径见[资料核对表](docs/verification.md)。
 - 俱乐部统计国内联赛，按来源履历包含部分地区联赛。巴萨梅西为 520 场 474 球，杯赛和洲际比赛未计入。C 罗在曼联的两段英超合计 236 场 103 球，可参考[英超官方资料](https://www.premierleague.com/en/news/2915108)。
-- 国家队记录包括成年国际友谊赛，按来源的代表队出场口径统计。赛事与荣誉为节选。球队卡只列本队数据，球员档案和荣誉页列全生涯资料。任一效力段数据不全时，对应合计显示待核。目前有 13 张卡缺少完整出场和进球数据。
-- 卡面使用风格化静态像素插画。重点球员采用不同年龄、发型和胡须。球衣为代表款或队色示意，19 支球队采用中性示意配色。623 张卡标有号码，403 张附号码记录链接，其余为示意。其余 217 张卡号码待核。各队使用情况可在「球队卡」页查看。
-- [球队资料](data/clubs.json) 按队列出可用队徽的原始文件页、作者、页面许可标记和适用年份。61 张卡使用与代表年份相符的队徽素材。缺少适用素材或图片未加载时显示文字简称。队徽仅用于识别对应球队。本项目为非官方球迷作品。
+- 国家队记录包括成年国际友谊赛，按来源的代表队出场口径统计。赛事与荣誉为节选。球队卡只列本队数据，球员档案和荣誉页列全生涯资料。任一效力段数据不全时，对应合计显示待核。目前有 6 张卡缺少完整出场和进球数据。
+- 卡面使用风格化静态像素插画。重点球员采用不同年龄、发型和胡须。球衣为代表款或队色示意，19 支球队采用中性示意配色。716 张卡有代表号码，其中 713 张附号码来源，3 张为示意。124 张号码待核。各队使用情况可在「球队卡」页查看。
+- [球队资料](data/clubs.json) 按队列出可用队徽的原始文件页、作者、页面许可标记和适用年份。316 支球队的 717 张卡有图形标识，覆盖全部 49 支国家队。145 张按代表年份匹配，另有 572 张仅用于识别球队。其余 123 张和图片加载失败时显示球队简称。球队卡标签页提供区别说明及来源。
 
 ## 游玩进度
 
@@ -42,7 +44,7 @@
 | [clubs.json](data/clubs.json) | 一线队及国家队、队名别名、球衣配色和队徽资料 |
 | [cards.json](data/cards.json) | 独立卡、效力区间、统计口径、赛事、号码与人物配置 |
 | [manifests.json](data/manifests.json) | 各版卡池快照。首版记录旧球员对应的国家队卡 ID |
-| [build-portraits.cjs](tools/build-portraits.cjs) | 由透明头像、队服、号码、姿态和配饰生成 96 × 128 静态人物 |
+| [build-portraits.cjs](tools/build-portraits.cjs) | 由完整动作底图、身份与队服图层生成 24 张 96 × 128 静态样卡 |
 | [build.cjs](tools/build.cjs) | 校验关联并生成浏览器索引和分组档案，双击也能加载 |
 | [game.js](js/game.js) | 抽卡、收藏、统计、搜索、成就、迁移与校验 |
 
@@ -60,8 +62,9 @@ node tests/browser.cjs
 
 ## 素材与数据来源
 
-- 头像及分层合成见 [V0.2 人物制作说明](docs/portraits.md)，夜场、卡框和图标见[美术制作说明](docs/art.md)。初版人物资源与 `tools/kits.cjs` 留作旧版参考。
+- 样卡及分层合成见 [V0.2.1 人物制作说明](docs/portraits.md)，夜场、卡框和图标见[美术制作说明](docs/art.md)。初版人物资源与 `tools/kits.cjs` 留作旧版参考。
 - 球员和球队资料主要根据英文维基百科各条目整理，做了中文翻译、范围筛选、日期截取、合并与汇总。原条目与贡献者见球员表的 `sources` 和球队表的 `source`。相关内容采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可。各队徽另见球队表的独立文件来源和许可记录。
+- 新增队徽素材来自 [football-logos.cc](https://football-logos.cc/) 的[图集](https://github.com/Leo4815162342/football-logos/tree/842d4924b3f69307cdf506ebed66dd10ab2fbce1/logos)，已裁去外部留白，记录来源和行列。标志归各权利人所有，仅供非商业球迷图鉴识别使用，与各队无官方关联。参见[使用说明](https://football-logos.cc/license/)。
 - 球衣号码来源参见每张卡的 `numberSource`。
 - 惯用脚参考 [Transfermarkt 球员数据集](https://www.kaggle.com/datasets/davidcariboo/player-scores)，通过姓名和生日匹配。梅西另参考[巴塞罗那俱乐部档案](https://www.fcbarcelona.com/en/card/2214377/leo-messi)及 [Sofascore](https://www.sofascore.com/football/player/lionel-messi/12994)。
 - 像素字体使用 [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)，详见 [OFL](assets/fonts/OFL.txt)。旗帜主要使用 [flag-icons](https://github.com/lipis/flag-icons)，详见 [MIT 许可](assets/flags/LICENSE.txt)。

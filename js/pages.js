@@ -122,7 +122,7 @@ function archive() {
 function teamTile(t) {
   const list = game.squads.get(t.id),
     n = list.filter((c) => state.ownedCards[c.id]).length
-  return `<a class="panel team-tile" style="--shirt:${t.kit.colors[0]};--trim:${t.kit.colors[1]}" href="#${page}/${t.id}">${crest(t, t.crests.at(-1)?.asset)}
+  return `<a class="panel team-tile" style="--shirt:${t.kit.colors[0]};--trim:${t.kit.colors[1]}" href="#${page}/${t.id}">${crest(t, t.identifier?.asset || t.crests.at(-1)?.asset)}
  <div><b>${esc(t.name.zh)}</b><small>${esc(t.name.en)} · ${n} / ${list.length}</small>${bar(n, list.length)}</div>${icon('next')}</a>`
 }
 function archiveResults() {
@@ -253,10 +253,13 @@ function profile(p, d, c) {
     panel('成年国家队经历', timeline(careerRows('national')))
   const sourceLink = (url, label) =>
     url ? `<a target="_blank" rel="noopener" href="${esc(url)}">${label} ↗</a>` : ''
-  const logo = t.crests.find((x) => x.asset === c.crest)
+  const logo = t.crests.find((x) => x.asset === c.crest) || t.identifier
   const teamDetail =
     teamBlock +
-    panel('效力明细', timeline(current.periods)) +
+    panel(
+      '效力明细',
+      timeline(current.periods) + current.periods.map((r) => sourceLink(r.source, '联赛数据来源')).join(''),
+    ) +
     (national
       ? panel(
           '主要赛事与国家队荣誉',
@@ -277,11 +280,17 @@ function profile(p, d, c) {
               (current.numberSource ? sourceLink(current.numberSource, '号码来源') : '· 示意')
             : '待核',
         ],
-        ['球衣', { representative: '代表款像素绘制', colors: '队色示意', neutral: '中性示意' }[t.kit.kind]],
+        [
+          '球衣',
+          c.pose === 'keeper'
+            ? '门将代表款'
+            : { representative: '代表款像素绘制', colors: '队色示意', neutral: '中性示意' }[t.kit.kind],
+        ],
         [
           '队徽',
           logo
-            ? sourceLink(logo.source, '来源与许可')
+            ? sourceLink(logo.source, c.crest ? '对应年代队徽' : '球队标识 · 未按年代匹配') +
+              (logo.license.startsWith('https://') ? ' ' + sourceLink(logo.license, '使用说明') : '')
             : '文字标识 ' + sourceLink(t.official || t.source, '查看球队'),
         ],
       ]) + '<p>卡面为代表形象，统计覆盖本队各段经历。</p>',
@@ -311,7 +320,7 @@ function profile(p, d, c) {
       .join('') +
     sourceLink(t.source, '球队资料') +
     sourceLink(t.official, '球队官网')
-  return `<div class="dossier-top">${btn('profile-back', icon('back') + ' 返回' + (returnPack ? '抽取结果' : tabs[profileOrigin] || '图鉴'), 'link')}</div>
+  return `<div class="dossier-top">${btn('profile-back', icon('back') + ' 返回' + (returnPack ? '抽取结果' : profileOrigin === 'studio' ? '样卡' : tabs[profileOrigin] || '图鉴'), 'link')}</div>
  <div class="dossier"><aside>${flipCard(c)}
  <p class="flip-hint">${state.ownedCards[c.id] ? '已收录 ×' + state.ownedCards[c.id].count : '未收录 · 卡面预览'}　点击翻面</p>
  ${panel(
@@ -331,7 +340,7 @@ function profile(p, d, c) {
    )
    .join('')}</div>
  <div id="profile-content" role="tabpanel" aria-labelledby="tab-${profileTab}" tabindex="0">${selection}${content[profileTab]}</div>
- <div class="sources"><small>* 2025 年底履历快照，未结束的跨年联赛统计至 2024–25 赛季。</small>${sources}</div></div></div>`
+ <div class="sources"><small>* 表示截至 2025 年底仍在队。联赛统计截止时间见各段明细。</small>${sources}</div></div></div>`
 }
 function drawHistory() {
   if (!state.history.length)
@@ -515,6 +524,6 @@ function settings() {
         btn('import', '导入存档', 'soft') +
         '<input id="save-file" type="file" accept=".json,application/json" hidden></div>',
     ) +
-    '<p class="footnote">Demo V0.2 · 世界足球像素收藏图鉴</p>'
+    '<p class="footnote">Demo V0.2.1 · 世界足球像素收藏图鉴</p>'
   )
 }
