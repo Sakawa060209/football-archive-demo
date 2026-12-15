@@ -1,0 +1,237 @@
+{
+  "POR": {
+    "name": "葡萄牙",
+    "flag": "pt",
+    "region": "欧洲"
+  },
+  "FRA": {
+    "name": "法国",
+    "flag": "fr",
+    "region": "欧洲"
+  },
+  "NED": {
+    "name": "荷兰",
+    "flag": "nl",
+    "region": "欧洲"
+  },
+  "ENG": {
+    "name": "英格兰",
+    "flag": "gb-eng",
+    "region": "欧洲"
+  },
+  "NOR": {
+    "name": "挪威",
+    "flag": "no",
+    "region": "欧洲"
+  },
+  "CRO": {
+    "name": "克罗地亚",
+    "flag": "hr",
+    "region": "欧洲"
+  },
+  "URS": {
+    "name": "苏联",
+    "flag": "su",
+    "region": "欧洲"
+  },
+  "ITA": {
+    "name": "意大利",
+    "flag": "it",
+    "region": "欧洲"
+  },
+  "GER": {
+    "name": "德国",
+    "flag": "de",
+    "region": "欧洲"
+  },
+  "ESP": {
+    "name": "西班牙",
+    "flag": "es",
+    "region": "欧洲"
+  },
+  "SWE": {
+    "name": "瑞典",
+    "flag": "se",
+    "region": "欧洲"
+  },
+  "BEL": {
+    "name": "比利时",
+    "flag": "be",
+    "region": "欧洲"
+  },
+  "POL": {
+    "name": "波兰",
+    "flag": "pl",
+    "region": "欧洲"
+  },
+  "WAL": {
+    "name": "威尔士",
+    "flag": "gb-wls",
+    "region": "欧洲"
+  },
+  "DEN": {
+    "name": "丹麦",
+    "flag": "dk",
+    "region": "欧洲"
+  },
+  "UKR": {
+    "name": "乌克兰",
+    "flag": "ua",
+    "region": "欧洲"
+  },
+  "HUN": {
+    "name": "匈牙利",
+    "flag": "hu",
+    "region": "欧洲"
+  },
+  "ARG": {
+    "name": "阿根廷",
+    "flag": "ar",
+    "region": "南美洲"
+  },
+  "BRA": {
+    "name": "巴西",
+    "flag": "br",
+    "region": "南美洲"
+  },
+  "URU": {
+    "name": "乌拉圭",
+    "flag": "uy",
+    "region": "南美洲"
+  },
+  "COL": {
+    "name": "哥伦比亚",
+    "flag": "co",
+    "region": "南美洲"
+  },
+  "CHI": {
+    "name": "智利",
+    "flag": "cl",
+    "region": "南美洲"
+  },
+  "PAR": {
+    "name": "巴拉圭",
+    "flag": "py",
+    "region": "南美洲"
+  },
+  "KOR": {
+    "name": "韩国",
+    "flag": "kr",
+    "region": "亚洲"
+  },
+  "JPN": {
+    "name": "日本",
+    "flag": "jp",
+    "region": "亚洲"
+  },
+  "CHN": {
+    "name": "中国",
+    "flag": "cn",
+    "region": "亚洲"
+  },
+  "IRN": {
+    "name": "伊朗",
+    "flag": "ir",
+    "region": "亚洲"
+  },
+  "KSA": {
+    "name": "沙特阿拉伯",
+    "flag": "sa",
+    "region": "亚洲"
+  },
+  "IND": {
+    "name": "印度",
+    "flag": "in",
+    "region": "亚洲"
+  },
+  "THA": {
+    "name": "泰国",
+    "flag": "th",
+    "region": "亚洲"
+  },
+  "EGY": {
+    "name": "埃及",
+    "flag": "eg",
+    "region": "非洲"
+  },
+  "LBR": {
+    "name": "利比里亚",
+    "flag": "lr",
+    "region": "非洲"
+  },
+  "CIV": {
+    "name": "科特迪瓦",
+    "flag": "ci",
+    "region": "非洲"
+  },
+  "CMR": {
+    "name": "喀麦隆",
+    "flag": "cm",
+    "region": "非洲"
+  },
+  "SEN": {
+    "name": "塞内加尔",
+    "flag": "sn",
+    "region": "非洲"
+  },
+  "NGA": {
+    "name": "尼日利亚",
+    "flag": "ng",
+    "region": "非洲"
+  },
+  "GHA": {
+    "name": "加纳",
+    "flag": "gh",
+    "region": "非洲"
+  },
+  "MAR": {
+    "name": "摩洛哥",
+    "flag": "ma",
+    "region": "非洲"
+  },
+  "ALG": {
+    "name": "阿尔及利亚",
+    "flag": "dz",
+    "region": "非洲"
+  },
+  "ZIM": {
+    "name": "津巴布韦",
+    "flag": "zw",
+    "region": "非洲"
+  },
+  "USA": {
+    "name": "美国",
+    "flag": "us",
+    "region": "北美及中美洲"
+  },
+  "CAN": {
+    "name": "加拿大",
+    "flag": "ca",
+    "region": "北美及中美洲"
+  },
+  "MEX": {
+    "name": "墨西哥",
+    "flag": "mx",
+    "region": "北美及中美洲"
+  },
+  "CRC": {
+    "name": "哥斯达黎加",
+    "flag": "cr",
+    "region": "北美及中美洲"
+  },
+  "TRI": {
+    "name": "特立尼达和多巴哥",
+    "flag": "tt",
+    "region": "北美及中美洲"
+  },
+  "AUS": {
+    "name": "澳大利亚",
+    "flag": "au",
+    "region": "大洋洲"
+  },
+  "NZL": {
+    "name": "新西兰",
+    "flag": "nz",
+    "region": "大洋洲"
+  }
+}

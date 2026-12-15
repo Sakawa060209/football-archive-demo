@@ -1,0 +1,319 @@
+.card {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  isolation: isolate;
+  container-type: inline-size;
+  --rim: #80cfff;
+  --frame: url('../assets/cards/rare.webp');
+  --filter: none;
+}
+.card.rHOF {
+  --frame: url('../assets/cards/hof.webp');
+  --rim: #ffe299;
+}
+.card.rSSR {
+  --frame: url('../assets/cards/ssr.webp');
+  --rim: #ffe59c;
+}
+.card.rSR {
+  --filter: hue-rotate(58deg);
+  --rim: #edc2ff;
+}
+.card.rN {
+  --filter: grayscale(1) brightness(0.8);
+  --rim: #edecf4;
+}
+.card .frame {
+  position: absolute;
+  inset: 0;
+  background: var(--frame) center / 100% 100% no-repeat;
+  filter: var(--filter);
+  z-index: -1;
+}
+.card .figure {
+  position: absolute;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  width: 69%;
+  height: 55%;
+  left: 17%;
+  top: 15%;
+}
+.card .figure img {
+  width: 100%;
+  height: 100%;
+  max-height: 72cqw;
+  object-fit: contain;
+  filter: drop-shadow(2px 2px 0 #0b0c1e99) drop-shadow(0 0 2px #f6dd9a55);
+}
+.card .grade,
+.card .position,
+.card .nation {
+  position: absolute;
+  z-index: 1;
+  left: 11%;
+}
+.card .grade {
+  top: 17%;
+  color: var(--rim);
+  font: 14cqw/0.9 var(--pixel);
+  text-shadow:
+    0.85cqw 0.85cqw #231b33,
+    0 0 2px #20162b;
+}
+.card .position {
+  top: 28%;
+  color: #fffaeb;
+  font: 7.6cqw/1 var(--pixel);
+  text-shadow: 0.6cqw 0.6cqw #15112b;
+}
+.card .nation {
+  top: 38%;
+  width: 15%;
+  box-shadow: 0 1px 3px #030716;
+}
+.card .nation .flag {
+  display: block;
+  width: 100%;
+  border-radius: 0;
+}
+.cardName {
+  position: absolute;
+  inset: 71% 15% auto;
+  font-family: var(--pixel);
+  line-height: 1.06;
+  white-space: nowrap;
+  color: var(--rim);
+  text-align: center;
+  text-shadow: 1px 2px #130d21;
+}
+.cardNo {
+  position: absolute;
+  inset: 80% 18% auto;
+  font: 4.8cqw/1 var(--pixel);
+  color: #fff4d9;
+  text-align: center;
+  letter-spacing: 0.09em;
+}
+.card:not(.rSSR, .rHOF) .cardName {
+  top: 74%;
+}
+.card:not(.rSSR, .rHOF) .cardNo {
+  top: 84%;
+}
+.card.locked .frame {
+  filter: saturate(0.5) brightness(0.47);
+}
+.card.locked .figure img {
+  filter: brightness(0) drop-shadow(0 0 1px #8a9cbf);
+}
+.card.locked .grade {
+  opacity: 0.66;
+}
+.card.locked .unknown {
+  position: absolute;
+  top: 39%;
+  left: 45%;
+  font: 20cqw/0.9 var(--pixel);
+  color: #b4bedb;
+  text-shadow: 1px 2px #000;
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  text-align: left;
+  background: linear-gradient(145deg, #182137, #0f1629 75%);
+  border: 1px solid #263651;
+  padding: clamp(4px, 0.7vw, 10px);
+  border-radius: 8px;
+  transition:
+    transform 0.18s,
+    border-color 0.18s,
+    background-color 0.18s;
+}
+.tile:hover {
+  transform: translateY(-4px);
+  border-color: #a48a58;
+}
+.caption {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 7px 3px 1px;
+  font-size: clamp(10px, 1.16vw, 13px);
+  color: #b9c5e1;
+}
+.caption .flag {
+  flex: none;
+}
+.caption b {
+  margin-left: auto;
+  color: #fff0b8;
+}
+.display {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+}
+.cover {
+  position: absolute;
+  width: 45%;
+  transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1);
+  filter: drop-shadow(0 12px 11px #000a);
+}
+.cover.c0 {
+  transform: translate(-56%, 5%) rotate(-14deg) scale(0.84);
+  z-index: 0;
+}
+.cover.c1 {
+  transform: translateY(-3%) scale(1);
+  z-index: 1;
+}
+.cover.c2 {
+  transform: translate(56%, 5%) rotate(14deg) scale(0.84);
+  z-index: 0;
+}
+.cover.c0:hover {
+  transform: translate(-61%, -1%) rotate(-17deg) scale(0.88);
+}
+.cover.c1:hover {
+  transform: translateY(-6%) scale(1.05);
+}
+.cover.c2:hover {
+  transform: translate(61%, -1%) rotate(17deg) scale(0.88);
+}
+.latest {
+  position: absolute;
+  bottom: 0;
+  border: 1px solid #a3824a;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 12px;
+  color: #fff1c2;
+  background: #091026db;
+  z-index: 2;
+}
+.glint {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: url('../assets/icons/spark.png') center / contain no-repeat;
+  filter: drop-shadow(0 0 10px #ffc555bc);
+  pointer-events: none;
+}
+.g1 {
+  top: 5%;
+  left: 26%;
+}
+.g2 {
+  top: 10%;
+  right: 16%;
+  width: 13px;
+  height: 13px;
+}
+.g3 {
+  bottom: 16%;
+  left: 5%;
+  width: 12px;
+  height: 12px;
+}
+.g4 {
+  bottom: 11%;
+  right: 6%;
+}
+.flip {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  perspective: 1000px;
+}
+.flip > .card,
+.reverse {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+.flip.flipped > .card {
+  visibility: hidden;
+}
+.flip .reverse {
+  transition: transform 0.34s ease;
+}
+.flip:not(.flipped) .reverse {
+  visibility: hidden;
+}
+.reverse {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 3%;
+  padding: 8% 6%;
+  border: 2px solid #b78f52;
+  border-radius: 11% 11% 14% 14%;
+  background: radial-gradient(ellipse at 50% 32%, #353052, #142139 58%, #0c1323);
+  box-shadow:
+    inset 0 0 0 4px #151d32,
+    inset 0 0 0 5px #655741,
+    inset 0 0 24px #10121d;
+  transform: rotateY(-180deg);
+  font-size: clamp(10px, 1vw + 3px, 17px);
+  color: #e9e7ff;
+}
+.flip.flipped > .reverse {
+  transform: rotateY(0);
+}
+.reverse .art {
+  width: 35%;
+  max-height: 33%;
+}
+.reverse b {
+  color: var(--gold);
+  font-family: var(--pixel);
+  letter-spacing: 0.12em;
+}
+.reverse strong,
+.reverse small {
+  line-height: 1.2;
+}
+.reverse small {
+  color: #cad5ef;
+}
+.flip-hint {
+  color: var(--muted);
+  margin: 4px 0 13px;
+  font-size: 12px;
+  text-align: center;
+}
+@media (min-width: 1180px) {
+  .display {
+    min-height: 380px;
+  }
+}
+@media (max-width: 675px) {
+  .display {
+    width: min(370px, 100%);
+    min-height: 234px;
+  }
+  .cover {
+    width: min(41%, 158px);
+  }
+  .latest {
+    bottom: 0;
+  }
+  .glint {
+    scale: 0.75;
+  }
+  .reverse {
+    font-size: 12px;
+  }
+}
